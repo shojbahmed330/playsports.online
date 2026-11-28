@@ -129,3 +129,4 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - 16 venue detail pages at /football/venues/<slug> with StadiumOrArena JSON-LD, breadcrumbs, facts and related-venue links.
 - Venues index links to details; football-venues sitemap category added (16 URLs).
 - Un-nested venue detail route to avoid inheriting the index canonical/H1.
+- OG images: replaced SVG og:image URLs with the 1200x630 og-default.png so social platforms render previews.

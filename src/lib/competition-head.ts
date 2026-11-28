@@ -35,7 +35,7 @@ export function buildCompetitionHead({
     descriptionOverride ??
     `${comp.name} ${section.toLowerCase()} for the ${season} season — live updates, team-by-team detail and complete archive.`;
   const url = `${BASE_URL}${path}`;
-  const ogImage = `${BASE_URL}/og/comp/${comp.slug}.svg`;
+  const ogImage = `${BASE_URL}/og-default.png`;
   return {
     meta: [
       { title },

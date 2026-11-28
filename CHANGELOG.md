@@ -467,3 +467,5 @@
 - Added 16 indexable venue pages at /football/venues/<slug> (MetLife, Azteca, BMO Field, etc.) with stadium facts, 2026 role, related venues, breadcrumbs and StadiumOrArena JSON-LD.
 - Venues index cards now link to each detail page; the new ootball-venues sitemap category lists all 16 URLs.
 - Fixed the nested-route trap (parent venues page had no Outlet): detail routes are un-nested via ootball.venues_. + slug, so each page gets its own H1 and one self-canonical.
+
+- Social cards: page-specific og:image/	witter:image now use the 1200x630 PNG og-default.png instead of SVG, which major platforms do not render. Competition, archive, match, player, team and H2H pages are covered.

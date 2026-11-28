@@ -45,7 +45,7 @@ export const Route = createFileRoute("/archive/$sport/$year")({
         { property: "og:site_name", content: "PlaySports" },
         {
           property: "og:image",
-          content: canonical(`/og/archive/${params.year}--${params.sport}.svg`),
+          content: `https://www.playsports.online/og-default.png`,
         },
         { property: "og:image:width", content: "1200" },
         { property: "og:image:height", content: "630" },
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/archive/$sport/$year")({
         { name: "twitter:description", content: desc },
         {
           name: "twitter:image",
-          content: canonical(`/og/archive/${params.year}--${params.sport}.svg`),
+          content: `https://www.playsports.online/og-default.png`,
         },
       ],
       links: [{ rel: "canonical", href: canonical(path) }],

@@ -62,7 +62,7 @@ export const Route = createFileRoute("/football/match/$id")({
     const matchup = `${fx.home.name} vs ${fx.away.name}`;
     const title = `${matchup} — FIFA World Cup 2026 Live Score & Lineups`;
     const desc = `${matchup}${fx.venue ? ` at ${fx.venue}` : ""} — live World Cup 2026 score, lineups, key events and where to watch on PlaySports.`;
-    const ogImage = `https://www.playsports.online/og/match/match-${params.id}--FIFA%20World%20Cup%202026%20%C2%B7%20Live%20score%20%26%20lineups.svg`;
+    const ogImage = "https://www.playsports.online/og-default.png";
     const status =
       fx?.status === "inprogress" ? "live" : fx?.status === "finished" ? "ended" : "scheduled";
     return {
