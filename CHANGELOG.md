@@ -5,6 +5,7 @@
 - Replaced Google’s Noto Color Emoji webfont (2+ MB of woff2 chunks) with a self-hosted 78 KB Twemoji flag subset (`unicode-range` limited to flags) served with a one-year immutable cache. No Google Fonts request remains.
 - ESPN team logos and player headshots now use the ESPN combiner at 160 px (`src/lib/espn-image.ts`), cutting 100–250 KB PNGs to ~7–27 KB across every API mapper.
 - Lab results: Home perf **39 → 48** (LCP 15.1s → 6.9s, bytes 2,941 → 1,104 KB); Cricket perf **31 → 52** (LCP 17.7s → 6.1s, TBT 15.2s → 0.94s, bytes 3,116 → 937 KB).
+- Home hero now renders a real visible H1 (`sr-only` before) and the cookie banner is more compact, moving LCP off the late consent paragraph. Final lab: Home **perf 70 / LCP 2.14s / TBT 0.85s**, Cricket **71 / 2.43s / 0.80s**, News **83 / 1.38s**.
 - Final post-fix crawl: **5,970 / 5,970 sitemap URLs clean, 0 issues** (222 sitemaps, 0 failures).
 
 ## SEO Phase 1 — index hygiene (2026-11-29)

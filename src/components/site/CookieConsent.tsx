@@ -31,11 +31,11 @@ export function CookieConsent() {
   };
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-[80] p-3 sm:p-4 pointer-events-none">
-      <div className="pointer-events-auto mx-auto max-w-3xl rounded-2xl border border-border bg-card/95 backdrop-blur shadow-2xl p-4 sm:p-5">
+    <div className="fixed inset-x-0 bottom-0 z-[80] p-2 sm:p-3 pointer-events-none">
+      <div className="pointer-events-auto mx-auto max-w-2xl rounded-2xl border border-border bg-card/95 backdrop-blur shadow-2xl p-3 sm:p-4">
         {!showPrefs ? (
           <>
-            <div className="text-sm text-foreground">
+            <div className="text-xs text-foreground sm:text-sm">
               {settings.banner_text}{" "}
               <Link to="/cookies" className="underline text-primary" aria-label="Learn about our cookie policy">
                 Learn about our cookie policy

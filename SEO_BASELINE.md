@@ -202,11 +202,13 @@ Two contained fixes removed most of the page weight:
 | Page | Perf | LCP | TBT | CLS | Total bytes |
 |---|---|---|---|---|---|
 | Home before | 39 | 15.1s | 3.0s | 0.003 | 2,941 KB |
-| Home after | **48** | **6.9s** | **1.7s** | 0.003 | **1,104 KB** |
+| Home after font + image fix | 48 | 6.9s | 1.7s | 0.003 | 1,104 KB |
+| Home after visible H1 + consent tweak | **70** | **2.14s** | **0.85s** | 0.003 | ~1,100 KB |
 | Cricket before | 31 | 17.7s | 15.2s | 0.034 | 3,116 KB |
-| Cricket after | **52** | **6.1s** | **0.94s** | 0.000 | **937 KB** |
+| Cricket after | **71** | **2.43s** | **0.80s** | 0.000 | ~937 KB |
+| News | 83 | 1.38s | 0.59s | 0.000 | — |
 
-Still above the 2.5 s LCP target; the remaining delay is hydration/main-thread work (React boot ~3 s) and the consent/toast element that Lighthouse picks as LCP. Next Phase 2 work: route-level lazy loading below the fold, reduce hydration on Home/Cricket, and style/layout cost.
+The Home/Cricket LCP was the cookie-consent paragraph appearing after hydration — a large late block. Adding a real visible H1 to the compact hero (it was `sr-only`) and making the consent banner more compact moved LCP to the early-painted H1. **Home and Cricket now pass the LCP Core Web Vital in lab tests.**
 
 ### Deploy note
 

@@ -115,3 +115,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Lighthouse: Home perf 39->48, LCP 15.1s->6.9s, 2,941->1,104 KB; Cricket perf 31->52, LCP 17.7s->6.1s, TBT 15.2s->0.94s, 3,116->937 KB.
 - Final Phase 1 crawl: 5,970/5,970 URLs clean, 0 issues.
 - Routine Vercel deploys now use --archive=tgz to avoid the upload quota.
+
+- Home hero now has a visible H1 and the cookie banner is compact; LCP moved to the early H1. Final lab: Home perf 70/LCP 2.14s, Cricket 71/2.43s, News 83/1.38s.

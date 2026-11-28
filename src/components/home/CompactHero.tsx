@@ -50,10 +50,13 @@ function WcHero({ f, live }: { f: Wc2026Fixture; live: boolean }) {
         }}
       />
       <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
-        <h1 className="sr-only">
+        <h1 className="mb-2 text-3xl font-extrabold tracking-tight text-foreground sm:text-5xl">
+          Live cricket &amp; football scores
+        </h1>
+        <p className="sr-only">
           {live ? "Live" : "Up next"}: {f.home.name} vs {f.away.name} — FIFA World Cup 2026{" "}
           {f.group ?? ""}
-        </h1>
+        </p>
         <div className="mb-4 flex items-center justify-between">
           <span className="inline-flex items-center gap-1.5 text-micro uppercase text-primary">
             {live ? (
@@ -177,9 +180,12 @@ function EspnHero({ t, live }: { t: Tagged; live: boolean }) {
       className={`relative overflow-hidden border-b border-border bg-gradient-to-br ${sport.bgGrad}`}
     >
       <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
-        <h1 className="sr-only">
-          {live ? "Live" : "Up next"}: {game.home.name} vs {game.away.name} — {sport.longName}
+        <h1 className="mb-2 text-3xl font-extrabold tracking-tight text-foreground sm:text-5xl">
+          Live cricket &amp; football scores
         </h1>
+        <p className="sr-only">
+          {live ? "Live" : "Up next"}: {game.home.name} vs {game.away.name} — {sport.longName}
+        </p>
         <div className="mb-4 flex items-center justify-between">
           <span
             className={`inline-flex items-center gap-1.5 text-micro uppercase ${sport.accent}`}
