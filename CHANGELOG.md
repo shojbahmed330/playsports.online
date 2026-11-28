@@ -470,3 +470,12 @@
 - Fixed the nested-route trap (parent venues page had no Outlet): detail routes are un-nested via ootball.venues_. + slug, so each page gets its own H1 and one self-canonical.
 
 - Social cards: page-specific og:image/	witter:image now use the 1200x630 PNG og-default.png instead of SVG, which major platforms do not render. Competition, archive, match, player, team and H2H pages are covered.
+
+## SEO GSC baseline + indexing fixes (2026-11-29)
+
+- Added the 12-month GSC baseline (82 clicks / 19,548 impressions / 0.42% CTR) to SEO_BASELINE; full breakdown in reports/gsc/gsc-analysis.md.
+- Rewrote the knockout guide title/description to target 'knockout stage' and 'bracket', added an answer-first quick-answer block and internal links to the 2026 bracket.
+- Team descriptions now lead with World Cup appearance count and years (e.g. Egypt: 3 World Cups, 1934/1990/2018).
+- Added SSR internal links: football hub now links to guides, host venues and all-time records; footer links to Guides and 2026 Venues.
+- Fixed the IndexNow key file (was 404) with a static key file and path-derived verification; IndexNow now accepts Yandex (200) and Seznam (200) even though Bing returns 403 for this site. Per-engine status is reported.
+- Priority URL list for GSC URL Inspection: reports/gsc/priority-urls.txt.

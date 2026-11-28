@@ -37,7 +37,9 @@ export const Route = createFileRoute("/football/teams/$slug")({
     const { team, stats, aiFaqs } = loaderData;
     const path = `/football/teams/${params.slug}`;
     const title = `${team.name} — FIFA World Cup History, Stats & Top Scorers | PlaySports`;
-    const desc = `${team.name} at the FIFA World Cup: ${stats.matchesPlayed} matches, ${stats.w}W-${stats.d}D-${stats.l}L, ${stats.goalsTotal} goals. Appearances, top scorers, recent results.`;
+    const apps = stats.years.length;
+    const yearList = apps > 0 ? ` (${stats.years.join(", ")})` : "";
+    const desc = `${team.name} have played in ${apps} FIFA World Cup${apps === 1 ? "" : "s"}${yearList}: ${stats.matchesPlayed} matches, ${stats.w}W-${stats.d}D-${stats.l}L, ${stats.goalsTotal} goals. Full results and top scorers.`;
     return {
       meta: [
         { title },

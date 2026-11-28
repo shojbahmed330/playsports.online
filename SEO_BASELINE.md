@@ -227,6 +227,27 @@ Vercel’s free upload quota can reject deploys after many file uploads. Use `np
 
 ---
 
+## 11. GSC baseline — last 12 months (export 2026-11-29)
+
+| Metric | Value |
+|---|---|
+| Clicks | 82 |
+| Impressions | 19,548 |
+| CTR | 0.42% |
+| Queries / pages in export | 1,004 / 810 |
+| Brand clicks / impressions | 8 / 152 |
+
+- **July 2026 spike:** 76 clicks and 16,144 impressions in July (World Cup), then 0 clicks / 2,064 impressions in August and ~2 clicks/month since. Traffic is event-dependent.
+- **Top opportunity:** `/guides/how-fifa-world-cup-knockouts-work` — 4,118 impressions, 7 clicks, position 11.1. Title/description rewritten to include “knockout stage” and “bracket”, plus an answer-first paragraph and internal links.
+- **Team queries:** `/football/teams/egypt` — 792 impressions, 1 click, position 9.9 for “how many world cups has egypt played”. Descriptions now lead with the appearance count and years.
+- **Devices:** mobile 59 clicks / 8,759 impressions (pos 9.7); desktop 21 / 10,614 (pos 40.4).
+- **Countries:** India (21 clicks), UK (11), Canada (5), Bangladesh (4); US has 2,855 impressions but only 3 clicks.
+- **Ceiling:** 82 clicks/year for 5,992 URLs means authority/link-building and evergreen content are the next constraint, not index coverage.
+
+Full breakdown: `reports/gsc/gsc-analysis.md` (gitignored).
+
+---
+
 ## 9. Phase 0 exit criteria
 
 - [x] Full URL inventory captured.

@@ -16,10 +16,10 @@ export type Guide = {
 export const GUIDES: Guide[] = [
   {
     slug: "how-fifa-world-cup-knockouts-work",
-    title: "How FIFA World Cup Knockouts Work — The Complete Guide",
+    title: "FIFA World Cup Knockout Stage — Bracket, Rules & Format",
     description:
-      "How the FIFA World Cup knockout rounds work: seeding, single-elimination, extra time, penalty shootouts, and the road from Round of 32 to the Final.",
-    updated: "2026-06-10",
+      "The FIFA World Cup knockout stage is single-elimination: 32 teams in 2026, and every tie is decided by extra time or penalties. Full bracket and round-by-round rules.",
+    updated: "2026-11-29",
     keyword: "how fifa world cup knockouts work",
     faqs: [
       { q: "How does the FIFA World Cup knockout stage work?", a: "After the group stage, qualified teams enter a single-elimination bracket. Each round is one match — winner advances, loser goes home. Ties are decided by 30 minutes of extra time and then a penalty shootout." },
@@ -28,6 +28,8 @@ export const GUIDES: Guide[] = [
       { q: "Can a team draw a knockout match?", a: "No — every knockout match must produce a winner. Ties are resolved by extra time and, if necessary, a penalty shootout." },
     ],
     html: `
+      <p><strong>Quick answer:</strong> The FIFA World Cup knockout stage is a single-elimination bracket. In 2026, 32 teams reach the knockouts — the 12 group winners, 12 runners-up and the eight best third-placed teams. Every tie is one match; if it is level after 90 minutes, extra time and then a penalty shootout decide the winner.</p>
+
       <h2>The knockout format explained</h2>
       <p>The FIFA World Cup knockout stage is a single-elimination bracket. Once the group stage is done, the qualifying teams are placed into a predetermined bracket. Every match has one winner and one loser — no second chances, no aggregate scores, no away-goals rule.</p>
 
@@ -45,7 +47,7 @@ export const GUIDES: Guide[] = [
       <p>Every knockout match must have a winner. If the game is tied after 90 minutes, the referees add two 15-minute periods of extra time (30 minutes total). If the scores remain level, the match goes to a penalty shootout — five kicks each initially, then sudden-death.</p>
 
       <h2>The 2026 change: Round of 32</h2>
-      <p>The 2026 FIFA World Cup expands to 48 teams for the first time. The top two from each of the twelve groups qualify automatically, joined by the eight best third-place finishers — 32 teams into the knockout bracket. That's one extra round to survive, and one extra chance to see a giant-killing.</p>
+      <p>The 2026 FIFA World Cup expands to 48 teams for the first time. The top two from each of the twelve groups qualify automatically, joined by the eight best third-place finishers - 32 teams into the knockout bracket. That's one extra round to survive, and one extra chance to see a giant-killing. See the <a href="/tournaments/fifa-world-cup-2026/round-of-32">2026 Round of 32 bracket</a> and the <a href="/guides/fifa-world-cup-2026-format">full 2026 format guide</a>.</p>
     `,
   },
   {

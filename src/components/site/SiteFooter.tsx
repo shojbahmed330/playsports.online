@@ -19,6 +19,8 @@ const SPORTS = [
 
 const INFO = [
   { to: "/news", label: "News & Recaps" },
+  { to: "/guides", label: "World Cup Guides" },
+  { to: "/football/venues", label: "2026 Host Venues" },
   { to: "/about", label: "About Us" },
   { to: "/contact", label: "Contact" },
   { to: "/editorial-policy", label: "Editorial Policy" },

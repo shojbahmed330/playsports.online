@@ -27,8 +27,10 @@ export const Route = createFileRoute("/$key.txt")({
           });
         }
 
-        const key = process.env.INDEXNOW_KEY;
-        const requested = (params as unknown as { "key.txt": string })["key.txt"];
+        const key = process.env.INDEXNOW_KEY?.trim();
+        // Derive the requested key from the path instead of relying on the
+        // route param name: `/<key>.txt` must serve the exact key value.
+        const requested = decodeURIComponent(pathname.slice(1)).replace(/\.txt$/i, "");
         if (!key || requested !== key) {
           return new Response("Not Found", { status: 404 });
         }

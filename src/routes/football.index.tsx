@@ -33,6 +33,7 @@ import { CurrentLeaguesStrip } from "@/components/football/CurrentLeaguesStrip";
 import { useWc2026Pulse } from "@/lib/use-wc2026-pulse";
 import { type FootballFilter } from "@/lib/football-filters";
 import { Breadcrumbs } from "@/components/nav/Breadcrumbs";
+import { withHubLinks } from "@/components/seo/withHubLinks";
 import {
   breadcrumbList,
   collectionPage,
@@ -154,7 +155,7 @@ export const Route = createFileRoute("/football/")({
     ]);
     return null;
   },
-  component: Index,
+  component: withHubLinks(Index, { sport: "football", currentPath: "/football" }),
   errorComponent: ({ error, reset }) => (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <ErrorState
