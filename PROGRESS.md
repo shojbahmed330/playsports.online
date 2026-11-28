@@ -130,3 +130,4 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Venues index links to details; football-venues sitemap category added (16 URLs).
 - Un-nested venue detail route to avoid inheriting the index canonical/H1.
 - OG images: replaced SVG og:image URLs with the 1200x630 og-default.png so social platforms render previews.
+- Final crawl after venue + trust pages: 5,992/5,992 URLs clean, 0 issues, 224 sitemaps, 0 failures.

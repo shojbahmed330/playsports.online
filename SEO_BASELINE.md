@@ -182,6 +182,7 @@ bun run audit:static
 ### Remaining Phase 1 queue
 
 - [x] Full post-fix crawl: **5,970 / 5,970 URLs clean, 0 issues** (222 sitemaps, 0 failures).
+- [x] Final crawl after the venue/trust cluster: **5,992 / 5,992 URLs clean, 0 issues** (224 sitemaps, 0 failures).
 - [ ] Review 222 sitemap children; consolidate only if GSC shows all Success.
 - [ ] Apply a real thin-content gate (data rows + unique prose), not raw word count.
 - [ ] CWV: hero LCP, Cricket TBT, client data fetch, image sizes; measure before/after.
