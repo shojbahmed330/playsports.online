@@ -107,3 +107,11 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Removed build-time fake freshness meta; LastUpdated requires a real timestamp.
 - /premium noindexed; fixed NHL/MLS hero league names and edition hero season.
 - Deployed and spot-verified: 1 canonical + 1 H1 on all sampled pages.
+
+## SEO Phase 2 - Core Web Vitals (2026-11-29)
+
+- Replaced 2+ MB Noto Color Emoji webfont with a 78 KB self-hosted Twemoji flag subset; removed Google Fonts requests.
+- ESPN logos/headshots resized through the ESPN combiner at 160 px at the API mapping layer (100-250 KB -> 7-27 KB).
+- Lighthouse: Home perf 39->48, LCP 15.1s->6.9s, 2,941->1,104 KB; Cricket perf 31->52, LCP 17.7s->6.1s, TBT 15.2s->0.94s, 3,116->937 KB.
+- Final Phase 1 crawl: 5,970/5,970 URLs clean, 0 issues.
+- Routine Vercel deploys now use --archive=tgz to avoid the upload quota.

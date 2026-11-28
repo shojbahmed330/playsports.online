@@ -181,6 +181,7 @@ bun run audit:static
 
 ### Remaining Phase 1 queue
 
+- [x] Full post-fix crawl: **5,970 / 5,970 URLs clean, 0 issues** (222 sitemaps, 0 failures).
 - [ ] Review 222 sitemap children; consolidate only if GSC shows all Success.
 - [ ] Apply a real thin-content gate (data rows + unique prose), not raw word count.
 - [ ] CWV: hero LCP, Cricket TBT, client data fetch, image sizes; measure before/after.
@@ -188,6 +189,28 @@ bun run audit:static
 - [ ] News: evergreen finals/classics; author/date schema; keep current recaps redirecting.
 - [ ] GSC/Bing/GA4 baseline (owner account access required).
 - [ ] Fix the consent banner copy in `site_settings.consent.banner_text` (still “AllSportsLive” in the live DB; code fallback already says PlaySports).
+
+---
+
+## 9. Phase 2 progress — Core Web Vitals (2026-11-29)
+
+Two contained fixes removed most of the page weight:
+
+1. **Emoji font replaced.** The site loaded Google’s Noto Color Emoji (2+ MB across many woff2 chunks) just to render flag emoji on Windows. Replaced with a self-hosted 78 KB `TwemojiCountryFlags.woff2` subset + unicode-range. No `fonts.googleapis.com` request remains; the font is cached `immutable` for a year.
+2. **ESPN images resized server-side.** All ESPN team logos and player headshots now go through the ESPN combiner (`w=160&h=160`), cutting a 115 KB crest to ~7–20 KB. Applied at the API mapping layer (`src/lib/espn-image.ts`), so every list, card and hero benefits.
+
+| Page | Perf | LCP | TBT | CLS | Total bytes |
+|---|---|---|---|---|---|
+| Home before | 39 | 15.1s | 3.0s | 0.003 | 2,941 KB |
+| Home after | **48** | **6.9s** | **1.7s** | 0.003 | **1,104 KB** |
+| Cricket before | 31 | 17.7s | 15.2s | 0.034 | 3,116 KB |
+| Cricket after | **52** | **6.1s** | **0.94s** | 0.000 | **937 KB** |
+
+Still above the 2.5 s LCP target; the remaining delay is hydration/main-thread work (React boot ~3 s) and the consent/toast element that Lighthouse picks as LCP. Next Phase 2 work: route-level lazy loading below the fold, reduce hydration on Home/Cricket, and style/layout cost.
+
+### Deploy note
+
+Vercel’s free upload quota can reject deploys after many file uploads. Use `npx vercel deploy --yes --archive=tgz` for routine deploys.
 
 ---
 
@@ -199,7 +222,7 @@ bun run audit:static
 - [x] Critical duplicate-canonical bug found and fixed.
 - [x] Lab CWV baseline captured.
 - [x] Phase 1 index hygiene: canonical, H1 and duplicate-title fixes shipped.
+- [x] Full post-fix crawl: **5,970 / 5,970 clean, 0 issues**.
 - [ ] GSC/Bing/GA4 baseline (owner account access required).
-- [ ] Post-fix full crawl reviewed (running).
 
 **Status:** Phase 0 baseline and guardrails shipped; Phase 1 index-hygiene fixes deployed and spot-verified. GSC/Bing/GA4 activation needs owner login.

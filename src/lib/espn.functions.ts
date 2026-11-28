@@ -16,6 +16,7 @@ function setEdgeCache(hasLive: boolean) {
 }
 
 import { cachedFetch } from "@/lib/sports-cache";
+import { espnLogo, espnHeadshot } from "@/lib/espn-image";
 
 // ESPN's public "site.api" — same source ESPN.com itself uses.
 // No API key, works on Cloudflare Workers (pure fetch).
@@ -118,7 +119,7 @@ function mapCompetitor(c: any): SportTeam {
     name: t.displayName ?? t.name ?? "",
     shortName: t.shortDisplayName ?? t.name ?? "",
     abbr: t.abbreviation ?? "",
-    logo: t.logo ?? t.logos?.[0]?.href ?? null,
+    logo: espnLogo(t.logo ?? t.logos?.[0]?.href ?? null),
     color: t.color ? `#${t.color}` : null,
     score: c?.score != null ? Number(c.score) : null,
     record,
@@ -196,7 +197,7 @@ export const getStandings = createServerFn({ method: "GET" })
         teamId: String(e?.team?.id ?? ""),
         team: e?.team?.displayName ?? e?.team?.name ?? "",
         abbr: e?.team?.abbreviation ?? "",
-        logo: e?.team?.logos?.[0]?.href ?? e?.team?.logo ?? null,
+        logo: espnLogo(e?.team?.logos?.[0]?.href ?? e?.team?.logo ?? null),
         gamesPlayed: num("gamesPlayed", "gamesplayed", "GP"),
         wins: num("wins") ?? 0,
         losses: num("losses") ?? 0,
@@ -353,7 +354,7 @@ export const getCompetitionTeams = createServerFn({ method: "GET" })
           name: t.displayName ?? t.name ?? "",
           shortName: t.shortDisplayName ?? t.nickname ?? t.name ?? "",
           abbr: t.abbreviation ?? "",
-          logo: t.logos?.[0]?.href ?? t.logo ?? null,
+          logo: espnLogo(t.logos?.[0]?.href ?? t.logo ?? null),
           color: t.color ? `#${t.color}` : null,
           location: t.location ?? null,
         };
@@ -392,7 +393,7 @@ export const getCompetitionLeaders = createServerFn({ method: "GET" })
           athleteId: l?.athlete?.id ? String(l.athlete.id) : null,
           athlete: l?.athlete?.displayName ?? l?.displayName ?? "",
           team: l?.team?.displayName ?? l?.team?.name ?? null,
-          teamLogo: l?.team?.logos?.[0]?.href ?? l?.team?.logo ?? null,
+          teamLogo: espnLogo(l?.team?.logos?.[0]?.href ?? l?.team?.logo ?? null),
           value: l?.displayValue ?? String(l?.value ?? ""),
         })),
       })).filter((c) => c.leaders.length > 0);
@@ -444,7 +445,7 @@ export const getCompetitionTeam = createServerFn({ method: "GET" })
         displayName: t.displayName ?? t.name ?? "",
         shortName: t.shortDisplayName ?? t.nickname ?? t.name ?? "",
         abbr: t.abbreviation ?? "",
-        logo: t.logos?.[0]?.href ?? t.logo ?? null,
+        logo: espnLogo(t.logos?.[0]?.href ?? t.logo ?? null),
         color: t.color ? `#${t.color}` : null,
         location: t.location ?? null,
         venue: t?.franchise?.venue?.fullName ?? t?.venue?.fullName ?? null,
@@ -508,13 +509,13 @@ export const getCompetitionPlayer = createServerFn({ method: "GET" })
         age: typeof a?.age === "number" ? a.age : null,
         height: a?.displayHeight ?? null,
         weight: a?.displayWeight ?? null,
-        headshot: a?.headshot?.href ?? null,
+        headshot: espnHeadshot(a?.headshot?.href ?? null),
         citizenship: a?.citizenship ?? a?.birthPlace?.country ?? null,
         team: teamRaw
           ? {
               id: String(teamRaw?.id ?? ""),
               name: teamRaw?.displayName ?? teamRaw?.name ?? "",
-              logo: teamRaw?.logos?.[0]?.href ?? teamRaw?.logo ?? null,
+              logo: espnLogo(teamRaw?.logos?.[0]?.href ?? teamRaw?.logo ?? null),
             }
           : null,
         stats: statsRaw.slice(0, 12).map((s: any) => ({
@@ -591,14 +592,14 @@ export const getCompetitionTeamSeason = createServerFn({ method: "GET" })
           home: {
             id: String(h?.team?.id ?? h?.id ?? ""),
             name: h?.team?.displayName ?? h?.team?.name ?? "",
-            logo: h?.team?.logos?.[0]?.href ?? h?.team?.logo ?? null,
+            logo: espnLogo(h?.team?.logos?.[0]?.href ?? h?.team?.logo ?? null),
             score: parse(h),
             winner: typeof h?.winner === "boolean" ? h.winner : null,
           },
           away: {
             id: String(a?.team?.id ?? a?.id ?? ""),
             name: a?.team?.displayName ?? a?.team?.name ?? "",
-            logo: a?.team?.logos?.[0]?.href ?? a?.team?.logo ?? null,
+            logo: espnLogo(a?.team?.logos?.[0]?.href ?? a?.team?.logo ?? null),
             score: parse(a),
             winner: typeof a?.winner === "boolean" ? a.winner : null,
           },
@@ -625,7 +626,7 @@ export const getCompetitionTeamSeason = createServerFn({ method: "GET" })
       const season: TeamSeasonDTO = {
         teamId,
         teamName: teamRaw?.displayName ?? teamRaw?.name ?? "",
-        logo: teamRaw?.logos?.[0]?.href ?? teamRaw?.logo ?? null,
+        logo: espnLogo(teamRaw?.logos?.[0]?.href ?? teamRaw?.logo ?? null),
         year: data.year,
         matches: matches.sort((x, y) => new Date(x.date).getTime() - new Date(y.date).getTime()),
         summary,

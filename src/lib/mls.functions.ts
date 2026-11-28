@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { espnLogo, espnHeadshot } from "@/lib/espn-image";
 import { setResponseHeader } from "@tanstack/react-start/server";
 import { cachedFetch } from "@/lib/sports-cache";
 
@@ -269,7 +270,7 @@ function mapEvent(e: any) {
       name: t.displayName ?? t.name ?? "",
       shortName: t.shortDisplayName ?? t.name ?? "",
       abbr: t.abbreviation ?? "",
-      logo: t.logo ?? t.logos?.[0]?.href ?? null,
+      logo: espnLogo(t.logo ?? t.logos?.[0]?.href ?? null),
       color: t.color ? `#${t.color}` : null,
       score: c?.score != null ? Number(c.score) : null,
       record,
@@ -309,7 +310,7 @@ export const getMlsTeams = createServerFn({ method: "GET" })
           name: t.displayName ?? "",
           shortName: t.shortDisplayName ?? t.name ?? "",
           abbr: t.abbreviation ?? "",
-          logo: t.logos?.[0]?.href ?? null,
+          logo: espnLogo(t.logos?.[0]?.href ?? null),
           color: t.color ? `#${t.color}` : null,
           alt: t.alternateColor ? `#${t.alternateColor}` : null,
           location: t.location ?? "",
@@ -344,7 +345,7 @@ export const getMlsTeam = createServerFn({ method: "GET" })
         name: t.displayName ?? "",
         shortName: t.shortDisplayName ?? "",
         abbr: t.abbreviation ?? "",
-        logo: t.logos?.[0]?.href ?? null,
+        logo: espnLogo(t.logos?.[0]?.href ?? null),
         color: t.color ? `#${t.color}` : null,
         alt: t.alternateColor ? `#${t.alternateColor}` : null,
         location: t.location ?? "",
@@ -365,7 +366,7 @@ export const getMlsTeam = createServerFn({ method: "GET" })
           displayValue: top.displayValue ?? "",
           athleteId: top.athlete?.id ? String(top.athlete.id) : null,
           athleteName: top.athlete?.displayName ?? top.athlete?.shortName ?? "",
-          headshot: top.athlete?.headshot?.href ?? null,
+          headshot: espnHeadshot(top.athlete?.headshot?.href ?? null),
           position: top.athlete?.position?.abbreviation ?? null,
         });
       }
@@ -384,7 +385,7 @@ export const getMlsTeam = createServerFn({ method: "GET" })
             type: inj.type?.description ?? null,
             detail: inj.details?.detail ?? inj.shortComment ?? inj.longComment ?? null,
             date: inj.date ?? null,
-            headshot: a.headshot?.href ?? null,
+            headshot: espnHeadshot(a.headshot?.href ?? null),
           });
         }
       }
@@ -413,7 +414,7 @@ export const getMlsTeam = createServerFn({ method: "GET" })
             id: String(opp?.team?.id ?? ""),
             abbr: opp?.team?.abbreviation ?? "",
             name: opp?.team?.displayName ?? opp?.team?.name ?? "",
-            logo: opp?.team?.logos?.[0]?.href ?? opp?.team?.logo ?? null,
+            logo: espnLogo(opp?.team?.logos?.[0]?.href ?? opp?.team?.logo ?? null),
           },
           homeAway: isHome ? "home" as const : "away" as const,
           result,
@@ -434,7 +435,7 @@ export const getMlsTeam = createServerFn({ method: "GET" })
             height: a.displayHeight ?? null,
             weight: a.displayWeight ?? null,
             age: typeof a.age === "number" ? a.age : null,
-            headshot: a.headshot?.href ?? null,
+            headshot: espnHeadshot(a.headshot?.href ?? null),
             experience: a.experience?.years != null ? `${a.experience.years} yrs` : null,
           });
         }
@@ -499,10 +500,10 @@ async function fetchMlsLeaderCategory(
         athleteId: String(a?.id ?? ""),
         athleteName: a?.displayName ?? a?.shortName ?? "",
         teamAbbr: a?.teamShortName ?? null,
-        teamLogo: a?.teamLogos?.[0]?.href ?? null,
+        teamLogo: espnLogo(a?.teamLogos?.[0]?.href ?? null),
         value: String(value ?? ""),
         position: a?.position?.abbreviation ?? null,
-        headshot: a?.headshot?.href ?? null,
+        headshot: espnHeadshot(a?.headshot?.href ?? null),
       };
     });
     return { key, label, group, entries };
@@ -590,9 +591,9 @@ export const getMlsAthlete = createServerFn({ method: "GET" })
           id: String(team.id ?? ""),
           name: team.displayName ?? team.name ?? "",
           abbr: team.abbreviation ?? "",
-          logo: team.logos?.[0]?.href ?? team.logo ?? null,
+          logo: espnLogo(team.logos?.[0]?.href ?? team.logo ?? null),
         } : null,
-        headshot: a.headshot?.href ?? null,
+        headshot: espnHeadshot(a.headshot?.href ?? null),
         status: a.status?.name ?? null,
         draft: a.draft?.displayText ?? null,
       };
@@ -649,7 +650,7 @@ function rowFromEntry(e: any): MlsStandingRow {
     team: t.displayName ?? t.name ?? "",
     shortName: t.shortDisplayName ?? t.name ?? "",
     abbr: t.abbreviation ?? "",
-    logo: t.logos?.[0]?.href ?? t.logo ?? null,
+    logo: espnLogo(t.logos?.[0]?.href ?? t.logo ?? null),
     seed: num("playoffSeed"),
     wins: num("wins") ?? 0,
     losses: num("losses") ?? 0,
@@ -727,7 +728,7 @@ export const getMlsGame = createServerFn({ method: "GET" })
           abbr: t.abbreviation ?? "",
           name: t.displayName ?? t.name ?? "",
           shortName: t.shortDisplayName ?? t.name ?? "",
-          logo: t.logos?.[0]?.href ?? t.logo ?? null,
+          logo: espnLogo(t.logos?.[0]?.href ?? t.logo ?? null),
           color: t.color ? `#${t.color}` : null,
           score: c?.score != null ? Number(c.score) : null,
           record: (c?.records ?? []).find?.((r: any) => r?.type === "total")?.summary ?? c?.records?.[0]?.summary ?? null,
@@ -778,7 +779,7 @@ export const getMlsGame = createServerFn({ method: "GET" })
           box.push({
             teamId: String(team.id ?? ""),
             teamAbbr: team.abbreviation ?? "",
-            teamLogo: team.logos?.[0]?.href ?? team.logo ?? null,
+            teamLogo: espnLogo(team.logos?.[0]?.href ?? team.logo ?? null),
             headers,
             rows,
             totals,
@@ -798,7 +799,7 @@ export const getMlsGame = createServerFn({ method: "GET" })
             teamAbbr: tAbbr,
             name: top.athlete.displayName ?? "",
             athleteId: String(top.athlete.id ?? ""),
-            headshot: top.athlete.headshot?.href ?? null,
+            headshot: espnHeadshot(top.athlete.headshot?.href ?? null),
             displayValue: top.displayValue ?? "",
             label: c?.shortDisplayName ?? c?.displayName ?? "",
           });

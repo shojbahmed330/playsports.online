@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { espnLogo, espnHeadshot } from "@/lib/espn-image";
 import { setResponseHeader } from "@tanstack/react-start/server";
 import { FOOTBALL_WC, liveWcYear } from "@/lib/tournament-config";
 
@@ -801,14 +802,14 @@ export const getWc2026PlayerProfile = createServerFn({ method: "GET" })
       id: Number(a?.id ?? data.playerId),
       name: a?.displayName ?? a?.fullName ?? "",
       fullName: a?.fullName ?? null,
-      headshot: pickHeadshot(a),
+      headshot: espnHeadshot(pickHeadshot(a)),
       jersey: a?.jersey ?? null,
       position: a?.position?.displayName ?? a?.position?.name ?? a?.position?.abbreviation ?? null,
       team: teamRaw
         ? {
             id: Number(teamRaw?.id ?? 0) || null,
             name: teamRaw?.displayName ?? teamRaw?.name ?? null,
-            logo: teamRaw?.logo ?? teamRaw?.logos?.[0]?.href ?? null,
+            logo: espnLogo(teamRaw?.logo ?? teamRaw?.logos?.[0]?.href ?? null),
           }
         : null,
       birthDate: a?.dateOfBirth ?? a?.birthDate ?? null,

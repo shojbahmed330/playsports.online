@@ -1,4 +1,5 @@
 ﻿import { createServerFn } from "@tanstack/react-start";
+import { espnLogo, espnHeadshot } from "@/lib/espn-image";
 import { setResponseHeader } from "@tanstack/react-start/server";
 import { isCuratedLeague, BILATERAL_SERIES_IDS } from "./cricket-leagues";
 import { getCachedOrFetch } from "./sports-cache";
@@ -250,7 +251,7 @@ function mapTeam(c: any): CricketTeam {
     name: t.displayName ?? t.name ?? "",
     shortName: t.shortDisplayName ?? t.abbreviation ?? t.name ?? "",
     abbr: t.abbreviation ?? "",
-    logo: t.logo ?? t.logos?.[0]?.href ?? null,
+    logo: espnLogo(t.logo ?? t.logos?.[0]?.href ?? null),
     color: t.color ? (String(t.color).startsWith("#") ? t.color : `#${t.color}`) : null,
     countryCode: t.countryCode ?? null,
     scoreSummary,
@@ -1035,7 +1036,7 @@ export const getCricketTeamsForLeague = createServerFn({ method: "GET" })
             id,
             name: t.displayName ?? t.name ?? "",
             abbr: t.abbreviation ?? "",
-            logo: t.logo ?? t.logos?.[0]?.href ?? null,
+            logo: espnLogo(t.logo ?? t.logos?.[0]?.href ?? null),
             color: t.color ? (String(t.color).startsWith("#") ? t.color : `#${t.color}`) : null,
             leagueId: data.leagueId,
             leagueLabel,
@@ -1369,9 +1370,9 @@ export async function fetchCricketPlayer(
       id: String(a.id ?? athleteId),
       name: a.displayName ?? a.fullName ?? "",
       shortName: a.shortName ?? a.lastName ?? "",
-      headshot: a.headshot?.href ?? null,
+      headshot: espnHeadshot(a.headshot?.href ?? null),
       team: team.displayName ?? team.name ?? team.location ?? null,
-      teamLogo: team.logos?.[0]?.href ?? team.logo ?? null,
+      teamLogo: espnLogo(team.logos?.[0]?.href ?? team.logo ?? null),
       country: team.displayName ?? team.location ?? a.citizenship ?? null,
       flag: a.flag?.href ?? null,
       position: a.position?.displayName ?? a.position?.name ?? null,
