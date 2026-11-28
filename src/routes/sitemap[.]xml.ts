@@ -4,6 +4,7 @@ import { listTeams, listPlayers, listH2H, listArchives, listCountryYears, listPl
 import { COMPETITIONS } from "@/lib/competitions";
 import { COMPETITION_EDITIONS } from "@/data/competition-editions";
 import { WC_TOURNAMENTS } from "@/data/wc_tournaments";
+import { WC2026_VENUES, venueSlug } from "@/data/wc2026_venues";
 import { programmaticCampaignUrls, programmaticTopScorerUrls } from "@/lib/seo/programmatic-pages";
 import {
   mlbProgrammaticUrls,
@@ -55,6 +56,7 @@ const FOOTBALL_SITEMAP_CATEGORIES = [
   "countries",
   "records",
   "competitions",
+  "venues",
 ] as const;
 
 type BaseSitemapPart = (typeof BASE_SITEMAP_PARTS)[number];
@@ -382,6 +384,12 @@ function footballCategoryEntries(category: FootballSitemapCategory): SitemapEntr
       return footballRecordSitemapEntries();
     case "competitions":
       return competitionSitemapEntries();
+    case "venues":
+      return WC2026_VENUES.map((v) => ({
+        path: `/football/venues/${venueSlug(v.stadium)}`,
+        changefreq: "monthly" as const,
+        priority: "0.65",
+      }));
   }
 }
 

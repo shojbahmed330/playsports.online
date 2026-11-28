@@ -48,3 +48,19 @@ export const WC2026_HOST_STATS = {
   mexico: WC2026_VENUES.filter((v) => v.countryCode === "MX").length,
   totalCapacity: WC2026_VENUES.reduce((s, v) => s + v.capacity, 0),
 };
+
+/** Stable URL slug for a venue page, e.g. "MetLife Stadium" → "metlife-stadium". */
+export function venueSlug(stadium: string): string {
+  return stadium
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\(.*?\)/g, " ")
+    .replace(/&/g, " and ")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function getVenueBySlug(slug: string): Wc2026Venue | undefined {
+  return WC2026_VENUES.find((v) => venueSlug(v.stadium) === slug);
+}

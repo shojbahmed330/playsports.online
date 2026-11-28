@@ -461,3 +461,9 @@
 - Added shared states `EmptyState`, `ErrorState`, `LoadingState`, `SectionHeader`, `InlineSpinner` in `src/components/ui/state.tsx`.
 - Added `errorMessage()` helper + tests; tests now 27/27.
 - Fixed a rules-of-hooks violation on the cross-sport team page.
+
+## SEO Phase 4 — World Cup 2026 venue cluster (2026-11-29)
+
+- Added 16 indexable venue pages at /football/venues/<slug> (MetLife, Azteca, BMO Field, etc.) with stadium facts, 2026 role, related venues, breadcrumbs and StadiumOrArena JSON-LD.
+- Venues index cards now link to each detail page; the new ootball-venues sitemap category lists all 16 URLs.
+- Fixed the nested-route trap (parent venues page had no Outlet): detail routes are un-nested via ootball.venues_. + slug, so each page gets its own H1 and one self-canonical.

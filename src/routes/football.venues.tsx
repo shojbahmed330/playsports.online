@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Users, Calendar, Trophy } from "lucide-react";
-import { WC2026_VENUES, WC2026_HOST_STATS } from "@/data/wc2026_venues";
+import { WC2026_VENUES, WC2026_HOST_STATS, venueSlug } from "@/data/wc2026_venues";
 import { EmptyState } from "@/components/ui/state";
 import { breadcrumbList, ldScript } from "@/lib/seo/jsonld";
 
@@ -125,12 +125,16 @@ function VenuesPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {byCountry[country].map((v) => (
-              <article
+              <Link
                 key={v.stadium}
-                className="rounded-2xl ring-1 ring-border bg-card p-4 space-y-2 hover:ring-indigo-400/40 transition motion-reduce:transition-none"
+                to="/football/venues/$slug"
+                params={{ slug: venueSlug(v.stadium) }}
+                className="group rounded-2xl ring-1 ring-border bg-card p-4 space-y-2 hover:ring-indigo-400/40 transition motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <div className="flex items-start justify-between gap-2">
-                  <h3 className="text-base font-bold text-white leading-snug">{v.stadium}</h3>
+                  <h3 className="text-base font-bold text-white leading-snug group-hover:text-indigo-300">
+                    {v.stadium}
+                  </h3>
                   <span className="text-lg shrink-0" aria-hidden>
                     {v.flag}
                   </span>
@@ -157,7 +161,7 @@ function VenuesPage() {
                   <Trophy aria-hidden="true" className="size-3.5 mt-0.5 shrink-0" />
                   <span>{v.role}</span>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         </section>

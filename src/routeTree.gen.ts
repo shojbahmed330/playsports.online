@@ -135,6 +135,7 @@ import { Route as FootballTeamsSlugRouteImport } from './routes/football.teams.$
 import { Route as FootballTopScorersIndexRouteImport } from './routes/football.top-scorers.index'
 import { Route as FootballTopScorersYearRouteImport } from './routes/football.top-scorers.$year'
 import { Route as FootballTournamentsYearRouteImport } from './routes/football.tournaments.$year'
+import { Route as FootballVenuesSlugRouteImport } from './routes/football.venues_.$slug'
 import { Route as MlbGameIdRouteImport } from './routes/mlb.game.$id'
 import { Route as MlbPlayerIdRouteImport } from './routes/mlb.player.$id'
 import { Route as MlbPlayersSlugRouteImport } from './routes/mlb.players_.$slug'
@@ -824,6 +825,11 @@ const FootballTournamentsYearRoute = FootballTournamentsYearRouteImport.update({
   path: '/tournaments/$year',
   getParentRoute: () => FootballRoute,
 } as any)
+const FootballVenuesSlugRoute = FootballVenuesSlugRouteImport.update({
+  id: '/venues_/$slug',
+  path: '/venues/$slug',
+  getParentRoute: () => FootballRoute,
+} as any)
 const MlbGameIdRoute = MlbGameIdRouteImport.update({
   id: '/game/$id',
   path: '/game/$id',
@@ -1235,6 +1241,7 @@ export interface FileRoutesByFullPath {
   '/football/teams/$slug': typeof FootballTeamsSlugRoute
   '/football/top-scorers/$year': typeof FootballTopScorersYearRoute
   '/football/tournaments/$year': typeof FootballTournamentsYearRoute
+  '/football/venues/$slug': typeof FootballVenuesSlugRoute
   '/mlb/game/$id': typeof MlbGameIdRoute
   '/mlb/player/$id': typeof MlbPlayerIdRoute
   '/mlb/players/$slug': typeof MlbPlayersSlugRoute
@@ -1407,6 +1414,7 @@ export interface FileRoutesByTo {
   '/football/teams/$slug': typeof FootballTeamsSlugRoute
   '/football/top-scorers/$year': typeof FootballTopScorersYearRoute
   '/football/tournaments/$year': typeof FootballTournamentsYearRoute
+  '/football/venues/$slug': typeof FootballVenuesSlugRoute
   '/mlb/game/$id': typeof MlbGameIdRoute
   '/mlb/player/$id': typeof MlbPlayerIdRoute
   '/mlb/players/$slug': typeof MlbPlayersSlugRoute
@@ -1591,6 +1599,7 @@ export interface FileRoutesById {
   '/football/teams/$slug': typeof FootballTeamsSlugRoute
   '/football/top-scorers/$year': typeof FootballTopScorersYearRoute
   '/football/tournaments/$year': typeof FootballTournamentsYearRoute
+  '/football/venues_/$slug': typeof FootballVenuesSlugRoute
   '/mlb/game/$id': typeof MlbGameIdRoute
   '/mlb/player/$id': typeof MlbPlayerIdRoute
   '/mlb/players_/$slug': typeof MlbPlayersSlugRoute
@@ -1777,6 +1786,7 @@ export interface FileRouteTypes {
     | '/football/teams/$slug'
     | '/football/top-scorers/$year'
     | '/football/tournaments/$year'
+    | '/football/venues/$slug'
     | '/mlb/game/$id'
     | '/mlb/player/$id'
     | '/mlb/players/$slug'
@@ -1949,6 +1959,7 @@ export interface FileRouteTypes {
     | '/football/teams/$slug'
     | '/football/top-scorers/$year'
     | '/football/tournaments/$year'
+    | '/football/venues/$slug'
     | '/mlb/game/$id'
     | '/mlb/player/$id'
     | '/mlb/players/$slug'
@@ -2132,6 +2143,7 @@ export interface FileRouteTypes {
     | '/football/teams/$slug'
     | '/football/top-scorers/$year'
     | '/football/tournaments/$year'
+    | '/football/venues_/$slug'
     | '/mlb/game/$id'
     | '/mlb/player/$id'
     | '/mlb/players_/$slug'
@@ -3142,6 +3154,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FootballTournamentsYearRouteImport
       parentRoute: typeof FootballRoute
     }
+    '/football/venues_/$slug': {
+      id: '/football/venues_/$slug'
+      path: '/venues/$slug'
+      fullPath: '/football/venues/$slug'
+      preLoaderRoute: typeof FootballVenuesSlugRouteImport
+      parentRoute: typeof FootballRoute
+    }
     '/mlb/game/$id': {
       id: '/mlb/game/$id'
       path: '/game/$id'
@@ -3728,6 +3747,7 @@ interface FootballRouteChildren {
   FootballTeamsSlugRoute: typeof FootballTeamsSlugRoute
   FootballTopScorersYearRoute: typeof FootballTopScorersYearRoute
   FootballTournamentsYearRoute: typeof FootballTournamentsYearRoute
+  FootballVenuesSlugRoute: typeof FootballVenuesSlugRoute
   FootballCampaignsIndexRoute: typeof FootballCampaignsIndexRoute
   FootballCountriesIndexRoute: typeof FootballCountriesIndexRoute
   FootballPlayersIndexRoute: typeof FootballPlayersIndexRoute
@@ -3748,6 +3768,7 @@ const FootballRouteChildren: FootballRouteChildren = {
   FootballTeamsSlugRoute: FootballTeamsSlugRoute,
   FootballTopScorersYearRoute: FootballTopScorersYearRoute,
   FootballTournamentsYearRoute: FootballTournamentsYearRoute,
+  FootballVenuesSlugRoute: FootballVenuesSlugRoute,
   FootballCampaignsIndexRoute: FootballCampaignsIndexRoute,
   FootballCountriesIndexRoute: FootballCountriesIndexRoute,
   FootballPlayersIndexRoute: FootballPlayersIndexRoute,

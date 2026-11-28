@@ -123,3 +123,9 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Added /editorial-policy and /corrections (canonical, footer links, sitemap-core).
 - News recaps show By PlaySports Editorial plus real article:modified_time/author/section meta.
 - seo-health now returns ok:true when IndexNow auto-ping is ready (cron anon key); manual secret optional.
+
+## SEO Phase 4 - World Cup 2026 venue cluster (2026-11-29)
+
+- 16 venue detail pages at /football/venues/<slug> with StadiumOrArena JSON-LD, breadcrumbs, facts and related-venue links.
+- Venues index links to details; football-venues sitemap category added (16 URLs).
+- Un-nested venue detail route to avoid inheriting the index canonical/H1.
