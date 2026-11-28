@@ -216,6 +216,16 @@ Vercel’s free upload quota can reject deploys after many file uploads. Use `np
 
 ---
 
+## 10. Phase 3 progress — trust and E-E-A-T (2026-11-29)
+
+- **Editorial policy** (`/editorial-policy`): data sources, AI-assisted drafting and human review, independence, advertising/affiliate separation.
+- **Corrections policy** (`/corrections`): how to report a wrong score/stat, verification steps, response times, what we will not change.
+- Both pages are indexable, canonical, linked in the footer and listed in `sitemap-core.xml`.
+- **News bylines:** every recap shows “By PlaySports Editorial” and real `article:modified_time` / `article:author` / `article:section` meta; the NewsArticle schema already carried the same author and dates.
+- **SEO health:** `/api/public/seo-health` now returns `ok: true` when IndexNow can ping with the cron anon key, and exposes `autoPingReady`; a manual ping secret is optional.
+
+---
+
 ## 9. Phase 0 exit criteria
 
 - [x] Full URL inventory captured.

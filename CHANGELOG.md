@@ -1,5 +1,11 @@
 # Changelog
 
+## SEO Phase 3 — trust and E-E-A-T (2026-11-29)
+
+- Added `/editorial-policy` (sources, AI-assisted drafting and human review, independence, advertising) and `/corrections` (how to report a wrong score/stat, verification, response times). Both are indexable, canonical, in the footer and in `sitemap-core.xml`.
+- News recaps now show **By PlaySports Editorial** and emit real `article:modified_time`, `article:author` and `article:section` meta alongside the existing NewsArticle schema.
+- `/api/public/seo-health` now reports `ok: true` when IndexNow can ping via the cron anon key; `autoPingReady` is exposed and the manual ping secret is optional.
+
 ## SEO Phase 2 — Core Web Vitals (2026-11-29)
 
 - Replaced Google’s Noto Color Emoji webfont (2+ MB of woff2 chunks) with a self-hosted 78 KB Twemoji flag subset (`unicode-range` limited to flags) served with a one-year immutable cache. No Google Fonts request remains.

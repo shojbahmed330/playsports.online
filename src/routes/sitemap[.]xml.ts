@@ -80,6 +80,8 @@ const STATIC_ROUTES: SitemapEntry[] = [
   // Trust / info
   { path: "/about", changefreq: "monthly", priority: "0.4" },
   { path: "/contact", changefreq: "monthly", priority: "0.4" },
+  { path: "/editorial-policy", changefreq: "yearly", priority: "0.4" },
+  { path: "/corrections", changefreq: "yearly", priority: "0.4" },
   { path: "/privacy", changefreq: "monthly", priority: "0.3" },
   { path: "/terms", changefreq: "monthly", priority: "0.3" },
   { path: "/cookies", changefreq: "monthly", priority: "0.3" },

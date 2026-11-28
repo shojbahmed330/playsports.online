@@ -117,3 +117,9 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Routine Vercel deploys now use --archive=tgz to avoid the upload quota.
 
 - Home hero now has a visible H1 and the cookie banner is compact; LCP moved to the early H1. Final lab: Home perf 70/LCP 2.14s, Cricket 71/2.43s, News 83/1.38s.
+
+## SEO Phase 3 - trust and E-E-A-T (2026-11-29)
+
+- Added /editorial-policy and /corrections (canonical, footer links, sitemap-core).
+- News recaps show By PlaySports Editorial plus real article:modified_time/author/section meta.
+- seo-health now returns ok:true when IndexNow auto-ping is ready (cron anon key); manual secret optional.

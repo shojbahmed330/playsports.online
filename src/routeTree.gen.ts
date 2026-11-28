@@ -17,8 +17,10 @@ import { Route as AdsDottxtRouteImport } from './routes/ads[.]txt'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as CricketRouteImport } from './routes/cricket'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
+import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
 import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
 import { Route as FootballRouteImport } from './routes/football'
 import { Route as MineRouteImport } from './routes/mine'
@@ -230,6 +232,11 @@ const CookiesRoute = CookiesRouteImport.update({
   path: '/cookies',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CorrectionsRoute = CorrectionsRouteImport.update({
+  id: '/corrections',
+  path: '/corrections',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CricketRoute = CricketRouteImport.update({
   id: '/cricket',
   path: '/cricket',
@@ -238,6 +245,11 @@ const CricketRoute = CricketRouteImport.update({
 const DisclaimerRoute = DisclaimerRouteImport.update({
   id: '/disclaimer',
   path: '/disclaimer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
+  id: '/editorial-policy',
+  path: '/editorial-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FeedDotxmlRoute = FeedDotxmlRouteImport.update({
@@ -1117,8 +1129,10 @@ export interface FileRoutesByFullPath {
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
   '/cookies': typeof CookiesRoute
+  '/corrections': typeof CorrectionsRoute
   '/cricket': typeof CricketRouteWithChildren
   '/disclaimer': typeof DisclaimerRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/feed.xml': typeof FeedDotxmlRoute
   '/football': typeof FootballRouteWithChildren
   '/mine': typeof MineRoute
@@ -1299,7 +1313,9 @@ export interface FileRoutesByTo {
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
   '/cookies': typeof CookiesRoute
+  '/corrections': typeof CorrectionsRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/feed.xml': typeof FeedDotxmlRoute
   '/mine': typeof MineRoute
   '/players': typeof PlayersRoute
@@ -1469,8 +1485,10 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
   '/cookies': typeof CookiesRoute
+  '/corrections': typeof CorrectionsRoute
   '/cricket': typeof CricketRouteWithChildren
   '/disclaimer': typeof DisclaimerRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/feed.xml': typeof FeedDotxmlRoute
   '/football': typeof FootballRouteWithChildren
   '/mine': typeof MineRoute
@@ -1653,8 +1671,10 @@ export interface FileRouteTypes {
     | '/auth'
     | '/contact'
     | '/cookies'
+    | '/corrections'
     | '/cricket'
     | '/disclaimer'
+    | '/editorial-policy'
     | '/feed.xml'
     | '/football'
     | '/mine'
@@ -1835,7 +1855,9 @@ export interface FileRouteTypes {
     | '/auth'
     | '/contact'
     | '/cookies'
+    | '/corrections'
     | '/disclaimer'
+    | '/editorial-policy'
     | '/feed.xml'
     | '/mine'
     | '/players'
@@ -2004,8 +2026,10 @@ export interface FileRouteTypes {
     | '/auth'
     | '/contact'
     | '/cookies'
+    | '/corrections'
     | '/cricket'
     | '/disclaimer'
+    | '/editorial-policy'
     | '/feed.xml'
     | '/football'
     | '/mine'
@@ -2187,8 +2211,10 @@ export interface RootRouteChildren {
   AuthRoute: typeof AuthRoute
   ContactRoute: typeof ContactRoute
   CookiesRoute: typeof CookiesRoute
+  CorrectionsRoute: typeof CorrectionsRoute
   CricketRoute: typeof CricketRouteWithChildren
   DisclaimerRoute: typeof DisclaimerRoute
+  EditorialPolicyRoute: typeof EditorialPolicyRoute
   FeedDotxmlRoute: typeof FeedDotxmlRoute
   FootballRoute: typeof FootballRouteWithChildren
   MineRoute: typeof MineRoute
@@ -2290,6 +2316,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CookiesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/corrections': {
+      id: '/corrections'
+      path: '/corrections'
+      fullPath: '/corrections'
+      preLoaderRoute: typeof CorrectionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cricket': {
       id: '/cricket'
       path: '/cricket'
@@ -2302,6 +2335,13 @@ declare module '@tanstack/react-router' {
       path: '/disclaimer'
       fullPath: '/disclaimer'
       preLoaderRoute: typeof DisclaimerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/editorial-policy': {
+      id: '/editorial-policy'
+      path: '/editorial-policy'
+      fullPath: '/editorial-policy'
+      preLoaderRoute: typeof EditorialPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/feed.xml': {
@@ -3885,8 +3925,10 @@ const rootRouteChildren: RootRouteChildren = {
   AuthRoute: AuthRoute,
   ContactRoute: ContactRoute,
   CookiesRoute: CookiesRoute,
+  CorrectionsRoute: CorrectionsRoute,
   CricketRoute: CricketRouteWithChildren,
   DisclaimerRoute: DisclaimerRoute,
+  EditorialPolicyRoute: EditorialPolicyRoute,
   FeedDotxmlRoute: FeedDotxmlRoute,
   FootballRoute: FootballRouteWithChildren,
   MineRoute: MineRoute,

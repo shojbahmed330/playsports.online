@@ -21,6 +21,8 @@ const INFO = [
   { to: "/news", label: "News & Recaps" },
   { to: "/about", label: "About Us" },
   { to: "/contact", label: "Contact" },
+  { to: "/editorial-policy", label: "Editorial Policy" },
+  { to: "/corrections", label: "Corrections" },
   { to: "/privacy", label: "Privacy Policy" },
   { to: "/terms", label: "Terms of Service" },
   { to: "/disclaimer", label: "Disclaimer" },

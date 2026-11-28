@@ -45,6 +45,9 @@ export const Route = createFileRoute("/news/$slug")({
         { property: "og:image", content: image },
         { property: "og:site_name", content: "PlaySports" },
         { property: "article:published_time", content: article.updatedAt },
+        { property: "article:modified_time", content: article.updatedAt },
+        { property: "article:author", content: "PlaySports Editorial" },
+        { property: "article:section", content: article.sport },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: article.headline },
         { name: "twitter:description", content: article.metaDescription ?? article.summary },
@@ -137,6 +140,7 @@ function NewsArticlePage() {
                 <CalendarDays className="size-3" aria-hidden="true" />{" "}
                 {formatNewsDate(article.updatedAt)}
               </span>
+              <span className="text-muted-foreground">By PlaySports Editorial</span>
               <span className="inline-flex items-center gap-1 text-muted-foreground">
                 <Clock3 className="size-3" aria-hidden="true" /> {readMinutes} min read
               </span>
