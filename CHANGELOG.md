@@ -1,5 +1,20 @@
 # Changelog
 
+## SEO Phase 1 — index hygiene (2026-11-29)
+
+- **MLB player profiles fixed:** `mlb.players.$slug.tsx` was nested under the leaders page (no `<Outlet>`), so every profile rendered the leaderboard and inherited the parent canonical. Renamed to `mlb.players_.$slug.tsx`; profiles now render the player H1 and one self-canonical.
+- **One H1 per page:** MLB/NBA/NHL/MLS heroes and the shared `CompetitionHero` demote their title to a `<div>` on routes with their own H1. Fixes 273 duplicate-H1 pages (finals, championships, team/player history, records, news, Euro/Copa pages).
+- **Duplicate titles fixed:** `buildCompetitionHead()` accepts a season override; edition and team-season pages now title the actual year, not the current 2028 season (95 pages).
+- **No fake freshness:** removed build-time `article:modified_time`, `og:updated_time`, `last-modified` from `leaf-head.ts` and `buildCompetitionHead()`; `LastUpdated` renders only with a real content timestamp.
+- `/premium` is now `noindex, follow`; edition heroes show the edition year (e.g. Euro 2024); fixed NHL/MLS hero league-name copy.
+
+## SEO Phase 0 — baseline and guardrails (2026-11-29)
+
+- Added `scripts/seo-baseline.mjs`, `scripts/seo-guard.mjs`, `scripts/seo-pagespeed.mjs`, npm scripts and a daily SEO guard workflow.
+- Baseline: 222 sitemaps, 5,967 unique URLs, 643 issues; fixed the critical duplicate canonical on all MLB/NBA/NHL/MLS child pages (parent layouts no longer emit a hub canonical; four child pages verified with exactly one self-canonical).
+- Added `SEO_BASELINE.md` with issue counts, Lighthouse lab CWV and GSC/Bing/GA4 owner actions.
+- Remaining Phase 1 (shipped in the next section): 273 multiple-H1 pages, 95 duplicate titles, real lastmod, sitemap consolidation review.
+
 ## Premium USDT BEP20 checkout (2026-11-29)
 
 - `/premium` now supports 1/3/6/12-month plans paid in **USDT BEP20**: admin-configured wallet, exact USDT amount, transaction-hash submission and per-user payment history.

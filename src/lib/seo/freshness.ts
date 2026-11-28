@@ -1,10 +1,11 @@
-// Content freshness signals. Uses module-load ISO timestamp — stable per
-// deploy on the server, resets on client hydration but the SSR-rendered
-// meta is what crawlers see.
+// Real content freshness helpers.
+//
+// Do NOT advertise deploy/build time as "last updated": every timestamp must
+// come from the underlying data (article updatedAt, match update, records
+// review, player stats sync). Pages without a real timestamp simply omit the
+// freshness signal.
 
-export const BUILD_ISO: string = new Date().toISOString();
-
-export function formatFreshDate(iso: string = BUILD_ISO): string {
+export function formatFreshDate(iso: string): string {
   try {
     return new Date(iso).toLocaleDateString("en-US", {
       year: "numeric",
@@ -16,12 +17,16 @@ export function formatFreshDate(iso: string = BUILD_ISO): string {
   }
 }
 
-// Meta tags advertising last-updated time to crawlers and social platforms.
-export function freshnessMeta(section?: string): Array<Record<string, string>> {
+// Meta tags advertising a real last-updated time to crawlers and social
+// platforms. Callers must pass the timestamp of the underlying content.
+export function freshnessMeta(
+  updatedAt: string,
+  section?: string,
+): Array<Record<string, string>> {
   const meta: Array<Record<string, string>> = [
-    { property: "article:modified_time", content: BUILD_ISO },
-    { property: "og:updated_time", content: BUILD_ISO },
-    { name: "last-modified", content: BUILD_ISO },
+    { property: "article:modified_time", content: updatedAt },
+    { property: "og:updated_time", content: updatedAt },
+    { name: "last-modified", content: updatedAt },
   ];
   if (section) meta.push({ property: "article:section", content: section });
   return meta;

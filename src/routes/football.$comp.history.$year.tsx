@@ -55,6 +55,7 @@ export const Route = createFileRoute("/football/$comp/history/$year")({
       comp,
       section: "Edition",
       path: `/football/${comp.slug}/history/${loaderData.year}`,
+      season: loaderData.year,
       descriptionOverride:
         winner && winner !== "TBD"
           ? `${comp.name} ${label} — ${winner} won. Full recap: final, top scorer, host and more.`
@@ -109,7 +110,7 @@ function EditionPage() {
   const e = data.edition;
 
   return (
-    <CompetitionPageShell comp={comp}>
+    <CompetitionPageShell comp={comp} season={data.year}>
       <div className="mb-6">
         <Link
           to="/football/$comp/history"

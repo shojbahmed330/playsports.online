@@ -33,6 +33,7 @@ export const Route = createFileRoute("/football/$comp/teams/$teamId/season-{$yea
       comp,
       section: "Team",
       path: `/football/${comp.slug}/teams/${params.teamId}/season-${params.year}`,
+      season: loaderData.year,
       descriptionOverride: `Team's ${comp.name} ${label} run — every match, result and total.`,
     });
   },
@@ -78,7 +79,7 @@ function TeamSeasonPage() {
   const s = q.data?.season;
 
   return (
-    <CompetitionPageShell comp={comp}>
+    <CompetitionPageShell comp={comp} season={data.year}>
       <div className="mb-4 text-sm">
         <Link
           to="/football/$comp/teams/$teamId"

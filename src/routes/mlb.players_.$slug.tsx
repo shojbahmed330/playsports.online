@@ -9,7 +9,7 @@ import { relatedForLeaguePlayer } from "@/lib/seo/related";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
 
-export const Route = createFileRoute("/mlb/players/$slug")({
+export const Route = createFileRoute("/mlb/players_/$slug")({
   loader: ({ params }) => {
     const player = getMlbPlayerBySlug(params.slug);
     if (!player) throw notFound();

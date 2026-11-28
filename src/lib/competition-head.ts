@@ -20,20 +20,22 @@ export function buildCompetitionHead({
   section,
   path,
   descriptionOverride,
+  season: seasonOverride,
 }: {
   comp: Competition;
   section: string;
   path: string;
   descriptionOverride?: string;
+  /** Real season for archive/edition pages; defaults to the current season. */
+  season?: number;
 }) {
-  const season = formatSeasonLabel(comp, comp.currentSeason);
+  const season = formatSeasonLabel(comp, seasonOverride ?? comp.currentSeason);
   const title = `${comp.name} ${section} ${season} — PlaySports`;
   const description =
     descriptionOverride ??
     `${comp.name} ${section.toLowerCase()} for the ${season} season — live updates, team-by-team detail and complete archive.`;
   const url = `${BASE_URL}${path}`;
   const ogImage = `${BASE_URL}/og/comp/${comp.slug}.svg`;
-  const now = new Date().toISOString();
   return {
     meta: [
       { title },
@@ -44,7 +46,6 @@ export function buildCompetitionHead({
       { property: "og:type", content: "website" },
       { property: "og:image", content: ogImage },
       { property: "og:image:alt", content: `${comp.name} ${section}` },
-      { property: "article:modified_time", content: now },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },

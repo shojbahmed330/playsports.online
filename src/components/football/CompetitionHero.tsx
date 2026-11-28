@@ -1,6 +1,17 @@
+import { useRouterState } from "@tanstack/react-router";
 import { Radio, Calendar, Trophy } from "lucide-react";
 import type { Competition } from "@/lib/competitions";
 import { formatSeasonLabel } from "@/lib/competitions";
+
+// Competition sub-pages that render their own page-level H1. The shared hero
+// must not emit a second H1 on those routes. Copa's index/scores/standings and
+// the Euro teams/players indexes use dedicated heroes; Copa teams/players do
+// not, so they keep the shared hero H1.
+const COMP_OWN_H1 = [
+  /^\/football\/[^/]+\/(history|records)$/,
+  /^\/football\/copa-america(\/scores|\/standings)?$/,
+  /^\/football\/euro\/(teams|players)$/,
+];
 
 /**
  * Competition-agnostic hero. Theme driven entirely by the Competition config.
@@ -14,13 +25,18 @@ export function CompetitionHero({
   liveCount = 0,
   todayCount = 0,
   nextLabel,
+  season,
 }: {
   comp: Competition;
   liveCount?: number;
   todayCount?: number;
   nextLabel?: string | null;
+  /** Edition/season to display; defaults to the competition's current season. */
+  season?: number;
 }) {
-  const seasonLabel = formatSeasonLabel(comp, comp.currentSeason);
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const Title = COMP_OWN_H1.some((re) => re.test(pathname)) ? "div" : "h1";
+  const seasonLabel = formatSeasonLabel(comp, season ?? comp.currentSeason);
   const heroline =
     liveCount > 0
       ? `${liveCount} match${liveCount === 1 ? "" : "es"} live right now`
@@ -52,14 +68,14 @@ export function CompetitionHero({
           <div className="text-[11px] uppercase tracking-widest text-muted-foreground mb-2">
             {comp.confederation}
           </div>
-          <h1 className="text-3xl sm:text-6xl font-extrabold tracking-tight">
+          <Title className="text-3xl sm:text-6xl font-extrabold tracking-tight">
             {comp.name}{" "}
             <span
               className={`bg-gradient-to-r ${comp.hero.titleAccent} bg-clip-text text-transparent`}
             >
               {seasonLabel}
             </span>
-          </h1>
+          </Title>
           <p className="mt-3 text-sm sm:text-lg text-muted-foreground max-w-2xl px-2">
             {heroline}
           </p>

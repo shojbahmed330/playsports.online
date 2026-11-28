@@ -131,7 +131,7 @@ Run date: 2026-11-29. Machine/network-dependent, not field p75. PSI API was quot
 | News sitemap | 36 URLs; current recaps age out after 4 days | Keep redirects; add evergreen recaps |
 | Robots | Blocks `/admin`, `/auth`, `/mine`, `/premium`, `/api`, UTM/ref params | OK |
 | Search results | Noindex verified by guard | Keep out of sitemap |
-| Premium | Disallowed in robots; not noindexed | Acceptable; add noindex if it ever becomes crawlable |
+| Premium | `noindex, follow` added 2026-11-29; also robots-disallowed | Keep out of sitemap |
 
 ---
 
@@ -169,18 +169,25 @@ bun run audit:static
 
 ---
 
-## 8. Phase 1 queue (next)
+## 8. Phase 1 fixes shipped (2026-11-29)
 
-1. Re-run the full baseline after the canonical fix; close remaining `canonical-other`/`duplicate-canonical`.
-2. Fix the **273 multiple-H1** pages (audit templates; one H1 per page).
-3. Fix the **95 duplicate-title** pages (disambiguate by team/year/round).
-4. Replace `freshnessMeta()` build-time timestamps with real entity/article timestamps (and sitemap `lastmod`).
-5. Review 222 sitemap children; consolidate only if GSC shows all Success; remove noindex/non-canonical URLs.
-6. Apply a real thin-content gate (data rows + unique prose), not raw word count.
-7. Remove the home false positive from the old script (already fixed in `seo-baseline.mjs`).
-8. CWV: hero LCP, Cricket TBT, client data fetch, image sizes; measure before/after.
-9. World Cup 2026 cluster build (hub, 48 teams, groups, venues, fixtures).
-10. News: evergreen finals/classics; author/date schema; keep current recaps redirecting.
+1. **MLB player profiles un-nested.** `mlb.players.$slug.tsx` was nested under the leaders page, which had no `<Outlet>`; every `/mlb/players/<slug>` rendered the leaderboard and emitted the parent canonical. Renamed to `mlb.players_.$slug.tsx` (same pattern as `mlb.teams_.$slug.tsx`). Profiles now render the player H1 and a single self-canonical.
+2. **One H1 per page.** Sport heroes (MLB/NBA/NHL/MLS) and the shared `CompetitionHero` now demote their title to a `<div>` on routes that render their own page H1. Fixed 273 duplicate-H1 pages across finals, championships, team/player history, records, news, Euro/Copa history and records.
+3. **Duplicate titles fixed.** `buildCompetitionHead()` accepts a real `season` override; edition pages (`/football/<comp>/history/<year>`) and team-season pages now title the actual year instead of the current 2028 season (95 pages).
+4. **No fake freshness.** Removed build-time `article:modified_time`, `og:updated_time`, `last-modified` from `leaf-head.ts` and `buildCompetitionHead()`. `LastUpdated` renders only with a real content timestamp; `freshnessMeta(updatedAt)` requires one.
+5. **`/premium` noindexed** and still excluded from sitemaps.
+6. **Copy bugs:** NHL hero now says “National Hockey League” (was “National Basketball Association”); MLS hero says “Major League Soccer”.
+7. **Edition hero season:** `/football/euro/history/2024` now shows “UEFA European Championship 2024”, not 2028.
+
+### Remaining Phase 1 queue
+
+- [ ] Review 222 sitemap children; consolidate only if GSC shows all Success.
+- [ ] Apply a real thin-content gate (data rows + unique prose), not raw word count.
+- [ ] CWV: hero LCP, Cricket TBT, client data fetch, image sizes; measure before/after.
+- [ ] World Cup 2026 cluster build (hub, 48 teams, groups, venues, fixtures).
+- [ ] News: evergreen finals/classics; author/date schema; keep current recaps redirecting.
+- [ ] GSC/Bing/GA4 baseline (owner account access required).
+- [ ] Fix the consent banner copy in `site_settings.consent.banner_text` (still “AllSportsLive” in the live DB; code fallback already says PlaySports).
 
 ---
 
@@ -191,7 +198,8 @@ bun run audit:static
 - [x] Daily production guard workflow added.
 - [x] Critical duplicate-canonical bug found and fixed.
 - [x] Lab CWV baseline captured.
+- [x] Phase 1 index hygiene: canonical, H1 and duplicate-title fixes shipped.
 - [ ] GSC/Bing/GA4 baseline (owner account access required).
 - [ ] Post-fix full crawl reviewed (running).
 
-**Status:** Phase 0 baseline and guardrails shipped; GSC/Bing/GA4 activation needs owner login. Phase 1 starts with the remaining index hygiene and real freshness timestamps.
+**Status:** Phase 0 baseline and guardrails shipped; Phase 1 index-hygiene fixes deployed and spot-verified. GSC/Bing/GA4 activation needs owner login.

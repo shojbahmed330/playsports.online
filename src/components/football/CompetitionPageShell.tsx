@@ -14,12 +14,14 @@ export function CompetitionPageShell({
   liveCount = 0,
   todayCount = 0,
   nextLabel,
+  season,
   children,
 }: {
   comp: Competition;
   liveCount?: number;
   todayCount?: number;
   nextLabel?: string | null;
+  season?: number;
   children: ReactNode;
 }) {
   return (
@@ -31,6 +33,7 @@ export function CompetitionPageShell({
         liveCount={liveCount}
         todayCount={todayCount}
         nextLabel={nextLabel}
+        season={season}
       />
       <CompetitionSubNav comp={comp} />
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">{children}</main>

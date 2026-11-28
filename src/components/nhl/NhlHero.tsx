@@ -1,10 +1,19 @@
 import { useQuery } from "@tanstack/react-query";
+import { useRouterState } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { getNhlScoreboard } from "@/lib/nhl.functions";
 import { todayYmd } from "@/components/sports/DateScrubber";
 import { Radio, Calendar, CheckCircle2 } from "lucide-react";
 
+// Pages that render their own page-level H1. The hero title must not be a
+// second H1 on those routes; everywhere else it is the page's only H1.
+const NHL_OWN_H1 = [/^\/nhl\/team-history\//, /^\/nhl\/stanley-cup\//, /^\/nhl\/players\//];
+const NHL_OWN_H1_EXACT = new Set(["/nhl/champions", "/nhl/history"]);
+
 export function NhlHero() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const ownH1 = NHL_OWN_H1.some((re) => re.test(pathname)) || NHL_OWN_H1_EXACT.has(pathname);
+  const Title = ownH1 ? "div" : "h1";
   const sbFn = useServerFn(getNhlScoreboard);
   const day = todayYmd();
   const sbQ = useQuery({
@@ -47,11 +56,11 @@ export function NhlHero() {
           </div>
           <div className="min-w-0 flex-1">
             <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] sm:tracking-[0.25em] text-orange-200 font-bold">
-              National Basketball Association
+              National Hockey League
             </div>
-            <h1 className="text-xl sm:text-4xl font-extrabold tracking-tight text-white truncate">
+            <Title className="text-xl sm:text-4xl font-extrabold tracking-tight text-white truncate">
               NHL Pro Hub
-            </h1>
+            </Title>
             <p className="hidden sm:block text-sm text-white/70 mt-1">
               Live scores · Standings · Teams · Leaders · Player careers · Champions history
             </p>

@@ -135,7 +135,7 @@ import { Route as FootballTopScorersYearRouteImport } from './routes/football.to
 import { Route as FootballTournamentsYearRouteImport } from './routes/football.tournaments.$year'
 import { Route as MlbGameIdRouteImport } from './routes/mlb.game.$id'
 import { Route as MlbPlayerIdRouteImport } from './routes/mlb.player.$id'
-import { Route as MlbPlayersSlugRouteImport } from './routes/mlb.players.$slug'
+import { Route as MlbPlayersSlugRouteImport } from './routes/mlb.players_.$slug'
 import { Route as MlbRecordsCategoryRouteImport } from './routes/mlb.records.$category'
 import { Route as MlbTeamHistorySlugRouteImport } from './routes/mlb.team-history.$slug'
 import { Route as MlbTeamIdRouteImport } from './routes/mlb.team.$id'
@@ -823,9 +823,9 @@ const MlbPlayerIdRoute = MlbPlayerIdRouteImport.update({
   getParentRoute: () => MlbRoute,
 } as any)
 const MlbPlayersSlugRoute = MlbPlayersSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => MlbPlayersRoute,
+  id: '/players_/$slug',
+  path: '/players/$slug',
+  getParentRoute: () => MlbRoute,
 } as any)
 const MlbRecordsCategoryRoute = MlbRecordsCategoryRouteImport.update({
   id: '/records/$category',
@@ -1147,7 +1147,7 @@ export interface FileRoutesByFullPath {
   '/mlb/champions': typeof MlbChampionsRoute
   '/mlb/history': typeof MlbHistoryRoute
   '/mlb/news': typeof MlbNewsRoute
-  '/mlb/players': typeof MlbPlayersRouteWithChildren
+  '/mlb/players': typeof MlbPlayersRoute
   '/mlb/postseason': typeof MlbPostseasonRoute
   '/mlb/scores': typeof MlbScoresRoute
   '/mlb/standings': typeof MlbStandingsRoute
@@ -1322,7 +1322,7 @@ export interface FileRoutesByTo {
   '/mlb/champions': typeof MlbChampionsRoute
   '/mlb/history': typeof MlbHistoryRoute
   '/mlb/news': typeof MlbNewsRoute
-  '/mlb/players': typeof MlbPlayersRouteWithChildren
+  '/mlb/players': typeof MlbPlayersRoute
   '/mlb/postseason': typeof MlbPostseasonRoute
   '/mlb/scores': typeof MlbScoresRoute
   '/mlb/standings': typeof MlbStandingsRoute
@@ -1499,7 +1499,7 @@ export interface FileRoutesById {
   '/mlb/champions': typeof MlbChampionsRoute
   '/mlb/history': typeof MlbHistoryRoute
   '/mlb/news': typeof MlbNewsRoute
-  '/mlb/players': typeof MlbPlayersRouteWithChildren
+  '/mlb/players': typeof MlbPlayersRoute
   '/mlb/postseason': typeof MlbPostseasonRoute
   '/mlb/scores': typeof MlbScoresRoute
   '/mlb/standings': typeof MlbStandingsRoute
@@ -1575,7 +1575,7 @@ export interface FileRoutesById {
   '/football/tournaments/$year': typeof FootballTournamentsYearRoute
   '/mlb/game/$id': typeof MlbGameIdRoute
   '/mlb/player/$id': typeof MlbPlayerIdRoute
-  '/mlb/players/$slug': typeof MlbPlayersSlugRoute
+  '/mlb/players_/$slug': typeof MlbPlayersSlugRoute
   '/mlb/records/$category': typeof MlbRecordsCategoryRoute
   '/mlb/team-history/$slug': typeof MlbTeamHistorySlugRoute
   '/mlb/team/$id': typeof MlbTeamIdRoute
@@ -2110,7 +2110,7 @@ export interface FileRouteTypes {
     | '/football/tournaments/$year'
     | '/mlb/game/$id'
     | '/mlb/player/$id'
-    | '/mlb/players/$slug'
+    | '/mlb/players_/$slug'
     | '/mlb/records/$category'
     | '/mlb/team-history/$slug'
     | '/mlb/team/$id'
@@ -3116,12 +3116,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MlbPlayerIdRouteImport
       parentRoute: typeof MlbRoute
     }
-    '/mlb/players/$slug': {
-      id: '/mlb/players/$slug'
-      path: '/$slug'
+    '/mlb/players_/$slug': {
+      id: '/mlb/players_/$slug'
+      path: '/players/$slug'
       fullPath: '/mlb/players/$slug'
       preLoaderRoute: typeof MlbPlayersSlugRouteImport
-      parentRoute: typeof MlbPlayersRoute
+      parentRoute: typeof MlbRoute
     }
     '/mlb/records/$category': {
       id: '/mlb/records/$category'
@@ -3720,23 +3720,11 @@ const FootballRouteWithChildren = FootballRoute._addFileChildren(
   FootballRouteChildren,
 )
 
-interface MlbPlayersRouteChildren {
-  MlbPlayersSlugRoute: typeof MlbPlayersSlugRoute
-}
-
-const MlbPlayersRouteChildren: MlbPlayersRouteChildren = {
-  MlbPlayersSlugRoute: MlbPlayersSlugRoute,
-}
-
-const MlbPlayersRouteWithChildren = MlbPlayersRoute._addFileChildren(
-  MlbPlayersRouteChildren,
-)
-
 interface MlbRouteChildren {
   MlbChampionsRoute: typeof MlbChampionsRoute
   MlbHistoryRoute: typeof MlbHistoryRoute
   MlbNewsRoute: typeof MlbNewsRoute
-  MlbPlayersRoute: typeof MlbPlayersRouteWithChildren
+  MlbPlayersRoute: typeof MlbPlayersRoute
   MlbPostseasonRoute: typeof MlbPostseasonRoute
   MlbScoresRoute: typeof MlbScoresRoute
   MlbStandingsRoute: typeof MlbStandingsRoute
@@ -3744,6 +3732,7 @@ interface MlbRouteChildren {
   MlbIndexRoute: typeof MlbIndexRoute
   MlbGameIdRoute: typeof MlbGameIdRoute
   MlbPlayerIdRoute: typeof MlbPlayerIdRoute
+  MlbPlayersSlugRoute: typeof MlbPlayersSlugRoute
   MlbRecordsCategoryRoute: typeof MlbRecordsCategoryRoute
   MlbTeamHistorySlugRoute: typeof MlbTeamHistorySlugRoute
   MlbTeamIdRoute: typeof MlbTeamIdRoute
@@ -3755,7 +3744,7 @@ const MlbRouteChildren: MlbRouteChildren = {
   MlbChampionsRoute: MlbChampionsRoute,
   MlbHistoryRoute: MlbHistoryRoute,
   MlbNewsRoute: MlbNewsRoute,
-  MlbPlayersRoute: MlbPlayersRouteWithChildren,
+  MlbPlayersRoute: MlbPlayersRoute,
   MlbPostseasonRoute: MlbPostseasonRoute,
   MlbScoresRoute: MlbScoresRoute,
   MlbStandingsRoute: MlbStandingsRoute,
@@ -3763,6 +3752,7 @@ const MlbRouteChildren: MlbRouteChildren = {
   MlbIndexRoute: MlbIndexRoute,
   MlbGameIdRoute: MlbGameIdRoute,
   MlbPlayerIdRoute: MlbPlayerIdRoute,
+  MlbPlayersSlugRoute: MlbPlayersSlugRoute,
   MlbRecordsCategoryRoute: MlbRecordsCategoryRoute,
   MlbTeamHistorySlugRoute: MlbTeamHistorySlugRoute,
   MlbTeamIdRoute: MlbTeamIdRoute,

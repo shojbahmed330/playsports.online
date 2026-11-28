@@ -92,3 +92,18 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Admin → Monetize → **Crypto payments**: enable checkout, save the BEP20 wallet, review pending hashes on BscScan, approve/reject. Approval extends the user's membership from the current expiry.
 - Added `supabase/migrations/20261128190000_crypto_payments.sql` (RLS, unique tx hash, admin review columns). The table is not live until that SQL is applied in the Supabase SQL editor.
 - Price stays $3/month; no Google Play Billing.
+
+## SEO Phase 0 — baseline and guardrails (2026-11-29)
+
+- Added `scripts/seo-baseline.mjs` (full sitemap crawl + metadata/schema/issues CSV), `scripts/seo-guard.mjs` (robots/sitemap/key-page/canonical guard) and `scripts/seo-pagespeed.mjs`; npm scripts `seo:baseline`, `seo:guard`, `seo:pagespeed`; daily `.github/workflows/seo.yml`.
+- Baseline: 222 sitemaps, 5,967 unique URLs, 643 with issues. Biggest defect: MLB/NBA/NHL/MLS child pages inherited a second hub canonical; removed the parent canonical and verified one self-canonical per child. Remaining: multiple-H1 (273), duplicate titles (95), real lastmod, sitemap review.
+- Added `SEO_BASELINE.md` and Lighthouse lab baseline (Home perf 39/LCP 15.1s; Cricket 31/LCP 17.7s/TBT 15.2s). GSC/Bing/GA4 activation is an owner login action.
+
+## SEO Phase 1 — index hygiene (2026-11-29)
+
+- Fixed MLB player profiles (nested route rendered the leaderboard; renamed to mlb.players_. + slug, one self-canonical).
+- One H1 per page: sport + competition heroes demote to a div where the page has its own H1 (273 pages fixed).
+- Edition/team-season titles use the actual year (95 duplicate titles fixed).
+- Removed build-time fake freshness meta; LastUpdated requires a real timestamp.
+- /premium noindexed; fixed NHL/MLS hero league names and edition hero season.
+- Deployed and spot-verified: 1 canonical + 1 H1 on all sampled pages.

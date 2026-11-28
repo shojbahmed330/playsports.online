@@ -9,6 +9,7 @@ export const Route = createFileRoute("/premium")({
   head: () => ({
     meta: [
       { title: "Become a Supporter — PlaySports" },
+      { name: "robots", content: "noindex, follow" },
       {
         name: "description",
         content: "Support PlaySports and enjoy an ad-free experience across every sport hub.",
