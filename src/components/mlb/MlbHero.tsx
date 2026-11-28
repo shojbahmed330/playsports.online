@@ -7,7 +7,12 @@ import { Radio, Calendar, CheckCircle2 } from "lucide-react";
 
 // Pages that render their own page-level H1. The hero title must not be a
 // second H1 on those routes; everywhere else it is the page's only H1.
-const MLB_OWN_H1 = [/^\/mlb\/world-series\//, /^\/mlb\/records\//, /^\/mlb\/players\//];
+const MLB_OWN_H1 = [
+  /^\/mlb\/world-series\//,
+  /^\/mlb\/records\//,
+  /^\/mlb\/players\//,
+  /^\/mlb\/team-history\//,
+];
 const MLB_OWN_H1_EXACT = new Set([
   "/mlb/champions",
   "/mlb/history",

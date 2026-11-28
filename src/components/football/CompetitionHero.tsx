@@ -4,11 +4,10 @@ import type { Competition } from "@/lib/competitions";
 import { formatSeasonLabel } from "@/lib/competitions";
 
 // Competition sub-pages that render their own page-level H1. The shared hero
-// must not emit a second H1 on those routes. Copa's index/scores/standings and
-// the Euro teams/players indexes use dedicated heroes; Copa teams/players do
-// not, so they keep the shared hero H1.
+// must not emit a second H1 on those routes. Only Euro and Copa history/records
+// pages have their own heroes; league history/records pages rely on this one.
 const COMP_OWN_H1 = [
-  /^\/football\/[^/]+\/(history|records)$/,
+  /^\/football\/(euro|copa-america)\/(history|records)$/,
   /^\/football\/copa-america(\/scores|\/standings)?$/,
   /^\/football\/euro\/(teams|players)$/,
 ];
