@@ -29,8 +29,7 @@ export const Route = createFileRoute("/nba")({
         name: "twitter:description",
         content: "Everything NBA — live games, standings, teams, leaders and championships.",
       },
-    ],
-    links: [{ rel: "canonical", href: canonical("/nba") }],
+    ],
   }),
   component: NbaLayout,
 });

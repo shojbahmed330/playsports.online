@@ -29,8 +29,7 @@ export const Route = createFileRoute("/mlb")({
         name: "twitter:description",
         content: "Everything MLB — live games, standings, teams, leaders and World Series history.",
       },
-    ],
-    links: [{ rel: "canonical", href: canonical("/mlb") }],
+    ],
   }),
   component: MlbLayout,
 });

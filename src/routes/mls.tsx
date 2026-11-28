@@ -29,8 +29,7 @@ export const Route = createFileRoute("/mls")({
         name: "twitter:description",
         content: "Everything MLS — live games, standings, teams, leaders and championships.",
       },
-    ],
-    links: [{ rel: "canonical", href: canonical("/mls") }],
+    ],
   }),
   component: MlsLayout,
 });

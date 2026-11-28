@@ -29,8 +29,7 @@ export const Route = createFileRoute("/nhl")({
         name: "twitter:description",
         content: "Everything NHL — live games, standings, teams, leaders and championships.",
       },
-    ],
-    links: [{ rel: "canonical", href: canonical("/nhl") }],
+    ],
   }),
   component: NhlLayout,
 });

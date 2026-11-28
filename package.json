@@ -14,6 +14,9 @@
     "typecheck": "tsc --noEmit",
     "audit:static": "node scripts/audit-static.mjs",
     "audit:sitemap": "node scripts/audit-sitemap.mjs",
+    "seo:baseline": "node scripts/seo-baseline.mjs --all",
+    "seo:guard": "node scripts/seo-guard.mjs",
+    "seo:pagespeed": "node scripts/seo-pagespeed.mjs",
     "catalogue:cricket": "node scripts/generate-cricket-catalogue.mjs"
   },
   "dependencies": {
