@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { CalendarDays, ChevronRight, Clock3 } from "lucide-react";
 import { SportNav } from "@/components/sports/SportNav";
 import { Breadcrumbs } from "@/components/nav/Breadcrumbs";
@@ -11,6 +12,7 @@ import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
 
 export const Route = createFileRoute("/news/$slug")({
+  headers: evergreenHeaders,
   loader: async ({ params }) => {
     const article = await getNewsRecap(params.slug);
     if (!article) {

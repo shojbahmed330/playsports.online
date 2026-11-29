@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 import { useLegalPage } from "@/lib/site-settings";
 
@@ -27,6 +28,7 @@ We are an independent fan project. We are not affiliated with FIFA, ICC, MLB, NB
 Found a bug, missing fixture, or want to partner with us? Visit our **Contact** page — we read every message.`;
 
 export const Route = createFileRoute("/about")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "About PlaySports — Live Scores & Sports Archive" },

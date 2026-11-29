@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 import { useLegalPage } from "@/lib/site-settings";
 
@@ -48,6 +49,7 @@ These Terms are governed by the laws of the country in which the Service is oper
 Questions about these Terms? Reach us via the **Contact** page.`;
 
 export const Route = createFileRoute("/terms")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Terms of Service — PlaySports" },

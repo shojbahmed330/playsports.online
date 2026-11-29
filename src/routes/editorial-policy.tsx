@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 
 const URL = "https://www.playsports.online/editorial-policy";
@@ -32,6 +33,7 @@ Some links may earn a commission. Advertising and affiliate partners never influ
 Questions about this policy: use the **Contact** page.`;
 
 export const Route = createFileRoute("/editorial-policy")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Editorial Policy — Sources, AI Use & Accuracy | PlaySports" },

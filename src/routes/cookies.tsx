@@ -1,10 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 import { useLegalPage } from "@/lib/site-settings";
 
 const URL = "https://www.playsports.online/cookies";
 
 export const Route = createFileRoute("/cookies")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Cookie Policy — PlaySports" },

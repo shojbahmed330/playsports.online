@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { useState } from "react";
 import { Loader2, Send, Check } from "lucide-react";
 import { useServerFn } from "@tanstack/react-start";
@@ -10,6 +11,7 @@ import { submitContactMessage } from "@/lib/contact.functions";
 const URL = "https://www.playsports.online/contact";
 
 export const Route = createFileRoute("/contact")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Contact — PlaySports" },

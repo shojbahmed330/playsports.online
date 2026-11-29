@@ -1,4 +1,5 @@
 import { errorMessage } from "@/lib/error-message";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { findTeam, teamStats, listTeams, slugify } from "@/lib/seo/programmatic";
 import { canonical } from "@/lib/seo/canonical";
@@ -24,6 +25,7 @@ function formatMatchDate(value?: string): string {
 }
 
 export const Route = createFileRoute("/football/teams/$slug")({
+  headers: evergreenHeaders,
   loader: async ({ params }) => {
     const team = findTeam("football_wc", params.slug);
     if (!team) throw notFound();

@@ -1,4 +1,5 @@
 import { errorMessage } from "@/lib/error-message";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import {
   getCampaignSummary,
@@ -25,6 +26,7 @@ function formatDate(iso: string): string {
 }
 
 export const Route = createFileRoute("/football/campaigns/$slug")({
+  headers: evergreenHeaders,
   loader: ({ params }) => {
     const c = getCampaignSummary(params.slug);
     if (!c) throw notFound();

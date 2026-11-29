@@ -165,3 +165,8 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - crypto_payments table still missing (owner action).
 
 - Quick tour no longer auto-opens; football LCP improved 5.6s -> 1.93s (perf 63).
+
+## Search + caching (2026-11-30)
+
+- Instant site-wide search with recent/popular searches and cricket/2026 coverage.
+- CDN caching extended to teams, players, campaigns, news and trust pages; verified HIT.

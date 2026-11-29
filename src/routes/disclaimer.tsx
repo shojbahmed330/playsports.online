@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 import { useLegalPage } from "@/lib/site-settings";
 
@@ -38,6 +39,7 @@ If you are a rights holder and want content removed, email us via the **Contact*
 Spotted a wrong score, lineup or stat? Tell us — we publish corrections quickly. Use the **Contact** form with the page URL and what's wrong.`;
 
 export const Route = createFileRoute("/disclaimer")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Editorial & Affiliate Disclosure — PlaySports" },

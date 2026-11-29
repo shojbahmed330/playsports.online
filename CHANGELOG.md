@@ -516,3 +516,10 @@
 - The first-visit quick tour auto-opened after 600 ms as a full-screen modal; Lighthouse picked it as the LCP element (5.6s). It is now opt-in via the existing 'Replay tour' button.
 - Football lab result: perf **63**, LCP **1.93s** (was 5.6s), FCP 1.93s, CLS 0.031. The LCP is now the early-painted 'FIFA World Cup 2026' H1.
 - First-time visitors see the content immediately; the tour remains available on demand.
+
+## Site-wide instant search + page caching (2026-11-30)
+
+- Rebuilt /search as an instant, client-side index across football teams/players, World Cups, competitions, guides, 2026 venues, cricket teams/players/series and all sport hubs. Results update as you type, with recent searches (localStorage), clear button, popular searches and noindex retained.
+- Search index lives in src/lib/search-index.ts; the page only loads data when opened.
+- Extended CDN route caching to team, player, player-year, campaign, country-year, news and trust pages; verified x-vercel-cache: MISS -> HIT on team/player/about pages.
+- Fixed the search scoring bug that let every static page match a query via the +4 page boost.

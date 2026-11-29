@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 import { useLegalPage } from "@/lib/site-settings";
 
@@ -50,6 +51,7 @@ We may update this policy as the platform evolves. Material changes will be anno
 Privacy questions? Use the **Contact** page and we'll respond within 2 business days.`;
 
 export const Route = createFileRoute("/privacy")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Privacy Policy — PlaySports" },

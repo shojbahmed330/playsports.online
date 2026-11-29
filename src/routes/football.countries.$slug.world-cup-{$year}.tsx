@@ -1,4 +1,5 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { findCountryYear, teamYearStats, slugify } from "@/lib/seo/programmatic";
 import { getTournament } from "@/data/wc_tournaments";
 import { canonical } from "@/lib/seo/canonical";
@@ -9,6 +10,7 @@ import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
 
 export const Route = createFileRoute("/football/countries/$slug/world-cup-{$year}")({
+  headers: evergreenHeaders,
   loader: ({ params }) => {
     const year = Number(params.year);
     if (!Number.isFinite(year)) throw notFound();

@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { LegalLayout } from "@/components/site/LegalLayout";
 
 const URL = "https://www.playsports.online/corrections";
@@ -33,6 +34,7 @@ We aim to review correction reports within two working days. Live-match errors a
 Use the **Contact** page for corrections, data questions or partnership enquiries.`;
 
 export const Route = createFileRoute("/corrections")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Corrections Policy — Report a Data Error | PlaySports" },

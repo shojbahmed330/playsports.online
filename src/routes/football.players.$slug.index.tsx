@@ -1,4 +1,5 @@
 import { errorMessage } from "@/lib/error-message";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { useMemo } from "react";
 import { findPlayer, playerStats, listPlayers, slugify } from "@/lib/seo/programmatic";
@@ -17,6 +18,7 @@ import { useMergedCards } from "@/lib/use-merged-cards";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 
 export const Route = createFileRoute("/football/players/$slug/")({
+  headers: evergreenHeaders,
   loader: async ({ params }) => {
     const p = findPlayer("football_wc", params.slug);
     if (!p) throw notFound();

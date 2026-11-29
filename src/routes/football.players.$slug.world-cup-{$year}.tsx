@@ -1,4 +1,5 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { findPlayerYear, playerYearStats, slugify } from "@/lib/seo/programmatic";
 import { getTournament } from "@/data/wc_tournaments";
 import { canonical } from "@/lib/seo/canonical";
@@ -24,6 +25,7 @@ const STAT_ALIAS: Record<string, "goals" | "cards"> = {
 };
 
 export const Route = createFileRoute("/football/players/$slug/world-cup-{$year}")({
+  headers: evergreenHeaders,
   loader: ({ params }) => {
     const key = STAT_ALIAS[params.year];
     if (key) {
