@@ -64,6 +64,26 @@ export function liveWcYear(now: Date = new Date()): number {
   return pickCurrentWcYear(now);
 }
 
+/**
+ * Default year for the World Cup hub. A live tournament wins; otherwise show
+ * the most recently completed edition (2026 after July 2026), not the next
+ * future tournament (2030), which has no results yet.
+ */
+export function pickDefaultWcYear(now: Date = new Date()): number {
+  const ts = now.getTime();
+  const entries = Object.entries(FOOTBALL_WC.seasonWindows)
+    .map(([y, w]) => ({ year: Number(y), start: new Date(w.start).getTime(), end: new Date(w.end).getTime() }))
+    .sort((a, b) => a.year - b.year);
+
+  const live = entries.find((e) => ts >= e.start && ts <= e.end);
+  if (live) return live.year;
+
+  const completed = entries.filter((e) => ts > e.end).sort((a, b) => b.year - a.year)[0];
+  if (completed) return completed.year;
+
+  return entries.find((e) => ts < e.start)?.year ?? 2026;
+}
+
 // ---------- Other sports — date-based current season ----------
 
 type Sport = "mlb" | "nba" | "nhl" | "mls";

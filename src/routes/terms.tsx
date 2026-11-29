@@ -68,14 +68,13 @@ export const Route = createFileRoute("/terms")({
 });
 
 function Page() {
-  const { data, isLoading } = useLegalPage("legal_terms");
+  const { data } = useLegalPage("legal_terms");
   return (
     <LegalLayout
       title="Terms of Service"
       intro="The rules for using PlaySports — written in plain language."
       body={data?.body ?? ""}
-      defaultBody={DEFAULT_BODY}
-      loading={isLoading}
+      defaultBody={DEFAULT_BODY}
       updated="June 2026"
     />
   );

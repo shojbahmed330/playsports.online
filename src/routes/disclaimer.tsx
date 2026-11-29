@@ -58,14 +58,13 @@ export const Route = createFileRoute("/disclaimer")({
 });
 
 function Page() {
-  const { data, isLoading } = useLegalPage("legal_disclaimer");
+  const { data } = useLegalPage("legal_disclaimer");
   return (
     <LegalLayout
       title="Editorial & Affiliate Disclosure"
       intro="How we source data, label partnerships and keep the site free."
       body={data?.body ?? ""}
-      defaultBody={DEFAULT_BODY}
-      loading={isLoading}
+      defaultBody={DEFAULT_BODY}
       updated="June 2026"
     />
   );

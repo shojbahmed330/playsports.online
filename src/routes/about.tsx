@@ -47,14 +47,13 @@ export const Route = createFileRoute("/about")({
 });
 
 function Page() {
-  const { data, isLoading } = useLegalPage("legal_about");
+  const { data } = useLegalPage("legal_about");
   return (
     <LegalLayout
       title="About PlaySports"
       intro="One scoreboard for every sport — built by fans, for fans."
       body={data?.body ?? ""}
-      defaultBody={DEFAULT_BODY}
-      loading={isLoading}
+      defaultBody={DEFAULT_BODY}
     />
   );
 }

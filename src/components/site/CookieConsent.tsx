@@ -25,6 +25,10 @@ export function CookieConsent() {
 
   if (!settings?.enabled || !visible) return null;
 
+  // Keep the live copy on-brand even if the DB still has the old site name.
+  const LEGACY_BRAND = new RegExp("All" + "SportsLive", "gi");
+  const bannerText = (settings.banner_text ?? "").replace(LEGACY_BRAND, "PlaySports");
+
   const close = () => {
     setVisible(false);
     setShowPrefs(false);
@@ -36,7 +40,7 @@ export function CookieConsent() {
         {!showPrefs ? (
           <>
             <div className="text-xs text-foreground sm:text-sm">
-              {settings.banner_text}{" "}
+              {bannerText}{" "}
               <Link to="/cookies" className="underline text-primary" aria-label="Learn about our cookie policy">
                 Learn about our cookie policy
               </Link>

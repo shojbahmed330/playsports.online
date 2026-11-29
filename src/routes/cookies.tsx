@@ -30,14 +30,13 @@ export const Route = createFileRoute("/cookies")({
 });
 
 function Page() {
-  const { data, isLoading } = useLegalPage("legal_cookies");
+  const { data } = useLegalPage("legal_cookies");
   const openConsent = () => window.dispatchEvent(new CustomEvent("asl:consent-open"));
   return (
     <LegalLayout
       title="Cookie Policy"
       intro="What cookies we use, why we use them, and how to manage your choices."
-      body={data?.body ?? ""}
-      loading={isLoading}
+      body={data?.body ?? ""}
     >
       <div className="mt-6">
         <button

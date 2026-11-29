@@ -155,3 +155,11 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - All-time top scorers and team/player/campaign pages updated.
 - 2026 feed pinned to season 2026; groups/scorers/knockout tabs verified live.
 - Sitemap now 246 parts, all warmed with 0 failures.
+
+## UX P0 pass (2026-11-30)
+
+- Football hub defaults to 2026 archive (not 2030).
+- Legal pages SSR default content; no loading flash.
+- Consent banner shows PlaySports (legacy DB copy sanitised).
+- 390px layout verified; no page overflow.
+- crypto_payments table still missing (owner action).

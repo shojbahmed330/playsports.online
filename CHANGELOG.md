@@ -502,3 +502,11 @@
 - All-time top scorers now: Mbappé 22, Messi 21, Klose 16, Ronaldo 15, Müller/Kane 14. Updated the World Cup overview card, all-time records page, player/team/campaign/archive pages, wc_tournaments, wc_records, competition-records (Spain now 2 titles) and the champions registry.
 - Fixed the 2026 feed: wc2026.functions is pinned to season 2026 (the old liveWcYear() returned 2030 after July), ESPN gets dates=2026 (long date ranges return HTTP 400), and the 2026 tabs use the 2026 views even when 2030 is the next tournament.
 - Verified: 2026 Golden Boot list (Mbappé 10, Messi 8, Haaland/Bellingham 7), Group A–L tables, full Round of 32 bracket, 104-match archive, 308-goal records page.
+
+## UX P0 pass (2026-11-30)
+
+- /football now defaults to the most recently completed World Cup (2026) instead of the next future edition (2030); live tournaments still win.
+- Legal pages (about, privacy, terms, cookies, disclaimer) render their default content server-side; the 'Loading…' flash is gone.
+- Consent banner sanitises the legacy 'AllSportsLive' copy to PlaySports at render time (DB copy still needs updating).
+- Verified no page-level horizontal overflow at 390px; tickers/subnavs are intentional horizontal scroll rails.
+- crypto_payments is still absent from the live DB (PGRST205); premium checkout remains blocked on the owner applying the migration.

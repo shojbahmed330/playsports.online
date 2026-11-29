@@ -4,7 +4,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Trophy, Loader2, ChevronDown, Users, Swords, Goal, Calendar } from "lucide-react";
 import { FootballHubSwitcher } from "@/components/football/FootballHubSwitcher";
 import { supabase, WC_YEARS, type WCTournament, type WCMatch, type WCGroup } from "@/lib/supabase";
-import { liveWcYear, FOOTBALL_WC } from "@/lib/tournament-config";
+import { liveWcYear, pickDefaultWcYear, FOOTBALL_WC } from "@/lib/tournament-config";
 import { TournamentInfoCard } from "@/components/wc/TournamentInfoCard";
 import { GroupStage } from "@/components/wc/GroupStage";
 import { MatchCard, type RoundKey } from "@/components/wc/MatchCard";
@@ -208,7 +208,7 @@ function Index() {
   const navigate = useNavigate({ from: "/football" });
   const search = Route.useSearch();
   const LIVE_YEAR = liveWcYear();
-  const initialYear = search.year ?? LIVE_YEAR;
+  const initialYear = search.year ?? pickDefaultWcYear();
   const [year, setYear] = useState<number>(initialYear);
   const isWc2026 = year === 2026;
   const [activeMatch, setActiveMatch] = useState<WCMatch | null>(null);

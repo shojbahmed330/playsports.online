@@ -70,14 +70,13 @@ export const Route = createFileRoute("/privacy")({
 });
 
 function Page() {
-  const { data, isLoading } = useLegalPage("legal_privacy");
+  const { data } = useLegalPage("legal_privacy");
   return (
     <LegalLayout
       title="Privacy Policy"
       intro="What we collect, why we collect it, and the controls you have."
       body={data?.body ?? ""}
-      defaultBody={DEFAULT_BODY}
-      loading={isLoading}
+      defaultBody={DEFAULT_BODY}
       updated="June 2026"
     />
   );
