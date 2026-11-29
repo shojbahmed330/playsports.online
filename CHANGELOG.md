@@ -479,3 +479,10 @@
 - Added SSR internal links: football hub now links to guides, host venues and all-time records; footer links to Guides and 2026 Venues.
 - Fixed the IndexNow key file (was 404) with a static key file and path-derived verification; IndexNow now accepts Yandex (200) and Seznam (200) even though Bing returns 403 for this site. Per-engine status is reported.
 - Priority URL list for GSC URL Inspection: reports/gsc/priority-urls.txt.
+
+## Brand refresh — new logo and favicon (2026-11-29)
+
+- New PlaySports mark: navy rounded badge, gold play triangle, cyan swoosh and motion lines. Source at public/logo-mark.svg.
+- Regenerated icon-512.png, icon-192.png, pple-touch-icon.png, logo-64.png, avicon-32.png, avicon-16.png and the 1200x630 og-default.png social card.
+- Header uses the badge + gradient wordmark ('Scores · Stats · History'); footer, error page and JSON-LD publisher logo updated; favicon links include 16/32/192/512 and apple touch; manifest theme colour is now #070d1b.
+- Dynamic OG SVG fallback rebranded from AllSportsLive/AS to PlaySports/PS.

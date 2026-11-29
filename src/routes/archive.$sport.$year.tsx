@@ -1,6 +1,7 @@
 import { errorMessage } from "@/lib/error-message";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
-import { archiveStats } from "@/lib/seo/programmatic";
+import { archiveStats, slugify } from "@/lib/seo/programmatic";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, itemList, ldScript } from "@/lib/seo/jsonld";
 import { AffiliateStrip } from "@/components/affiliates/AffiliateStrip";
@@ -21,6 +22,7 @@ function formatDate(value?: string): string {
 }
 
 export const Route = createFileRoute("/archive/$sport/$year")({
+  headers: evergreenHeaders,
   loader: ({ params }) => {
     const y = Number(params.year);
     if (!Number.isFinite(y)) throw notFound();
@@ -74,12 +76,7 @@ export const Route = createFileRoute("/archive/$sport/$year")({
               .slice(0, 10)
               .map((p: { name: string; team: string; goals: number }) => ({
                 name: `${p.name} (${p.team}, ${p.goals} goals)`,
-                path: `/player/football_wc/${p.name
-                  .toLowerCase()
-                  .normalize("NFKD")
-                  .replace(/[\u0300-\u036f]/g, "")
-                  .replace(/[^a-z0-9]+/g, "-")
-                  .replace(/(^-|-$)/g, "")}`,
+                path: `/football/players/${slugify(p.name)}`,
               })),
           }),
         ),

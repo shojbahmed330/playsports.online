@@ -44,7 +44,11 @@ import {
 
 const BASE_URL = "https://www.playsports.online";
 const BASE_SITEMAP_PARTS = ["core", "cricket", "us-sports", "hockey-soccer", "news", "legacy"] as const;
-const SITEMAP_CACHE_CONTROL = "no-cache, no-store, must-revalidate";
+// Sitemaps are expensive to generate (224 parts) and Google fetches them
+// repeatedly. Serve them from Vercel's CDN instead of re-running the function
+// on every request; a transient function/quota error (GSC saw HTTP 402 on
+// 2026-11-03) then no longer breaks the sitemap.
+const SITEMAP_CACHE_CONTROL = "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800";
 // Keep football split into very small category files so Google Search Console
 // does not intermittently mark large generated football sitemaps as Unknown.
 // The base category URL remains valid as page 1 for older submissions.

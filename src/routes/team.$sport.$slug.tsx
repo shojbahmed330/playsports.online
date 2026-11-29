@@ -266,8 +266,8 @@ function TeamPage() {
             .map((t) => (
               <Link
                 key={t.slug}
-                to="/team/$sport/$slug"
-                params={{ sport: "football_wc", slug: t.slug }}
+                to="/football/teams/$slug"
+                params={{ slug: t.slug }}
                 className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {t.name}

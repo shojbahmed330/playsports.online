@@ -238,15 +238,15 @@ function H2HPage() {
 
       <section className="mt-8 flex gap-2">
         <Link
-          to="/team/$sport/$slug"
-          params={{ sport: "football_wc", slug: slug(h2h.teamA) }}
+          to="/football/teams/$slug"
+          params={{ slug: slug(h2h.teamA) }}
           className="inline-flex min-h-11 items-center rounded-xl border border-border px-3 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           View {h2h.teamA}
         </Link>
         <Link
-          to="/team/$sport/$slug"
-          params={{ sport: "football_wc", slug: slug(h2h.teamB) }}
+          to="/football/teams/$slug"
+          params={{ slug: slug(h2h.teamB) }}
           className="inline-flex min-h-11 items-center rounded-xl border border-border px-3 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           View {h2h.teamB}

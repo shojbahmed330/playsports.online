@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { MapPin, Users, Calendar, Trophy, Landmark, ArrowLeft } from "lucide-react";
 import {
   WC2026_VENUES,
@@ -11,6 +12,7 @@ import { breadcrumbList, ldScript } from "@/lib/seo/jsonld";
 const BASE = "https://www.playsports.online";
 
 export const Route = createFileRoute("/football/venues_/$slug")({
+  headers: staticHeaders,
   loader: ({ params }) => {
     const venue = getVenueBySlug(params.slug);
     if (!venue) throw notFound();

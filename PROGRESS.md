@@ -137,3 +137,7 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - GSC 12-month baseline: 82 clicks, 19,548 impressions, 0.42% CTR; July WC spike then a 98% drop.
 - CTR fixes: knockout guide title/answer-first block; team descriptions lead with appearances; internal links from football hub and footer.
 - IndexNow key file fixed (was 404) and engine fallback added; Yandex/Seznam accept, Bing still 403 (needs Bing Webmaster verification).
+
+## Brand refresh (2026-11-29)
+
+- New PlaySports logo + favicon set generated and rolled out to header, footer, error page, manifest, JSON-LD and OG image.

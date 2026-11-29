@@ -73,9 +73,21 @@ export function SiteFooter() {
             {/* Brand + newsletter */}
             <div className="space-y-6">
               <div>
-                <h2 className="text-2xl font-black italic text-foreground tracking-tighter uppercase">
-                  Play<span className="text-indigo-500">Sports</span>
-                </h2>
+                <div className="flex items-center gap-2.5">
+                  <img
+                    src="/logo-64.png"
+                    alt=""
+                    width={40}
+                    height={40}
+                    className="size-10 rounded-xl ring-1 ring-white/10"
+                  />
+                  <h2 className="text-2xl font-black italic tracking-tighter uppercase">
+                    Play
+                    <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text text-transparent">
+                      Sports
+                    </span>
+                  </h2>
+                </div>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {id?.tagline ??
                     "Live cricket and football scores, tables, stats and match history — fast, accurate, no clutter."}

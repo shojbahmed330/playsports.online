@@ -1,10 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { listGuides } from "@/content/guides";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, ldScript } from "@/lib/seo/jsonld";
 import { EmptyState } from "@/components/ui/state";
 
 export const Route = createFileRoute("/guides/")({
+  headers: staticHeaders,
   head: () => ({
     meta: [
       { title: "Sports Guides — Explainers, Formats & Rules | PlaySports" },

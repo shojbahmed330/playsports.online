@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { staticHeaders } from "@/lib/seo/cache-headers";
 import { MapPin, Users, Calendar, Trophy } from "lucide-react";
 import { WC2026_VENUES, WC2026_HOST_STATS, venueSlug } from "@/data/wc2026_venues";
 import { EmptyState } from "@/components/ui/state";
@@ -10,6 +11,7 @@ const DESC =
   "Full guide to the 16 FIFA World Cup 2026 host cities and stadiums across USA, Canada and Mexico — capacity, club tenants, opening match, final venue and history.";
 
 export const Route = createFileRoute("/football/venues")({
+  headers: staticHeaders,
   head: () => {
     const placeLd = {
       "@context": "https://schema.org",

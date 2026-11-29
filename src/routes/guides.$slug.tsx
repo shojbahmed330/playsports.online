@@ -1,10 +1,12 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
+import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { getGuide, listGuides } from "@/content/guides";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, ldScript } from "@/lib/seo/jsonld";
 import { EmptyState } from "@/components/ui/state";
 
 export const Route = createFileRoute("/guides/$slug")({
+  headers: evergreenHeaders,
   loader: ({ params }) => {
     const guide = getGuide(params.slug);
     if (!guide) throw notFound();

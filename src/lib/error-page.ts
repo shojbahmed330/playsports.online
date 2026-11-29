@@ -10,13 +10,14 @@ const BASE_CSS = `
       .primary { background: #f5f7fa; color: #07090c; }
       .secondary { background: transparent; color: #f5f7fa; border-color: #2a3240; }
       .top { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 0.25rem; padding: 0 1rem; height: 56px; border-bottom: 1px solid #1b2130; background: rgba(7,9,12,0.9); }
-      .brand { font-weight: 800; letter-spacing: -0.02em; margin-right: auto; color: #f5f7fa; text-decoration: none; }
-      .brand span { color: #f0b429; }
+      .brand { font-weight: 800; letter-spacing: -0.02em; margin-right: auto; color: #f5f7fa; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
+      .brand img { width: 28px; height: 28px; border-radius: 7px; }
+      .brand span { background: linear-gradient(90deg, #fcd34d, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; }
       .top a.nav { color: #9aa4b2; font-size: 0.875rem; font-weight: 600; text-decoration: none; padding: 0 0.6rem; border-radius: 0.5rem; }
       .top a.nav:hover { color: #f5f7fa; }`;
 
 const HEADER = `<header class="top">
-      <a class="brand" href="/">Play<span>Sports</span></a>
+      <a class="brand" href="/"><img src="/logo-64.png" alt="" />Play<span>Sports</span></a>
       <a class="nav" href="/cricket">Cricket</a>
       <a class="nav" href="/football">Football</a>
       <a class="nav" href="/live/today">Live</a>
@@ -32,7 +33,7 @@ export function renderNotFoundPage(): string {
     <title>Page not found — PlaySports</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex, follow" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#070d1b" />
     <meta name="color-scheme" content="dark" />
     <style>${BASE_CSS}</style>
   </head>
@@ -63,7 +64,7 @@ export function renderErrorPage(): string {
     <title>This page didn't load — PlaySports</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#070d1b" />
     <meta name="color-scheme" content="dark" />
     <style>${BASE_CSS}</style>
   </head>

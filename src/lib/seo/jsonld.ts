@@ -237,7 +237,7 @@ export function articlePage(opts: {
       "@type": "Organization",
       name: "PlaySports",
       url: SITE_URL,
-      logo: { "@type": "ImageObject", url: `${SITE_URL}/favicon.ico` },
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` },
     },
   };
   if (opts.datePublished) node.datePublished = opts.datePublished;

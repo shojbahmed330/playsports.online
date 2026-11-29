@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Trophy, BarChart3, ChevronDown, Check, Search } from "lucide-react";
+import { BarChart3, ChevronDown, Check, Search } from "lucide-react";
 import { SPORT_LIST } from "@/lib/sports-config";
 import {
   DropdownMenu,
@@ -78,13 +78,22 @@ export function SportNav({ liveCount = 0 }: { liveCount?: number }) {
           to="/"
           className="flex min-h-11 shrink-0 items-center gap-2.5 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          <div className="size-9 rounded-lg bg-gradient-to-br from-amber-500 to-amber-700 grid place-items-center ring-1 ring-amber-500/40">
-            <Trophy className="size-5 text-black" aria-hidden="true" />
-          </div>
+          <img
+            src="/logo-64.png"
+            alt=""
+            width={36}
+            height={36}
+            className="size-9 shrink-0 rounded-lg ring-1 ring-white/10"
+          />
           <div className="leading-tight hidden xs:block sm:block">
-            <div className="text-sm font-bold tracking-wide">PlaySports</div>
-            <div className="text-[10px] uppercase tracking-[0.18em] text-amber-400">
-              Cricket · Football
+            <div className="text-sm font-black tracking-tight">
+              Play
+              <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text text-transparent">
+                Sports
+              </span>
+            </div>
+            <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
+              Scores · Stats · History
             </div>
           </div>
         </Link>
