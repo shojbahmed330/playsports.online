@@ -182,5 +182,4 @@ Allow: /
 # =============================================================
 # Sitemaps
 # =============================================================
-Sitemap: https://www.playsports.online/sitemap.xml
-Sitemap: https://www.playsports.online/sitemap-index.xml
+Sitemap: https://www.playsports.online/sitemap.xml
