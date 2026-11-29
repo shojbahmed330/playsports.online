@@ -170,3 +170,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 
 - Instant site-wide search with recent/popular searches and cricket/2026 coverage.
 - CDN caching extended to teams, players, campaigns, news and trust pages; verified HIT.
+
+- 2026 scorer assists supported when ESPN supplies them; scoreboard details usually omit the assist, so values may be empty.

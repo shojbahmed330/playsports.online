@@ -523,3 +523,7 @@
 - Search index lives in src/lib/search-index.ts; the page only loads data when opened.
 - Extended CDN route caching to team, player, player-year, campaign, country-year, news and trust pages; verified x-vercel-cache: MISS -> HIT on team/player/about pages.
 - Fixed the search scoring bug that let every static page match a query via the +4 page boost.
+
+## 2026 scorer assists support (2026-11-30)
+
+- Wc2026PlayerEvent/getWc2026TopScorers now carry an optional assist when the provider includes the second participant; the Golden Boot panel shows 'N assists' when present. ESPN's scoreboard details usually omit assists, so the value may stay empty unless the summary feed is used.

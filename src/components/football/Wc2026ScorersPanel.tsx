@@ -90,6 +90,9 @@ export function Wc2026ScorersPanel() {
                   <div className="shrink-0 text-right">
                     <div className="text-lg font-extrabold tabular-nums text-primary">{s.goals}</div>
                     <div className="text-micro uppercase text-muted-foreground">Goals</div>
+                    {s.assists ? (
+                      <div className="text-[10px] text-muted-foreground">{s.assists} assists</div>
+                    ) : null}
                   </div>
                 </div>
               </li>

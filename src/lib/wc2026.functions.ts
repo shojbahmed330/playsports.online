@@ -112,6 +112,7 @@ export type Wc2026PlayerEvent = {
   playerId: number;
   playerName: string;
   team: { id: number; name: string; code: string };
+  assist?: { id: number; name: string } | null;
 };
 
 export type FifaRankRow = {
@@ -411,6 +412,11 @@ async function collectWc2026PlayerEvents(): Promise<Wc2026PlayerEvent[]> {
       const dedupe = `${eventId}:${d?.id ?? ""}:${athlete.id}:${type}:${d?.clock?.displayValue ?? d?.displayTime ?? ""}:${d?.text ?? ""}`;
       if (seen.has(dedupe)) continue;
       seen.add(dedupe);
+      const assistRaw = d?.participants?.[1]?.athlete ?? null;
+      const assist =
+        assistRaw?.id && assistRaw?.displayName
+          ? { id: Number(assistRaw.id), name: String(assistRaw.displayName) }
+          : null;
       out.push({
         id: String(d?.id ?? dedupe),
         eventId,
@@ -419,6 +425,7 @@ async function collectWc2026PlayerEvents(): Promise<Wc2026PlayerEvent[]> {
         playerId: athlete.id,
         playerName: athlete.name,
         team: eventTeam(d, teamsById),
+        assist: type === "goal" || type === "penalty_goal" ? assist : null,
       });
     }
   };
@@ -485,8 +492,10 @@ export const getWc2026TopScorers = createServerFn({ method: "GET" }).handler(asy
       penalties: number;
     };
     const agg = new Map<number, Agg>();
+    const assistCounts = new Map<number, number>();
     const playerEvents = await collectWc2026PlayerEvents();
     for (const ev of playerEvents) {
+      if (ev.assist?.id) assistCounts.set(ev.assist.id, (assistCounts.get(ev.assist.id) ?? 0) + 1);
       if (ev.type !== "goal" && ev.type !== "penalty_goal") continue;
       const cur = agg.get(ev.playerId);
       if (cur) {
@@ -513,7 +522,7 @@ export const getWc2026TopScorers = createServerFn({ method: "GET" }).handler(asy
       team: { id: a.teamId, name: a.teamName, code: a.teamCode },
       goals: a.goals,
       penalties: a.penalties,
-      assists: null,
+      assists: assistCounts.get(a.playerId) ?? 0,
     }));
     return { scorers, error: null as string | null };
   } catch (e) {
