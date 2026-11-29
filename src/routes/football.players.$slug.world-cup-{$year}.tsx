@@ -52,7 +52,7 @@ export const Route = createFileRoute("/football/players/$slug/world-cup-{$year}"
       const path = `/football/players/${params.slug}/world-cup-${params.year}`;
       const total =
         meta.metric === "goals" ? hist.totals.goals : hist.totals.yellows + hist.totals.reds;
-      const title = `${hist.name} ${meta.name} — ${total} in ${hist.rows.length} tournaments | PlaySports`;
+      const title = `${hist.name} ${meta.name} — ${total} in ${hist.rows.length} tournament${hist.rows.length === 1 ? "" : "s"} | PlaySports`;
       const firstYear = hist.rows[0]?.year;
       const lastYear = hist.rows[hist.rows.length - 1]?.year;
       const yearRange =
@@ -60,7 +60,7 @@ export const Route = createFileRoute("/football/players/$slug/world-cup-{$year}"
       const desc =
         meta.metric === "goals"
           ? `How many World Cup goals does ${hist.name} have? ${hist.totals.goals} total (${hist.totals.penalties} penalties).${yearRange}`
-          : `${hist.name} World Cup disciplinary record: ${hist.totals.yellows} yellow cards, ${hist.totals.reds} red cards across ${hist.rows.length} tournaments.`;
+          : `${hist.name} World Cup disciplinary record: ${hist.totals.yellows} yellow cards, ${hist.totals.reds} red cards across ${hist.rows.length} tournament${hist.rows.length === 1 ? "" : "s"}.`;
       const faq = buildStatFaq(hist, meta);
       return {
         meta: [
@@ -162,7 +162,7 @@ function buildStatFaq(
     const faqs = [
       {
         q: `How many World Cup goals does ${hist.name} have?`,
-        a: `${hist.name} has scored ${hist.totals.goals} World Cup goals in ${hist.rows.length} tournaments, including ${hist.totals.penalties} from the penalty spot.`,
+        a: `${hist.name} has scored ${hist.totals.goals} World Cup goals in ${hist.rows.length} tournament${hist.rows.length === 1 ? "" : "s"}, including ${hist.totals.penalties} from the penalty spot.`,
       },
     ];
     for (const r of hist.rows) {
@@ -237,7 +237,7 @@ function StatView() {
       </h1>
       <p className="text-muted-foreground mb-6">
         {hist.name} playing for {hist.team}: <strong>{total}</strong>{" "}
-        {isGoals ? "World Cup goals" : "World Cup cards"} across {hist.rows.length} tournaments
+        {isGoals ? "World Cup goals" : "World Cup cards"} across {hist.rows.length} tournament{hist.rows.length === 1 ? "" : "s"}
         {isGoals && hist.totals.penalties > 0 ? ` (${hist.totals.penalties} from penalties)` : ""}.
       </p>
 

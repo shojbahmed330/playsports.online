@@ -1,1 +1,3082 @@
-[]
+[
+  {
+    "pid": "P-233075",
+    "name": "Julián Quiñones",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-167060",
+    "name": "Raúl Jiménez",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-151714",
+    "name": "Ladislav Krejcí",
+    "team": "Czech Republic",
+    "pteam": "Czech Republic",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-280061",
+    "name": "Hwang In-Beom",
+    "team": "South Korea",
+    "pteam": "South Korea",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-302434",
+    "name": "Oh Hyeon-Gyu",
+    "team": "South Korea",
+    "pteam": "South Korea",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-305118",
+    "name": "Jovo Lukic",
+    "team": "Bosnia and Herzegovina",
+    "pteam": "Bosnia and Herzegovina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-205024",
+    "name": "Cyle Larin",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-301516",
+    "name": "Damián Bobadilla",
+    "team": "Paraguay",
+    "pteam": "United States",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-282643",
+    "name": "Folarin Balogun",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-282643",
+    "name": "Folarin Balogun",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-289046",
+    "name": "Maurício",
+    "team": "Paraguay",
+    "pteam": "Paraguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-290230",
+    "name": "Giovanni Reyna",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-202099",
+    "name": "Breel Embolo",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-243626",
+    "name": "Miro Muheim",
+    "team": "Switzerland",
+    "pteam": "Qatar",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-304572",
+    "name": "Ismael Saibari",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-252107",
+    "name": "Vinícius Júnior",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-162843",
+    "name": "John McGinn",
+    "team": "Scotland",
+    "pteam": "Scotland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-328535",
+    "name": "Nestory Irankunda",
+    "team": "Australia",
+    "pteam": "Australia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-260643",
+    "name": "Connor Metcalfe",
+    "team": "Australia",
+    "pteam": "Australia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-281122",
+    "name": "Felix Nmecha",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-317285",
+    "name": "Livano Comenencia",
+    "team": "Curaçao",
+    "pteam": "Curaçao",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-286828",
+    "name": "Nico Schlotterbeck",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-231182",
+    "name": "Kai Havertz",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-303821",
+    "name": "Jamal Musiala",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-120829",
+    "name": "Nathaniel Brown",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-273300",
+    "name": "Deniz Undav",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231182",
+    "name": "Kai Havertz",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-157892",
+    "name": "Virgil van Dijk",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-265953",
+    "name": "Keito Nakamura",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-284792",
+    "name": "Crysencio Summerville",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-219362",
+    "name": "Daichi Kamada",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-291630",
+    "name": "Amad Diallo",
+    "team": "Ivory Coast",
+    "pteam": "Ivory Coast",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-304242",
+    "name": "Yasin Ayari",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-235662",
+    "name": "Alexander Isak",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-303848",
+    "name": "Omar Rekik",
+    "team": "Tunisia",
+    "pteam": "Tunisia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-258906",
+    "name": "Viktor Gyökeres",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-220120",
+    "name": "Mattias Svanberg",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-304242",
+    "name": "Yasin Ayari",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-299365",
+    "name": "Emam Ashour",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-119993",
+    "name": "Mohamed Hany",
+    "team": "Egypt",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-256667",
+    "name": "Abdulelah Al-Amri",
+    "team": "Saudi Arabia",
+    "pteam": "Saudi Arabia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-287025",
+    "name": "Maxi Araújo",
+    "team": "Uruguay",
+    "pteam": "Uruguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-266555",
+    "name": "Elijah Just",
+    "team": "New Zealand",
+    "pteam": "New Zealand",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-218086",
+    "name": "Ramin Rezaeian",
+    "team": "Iran",
+    "pteam": "Iran",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-266555",
+    "name": "Elijah Just",
+    "team": "New Zealand",
+    "pteam": "New Zealand",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-296999",
+    "name": "Mohammad Mohebbi",
+    "team": "Iran",
+    "pteam": "Iran",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-328238",
+    "name": "Bradley Barcola",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-388522",
+    "name": "Ibrahim Mbaye",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-244677",
+    "name": "Aymen Hussein",
+    "team": "Iraq",
+    "pteam": "Iraq",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-281736",
+    "name": "Leo Østigard",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-244677",
+    "name": "Aymen Hussein",
+    "team": "Iraq",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-238296",
+    "name": "Romano Schmid",
+    "team": "Austria",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-320908",
+    "name": "Ali Olwan",
+    "team": "Jordan",
+    "pteam": "Jordan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-274269",
+    "name": "Yazan Al-Arab",
+    "team": "Jordan",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-98193",
+    "name": "Marko Arnautovic",
+    "team": "Austria",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-355061",
+    "name": "João Neves",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-224077",
+    "name": "Yoane Wissa",
+    "team": "DR Congo",
+    "pteam": "DR Congo",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-311475",
+    "name": "Martin Baturina",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-277128",
+    "name": "Petar Musa",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-230945",
+    "name": "Marcus Rashford",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-387659",
+    "name": "Caleb Yirenkyi",
+    "team": "Ghana",
+    "pteam": "Ghana",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-146679",
+    "name": "Daniel Muñoz",
+    "team": "Colombia",
+    "pteam": "Colombia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-317793",
+    "name": "Abbosbek Fayzullaev",
+    "team": "Uzbekistan",
+    "pteam": "Uzbekistan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-257390",
+    "name": "Luis Díaz",
+    "team": "Colombia",
+    "pteam": "Colombia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-255295",
+    "name": "Jáminton Campaz",
+    "team": "Colombia",
+    "pteam": "Colombia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-249525",
+    "name": "Michal Sadílek",
+    "team": "Czech Republic",
+    "pteam": "Czech Republic",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-256691",
+    "name": "Teboho Mokoena",
+    "team": "South Africa",
+    "pteam": "South Africa",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-386992",
+    "name": "Johan Manzambi",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259513",
+    "name": "Rubén Vargas",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-386992",
+    "name": "Johan Manzambi",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-414676",
+    "name": "Ermin Mahmic",
+    "team": "Bosnia and Herzegovina",
+    "pteam": "Bosnia and Herzegovina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-149981",
+    "name": "Granit Xhaka",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-205024",
+    "name": "Cyle Larin",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-273499",
+    "name": "Jonathan David",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-273499",
+    "name": "Jonathan David",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-311163",
+    "name": "Nathan Saliba",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-309315",
+    "name": "Mohamed Manai",
+    "team": "Qatar",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-273499",
+    "name": "Jonathan David",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-242614",
+    "name": "Luis Romo",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-207350",
+    "name": "Cameron Burgess",
+    "team": "Australia",
+    "pteam": "United States",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-248276",
+    "name": "Alex Freeman",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-304572",
+    "name": "Ismael Saibari",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259902",
+    "name": "Matheus Cunha",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259902",
+    "name": "Matheus Cunha",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-252107",
+    "name": "Vinícius Júnior",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-297328",
+    "name": "Matías Galarza",
+    "team": "Paraguay",
+    "pteam": "Paraguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-282229",
+    "name": "Brian Brobbey",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-282229",
+    "name": "Brian Brobbey",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-249524",
+    "name": "Cody Gakpo",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-249524",
+    "name": "Cody Gakpo",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-296622",
+    "name": "Anthony Elanga",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-284792",
+    "name": "Crysencio Summerville",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-194711",
+    "name": "Franck Kessié",
+    "team": "Ivory Coast",
+    "pteam": "Ivory Coast",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-273300",
+    "name": "Deniz Undav",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-273300",
+    "name": "Deniz Undav",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-219362",
+    "name": "Daichi Kamada",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-274277",
+    "name": "Ayase Ueda",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-219350",
+    "name": "Junya Ito",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-274277",
+    "name": "Ayase Ueda",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-362150",
+    "name": "Lamine Yamal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-229018",
+    "name": "Mikel Oyarzabal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229018",
+    "name": "Mikel Oyarzabal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-256666",
+    "name": "Hassan Al-Tambakti",
+    "team": "Saudi Arabia",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-327173",
+    "name": "Kevin Pina",
+    "team": "Cape Verde",
+    "pteam": "Cape Verde",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-287025",
+    "name": "Maxi Araújo",
+    "team": "Uruguay",
+    "pteam": "Uruguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-241466",
+    "name": "Agustín Canobbio",
+    "team": "Uruguay",
+    "pteam": "Uruguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-366092",
+    "name": "Hélio Varela",
+    "team": "Cape Verde",
+    "pteam": "Cape Verde",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-332367",
+    "name": "Finn Surman",
+    "team": "New Zealand",
+    "pteam": "New Zealand",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-378495",
+    "name": "Mostafa Zico",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-173896",
+    "name": "Mohamed Salah",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-157825",
+    "name": "Trézéguet",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-129285",
+    "name": "Marcus Holmgren Pedersen",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-241012",
+    "name": "Ismaïla Sarr",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-241012",
+    "name": "Ismaïla Sarr",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-321515",
+    "name": "Nizar Al-Rashdan",
+    "team": "Jordan",
+    "pteam": "Jordan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-346186",
+    "name": "Nadhir Benbouali",
+    "team": "Algeria",
+    "pteam": "Algeria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259743",
+    "name": "Amine Gouiri",
+    "team": "Algeria",
+    "pteam": "Algeria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-22774",
+    "name": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-290591",
+    "name": "Nuno Mendes",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-22774",
+    "name": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-308612",
+    "name": "Abduvohid Nematov",
+    "team": "Uzbekistan",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-258917",
+    "name": "Rafael Leão",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-207288",
+    "name": "Ante Budimir",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-146679",
+    "name": "Daniel Muñoz",
+    "team": "Colombia",
+    "pteam": "Colombia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-391034",
+    "name": "Kerim Alajbegovic",
+    "team": "Bosnia and Herzegovina",
+    "pteam": "Bosnia and Herzegovina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-310372",
+    "name": "Mahmoud Abunada",
+    "team": "Qatar",
+    "pteam": "Bosnia and Herzegovina",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-236586",
+    "name": "Hassan Al-Haydos",
+    "team": "Qatar",
+    "pteam": "Qatar",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-414676",
+    "name": "Ermin Mahmic",
+    "team": "Bosnia and Herzegovina",
+    "pteam": "Bosnia and Herzegovina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259513",
+    "name": "Rubén Vargas",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-386992",
+    "name": "Johan Manzambi",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-318522",
+    "name": "Promise David",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-175149",
+    "name": "Yassine Bounou",
+    "team": "Morocco",
+    "pteam": "Haiti",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-240233",
+    "name": "Achraf Hakimi",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-265915",
+    "name": "Wilson Isidor",
+    "team": "Haiti",
+    "pteam": "Haiti",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-304572",
+    "name": "Ismael Saibari",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-276139",
+    "name": "Soufiane Rahimi",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-379012",
+    "name": "Gessime Yassine",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-252107",
+    "name": "Vinícius Júnior",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-252107",
+    "name": "Vinícius Júnior",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-259902",
+    "name": "Matheus Cunha",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-379193",
+    "name": "Mateo Chávez",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-233075",
+    "name": "Julián Quiñones",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-283827",
+    "name": "Álvaro Fidalgo",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-335450",
+    "name": "Thapelo Maseko",
+    "team": "South Africa",
+    "pteam": "South Africa",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-210397",
+    "name": "Nicolas Pépé",
+    "team": "Ivory Coast",
+    "pteam": "Ivory Coast",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-210397",
+    "name": "Nicolas Pépé",
+    "team": "Ivory Coast",
+    "pteam": "Ivory Coast",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-202641",
+    "name": "Leroy Sané",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-318090",
+    "name": "Nilson Angulo",
+    "team": "Ecuador",
+    "pteam": "Ecuador",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-277352",
+    "name": "Gonzalo Plata",
+    "team": "Ecuador",
+    "pteam": "Ecuador",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-286347",
+    "name": "Daizen Maeda",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-296622",
+    "name": "Anthony Elanga",
+    "team": "Sweden",
+    "pteam": "Sweden",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-209595",
+    "name": "Ellyes Skhiri",
+    "team": "Tunisia",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-282229",
+    "name": "Brian Brobbey",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-396085",
+    "name": "Hazem Mastouri",
+    "team": "Tunisia",
+    "pteam": "Tunisia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-282583",
+    "name": "Jan Paul van Hecke",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-228619",
+    "name": "Auston Trusty",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-310452",
+    "name": "Arda Güler",
+    "team": "Turkey",
+    "pteam": "Turkey",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-322538",
+    "name": "Baris Alper Yilmaz",
+    "team": "Turkey",
+    "pteam": "Turkey",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-295771",
+    "name": "Sebastian Berhalter",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-159146",
+    "name": "Kaan Ayhan",
+    "team": "Turkey",
+    "pteam": "Turkey",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-307477",
+    "name": "Thelo Aasgaard",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-336388",
+    "name": "Désiré Doué",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-324991",
+    "name": "Habib Diarra",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-241012",
+    "name": "Ismaïla Sarr",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-255889",
+    "name": "Pape Gueye",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-255889",
+    "name": "Pape Gueye",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-268641",
+    "name": "Iliman Ndiaye",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-297373",
+    "name": "Álex Baena",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-314444",
+    "name": "Mahmoud Saber",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-218086",
+    "name": "Ramin Rezaeian",
+    "team": "Iran",
+    "pteam": "Iran",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-174980",
+    "name": "Leandro Trossard",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-174980",
+    "name": "Leandro Trossard",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-134947",
+    "name": "Kevin De Bruyne",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-266555",
+    "name": "Elijah Just",
+    "team": "New Zealand",
+    "pteam": "New Zealand",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-139437",
+    "name": "Romelu Lukaku",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-271132",
+    "name": "Alexis Saelemaekers",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-341494",
+    "name": "Petar Sucic",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-205737",
+    "name": "Derrick Luckassen",
+    "team": "Ghana",
+    "pteam": "Ghana",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-206378",
+    "name": "Nikola Vlasic",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-216937",
+    "name": "Eldor Shomurodov",
+    "team": "Uzbekistan",
+    "pteam": "Uzbekistan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-224077",
+    "name": "Yoane Wissa",
+    "team": "DR Congo",
+    "pteam": "DR Congo",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-299324",
+    "name": "Fiston Mayele",
+    "team": "DR Congo",
+    "pteam": "DR Congo",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-224077",
+    "name": "Yoane Wissa",
+    "team": "DR Congo",
+    "pteam": "DR Congo",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-98193",
+    "name": "Marko Arnautovic",
+    "team": "Austria",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-364590",
+    "name": "Rafik Belghali",
+    "team": "Algeria",
+    "pteam": "Algeria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-173907",
+    "name": "Marcel Sabitzer",
+    "team": "Austria",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-163940",
+    "name": "Riyad Mahrez",
+    "team": "Algeria",
+    "pteam": "Algeria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-163940",
+    "name": "Riyad Mahrez",
+    "team": "Algeria",
+    "pteam": "Algeria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-259131",
+    "name": "Sasa Kalajdzic",
+    "team": "Austria",
+    "pteam": "Austria",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-207343",
+    "name": "Giovani Lo Celso",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-219713",
+    "name": "Lautaro Martínez",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-257489",
+    "name": "Mousa Al-Tamari",
+    "team": "Jordan",
+    "pteam": "Jordan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-270505",
+    "name": "Stephen Eustáquio",
+    "team": "Canada",
+    "pteam": "Canada",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-357030",
+    "name": "Kaishu Sano",
+    "team": "Japan",
+    "pteam": "Japan",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-173666",
+    "name": "Casemiro",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-269844",
+    "name": "Gabriel Martinelli",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-20975",
+    "name": "Julio Enciso",
+    "team": "Paraguay",
+    "pteam": "Paraguay",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-231182",
+    "name": "Kai Havertz",
+    "team": "Germany",
+    "pteam": "Germany",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-249524",
+    "name": "Cody Gakpo",
+    "team": "Netherlands",
+    "pteam": "Netherlands",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-230963",
+    "name": "Issa Diop",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-319368",
+    "name": "Antonio Nusa",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-291630",
+    "name": "Amad Diallo",
+    "team": "Ivory Coast",
+    "pteam": "Ivory Coast",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-328238",
+    "name": "Bradley Barcola",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-233075",
+    "name": "Julián Quiñones",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-167060",
+    "name": "Raúl Jiménez",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-352285",
+    "name": "Brian Cipenga",
+    "team": "DR Congo",
+    "pteam": "DR Congo",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-324991",
+    "name": "Habib Diarra",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-241012",
+    "name": "Ismaïla Sarr",
+    "team": "Senegal",
+    "pteam": "Senegal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-139437",
+    "name": "Romelu Lukaku",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-193297",
+    "name": "Youri Tielemans",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-193297",
+    "name": "Youri Tielemans",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-282643",
+    "name": "Folarin Balogun",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-301416",
+    "name": "Malik Tillman",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-229018",
+    "name": "Mikel Oyarzabal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-268533",
+    "name": "Pedro Porro",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-229018",
+    "name": "Mikel Oyarzabal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-103485",
+    "name": "Ivan Perisic",
+    "team": "Croatia",
+    "pteam": "Croatia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-22774",
+    "name": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-288896",
+    "name": "Gonçalo Ramos",
+    "team": "Portugal",
+    "pteam": "Portugal",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-202099",
+    "name": "Breel Embolo",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-275842",
+    "name": "Dan Ndoye",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-299365",
+    "name": "Emam Ashour",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-119993",
+    "name": "Mohamed Hany",
+    "team": "Egypt",
+    "pteam": "Australia",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-246442",
+    "name": "Deroy Duarte",
+    "team": "Cape Verde",
+    "pteam": "Cape Verde",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-233937",
+    "name": "Lisandro Martínez",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-332394",
+    "name": "Sidny Lopes Cabral",
+    "team": "Cape Verde",
+    "pteam": "Cape Verde",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-214683",
+    "name": "Diney Borges",
+    "team": "Cape Verde",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": true,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-239566",
+    "name": "Jhon Arias",
+    "team": "Colombia",
+    "pteam": "Colombia",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-291552",
+    "name": "Azzedine Ounahi",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291552",
+    "name": "Azzedine Ounahi",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-276139",
+    "name": "Soufiane Rahimi",
+    "team": "Morocco",
+    "pteam": "Morocco",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-253989",
+    "name": "Erling Haaland",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-132948",
+    "name": "Neymar",
+    "team": "Brazil",
+    "pteam": "Brazil",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-233075",
+    "name": "Julián Quiñones",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-142200",
+    "name": "Harry Kane",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-167060",
+    "name": "Raúl Jiménez",
+    "team": "Mexico",
+    "pteam": "Mexico",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-209581",
+    "name": "Mikel Merino",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-296319",
+    "name": "Charles De Ketelaere",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-301416",
+    "name": "Malik Tillman",
+    "team": "United States",
+    "pteam": "United States",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-296319",
+    "name": "Charles De Ketelaere",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-193849",
+    "name": "Hans Vanaken",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-139437",
+    "name": "Romelu Lukaku",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-265417",
+    "name": "Yasser Ibrahim",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-378495",
+    "name": "Mostafa Zico",
+    "team": "Egypt",
+    "pteam": "Egypt",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-96970",
+    "name": "Cristian Romero",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-45843",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-285450",
+    "name": "Enzo Fernández",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-214596",
+    "name": "Fabián Ruiz",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-296319",
+    "name": "Charles De Ketelaere",
+    "team": "Belgium",
+    "pteam": "Belgium",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-209581",
+    "name": "Mikel Merino",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-313415",
+    "name": "Andreas Schjelderup",
+    "team": "Norway",
+    "pteam": "Norway",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-249299",
+    "name": "Alexis Mac Allister",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-275842",
+    "name": "Dan Ndoye",
+    "team": "Switzerland",
+    "pteam": "Switzerland",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-277206",
+    "name": "Julián Álvarez",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-219713",
+    "name": "Lautaro Martínez",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-229018",
+    "name": "Mikel Oyarzabal",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": ""
+  },
+  {
+    "pid": "P-268533",
+    "name": "Pedro Porro",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-268782",
+    "name": "Anthony Gordon",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-285450",
+    "name": "Enzo Fernández",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-219713",
+    "name": "Lautaro Martínez",
+    "team": "Argentina",
+    "pteam": "Argentina",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-238262",
+    "name": "Declan Rice",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-231859",
+    "name": "Ezri Konsa",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-280555",
+    "name": "Bukayo Saka",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-280555",
+    "name": "Bukayo Saka",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-328238",
+    "name": "Bradley Barcola",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-280555",
+    "name": "Bukayo Saka",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": true,
+    "pos": "MID"
+  },
+  {
+    "pid": "P-229744",
+    "name": "Ousmane Dembélé",
+    "team": "France",
+    "pteam": "France",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "pteam": "England",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  },
+  {
+    "pid": "P-265869",
+    "name": "Ferran Torres",
+    "team": "Spain",
+    "pteam": "Spain",
+    "year": 2026,
+    "og": false,
+    "pen": false,
+    "pos": ""
+  }
+]

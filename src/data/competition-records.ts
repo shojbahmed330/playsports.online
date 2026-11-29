@@ -30,16 +30,16 @@ export type CompetitionRecords = Partial<Record<RecordCategoryKey, RecordRow[]>>
 export const COMPETITION_RECORDS: Record<string, CompetitionRecords> = {
   "world-cup": {
     "top-scorers-all-time": [
-      { rank: 1, title: "Miroslav Klose", value: "16 goals", context: "Germany · 2002–2014 (4 tournaments)", image: "https://a.espncdn.com/i/headshots/soccer/players/full/45843.png" },
-      { rank: 2, title: "Ronaldo", value: "15 goals", context: "Brazil · 1998–2006", image: "https://a.espncdn.com/i/headshots/soccer/players/full/13.png" },
-      { rank: 3, title: "Gerd Müller", value: "14 goals", context: "West Germany · 1970–1974" },
-      { rank: 4, title: "Lionel Messi", value: "13 goals", context: "Argentina · 2006–2022", image: "https://a.espncdn.com/i/headshots/soccer/players/full/45843.png" },
-      { rank: 4, title: "Just Fontaine", value: "13 goals", context: "France · 1958 (one tournament)" },
-      { rank: 6, title: "Kylian Mbappé", value: "12 goals", context: "France · 2018–2022", image: "https://a.espncdn.com/i/headshots/soccer/players/full/241668.png" },
-      { rank: 6, title: "Pelé", value: "12 goals", context: "Brazil · 1958–1970" },
-      { rank: 8, title: "Sándor Kocsis", value: "11 goals", context: "Hungary · 1954" },
-      { rank: 8, title: "Jürgen Klinsmann", value: "11 goals", context: "West Germany / Germany" },
-      { rank: 10, title: "Gabriel Batistuta", value: "10 goals", context: "Argentina" },
+      { rank: 1, title: "Kylian Mbappé", value: "22 goals", context: "France · 2018–2026 (3 tournaments)", image: "https://a.espncdn.com/i/headshots/soccer/players/full/241668.png" },
+      { rank: 2, title: "Lionel Messi", value: "21 goals", context: "Argentina · 2006–2026 (6 tournaments)", image: "https://a.espncdn.com/i/headshots/soccer/players/full/45843.png" },
+      { rank: 3, title: "Miroslav Klose", value: "16 goals", context: "Germany · 2002–2014 (4 tournaments)" },
+      { rank: 4, title: "Ronaldo", value: "15 goals", context: "Brazil · 1998–2006", image: "https://a.espncdn.com/i/headshots/soccer/players/full/13.png" },
+      { rank: 5, title: "Gerd Müller", value: "14 goals", context: "West Germany · 1970–1974" },
+      { rank: 5, title: "Harry Kane", value: "14 goals", context: "England · 2018–2026 (3 tournaments)" },
+      { rank: 7, title: "Just Fontaine", value: "13 goals", context: "France · 1958 (one tournament)" },
+      { rank: 8, title: "Pelé", value: "12 goals", context: "Brazil · 1958–1970" },
+      { rank: 9, title: "Sándor Kocsis", value: "11 goals", context: "Hungary · 1954" },
+      { rank: 9, title: "Jürgen Klinsmann", value: "11 goals", context: "West Germany / Germany" },
     ],
 
     "most-titles": [
@@ -49,8 +49,8 @@ export const COMPETITION_RECORDS: Record<string, CompetitionRecords> = {
       { rank: 4, title: "Argentina", value: "3 titles", context: "1978, 1986, 2022" },
       { rank: 5, title: "France", value: "2 titles", context: "1998, 2018" },
       { rank: 5, title: "Uruguay", value: "2 titles", context: "1930, 1950" },
-      { rank: 7, title: "England", value: "1 title", context: "1966" },
-      { rank: 7, title: "Spain", value: "1 title", context: "2010" },
+      { rank: 5, title: "Spain", value: "2 titles", context: "2010, 2026" },
+      { rank: 8, title: "England", value: "1 title", context: "1966" },
     ],
     "most-appearances": [
       { rank: 1, title: "Lionel Messi", value: "26 matches", context: "Argentina · 5 tournaments" },

@@ -24,6 +24,7 @@ export type ChampionRecord = {
 // Hard-coded confirmed champions (historical + current).
 // Newest first. Add new rows here when a tournament concludes.
 export const CHAMPIONS_OVERRIDE: ChampionRecord[] = [
+  { sport: "football_wc", season: 2026, champion: "Spain", runnerUp: "Argentina", thirdPlace: "England", emoji: "🇪🇸" },
   // Football — FIFA Men's World Cup
   { sport: "football_wc", season: 2022, champion: "Argentina", runnerUp: "France", thirdPlace: "Croatia", emoji: "🇦🇷" },
   { sport: "football_wc", season: 2018, champion: "France", runnerUp: "Croatia", thirdPlace: "Belgium", emoji: "🇫🇷" },

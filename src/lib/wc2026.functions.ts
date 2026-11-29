@@ -1,7 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { espnLogo, espnHeadshot } from "@/lib/espn-image";
 import { setResponseHeader } from "@tanstack/react-start/server";
-import { FOOTBALL_WC, liveWcYear } from "@/lib/tournament-config";
 
 function setEdgeCache(hasLive: boolean) {
   try {
@@ -17,17 +16,16 @@ function setEdgeCache(hasLive: boolean) {
 
 // ESPN public API (free, no key) is the authoritative source for live WC data.
 // FIFA World Cup league slug = "fifa.world".
-// SEASON + WC_RANGE are now derived from tournament-config so the next
-// World Cup (2030, 2034, …) auto-takes over without code changes.
+// This module is the dedicated 2026 World Cup feed. Do not derive the
+// season from liveWcYear(): after July 2026 that returns 2030 and every
+// 2026 query goes empty.
 const ESPN_SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world";
 const ESPN_CORE = "https://site.api.espn.com/apis/v2/sports/soccer/fifa.world";
 const ESPN_WEB  = "https://site.web.api.espn.com/apis/common/v3/sports/soccer/fifa.world";
-const SEASON = liveWcYear();
-const WC_RANGE = (() => {
-  const w = FOOTBALL_WC.seasonWindows[SEASON];
-  if (!w) return "20260611-20260719"; // safety fallback
-  return `${w.start.replace(/-/g, "")}-${w.end.replace(/-/g, "")}`;
-})();
+const SEASON = 2026;
+// ESPN rejects date ranges longer than ~32 days (HTTP 400); a season year
+// returns all 104 tournament events, including completed matches.
+const WC_RANGE = String(SEASON);
 
 import { cachedFetch } from "@/lib/sports-cache";
 

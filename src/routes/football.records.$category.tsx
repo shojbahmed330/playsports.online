@@ -261,7 +261,7 @@ function CuratedList({
 
 function TournamentTotals() {
   const { goals: GOALS } = useMergedGoals();
-  const live2026Goals = GOALS.filter((g) => g.year === 2026 && !g.og).length;
+  const live2026Goals = GOALS.filter((g) => g.year === 2026).length;
   const rows = (
     (wcRecords.tournamentTotals ?? []) as Array<{
       year: number;

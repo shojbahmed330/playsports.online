@@ -148,3 +148,10 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Legal page renderer fixed for headings/lists.
 - Sitemap 7-day edge cache + seo:warm script.
 - Added /sitemap-index.xml and listed it in robots for a clean GSC submission.
+
+## 2026 World Cup data complete (2026-11-30)
+
+- 308 goals, 283 cards, 104 matches imported; Spain champion, Mbappé Golden Boot 10.
+- All-time top scorers and team/player/campaign pages updated.
+- 2026 feed pinned to season 2026; groups/scorers/knockout tabs verified live.
+- Sitemap now 246 parts, all warmed with 0 failures.

@@ -1,1 +1,2266 @@
-[]
+[
+  {
+    "pid": "P-256691",
+    "name": "Teboho Mokoena",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-303577",
+    "name": "Brian Gutiérrez",
+    "team": "Mexico",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-228595",
+    "name": "Sphephelo Sithole",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "red",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-266125",
+    "name": "Nkosinathi Sibisi",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-157046",
+    "name": "Themba Zwane",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "red",
+    "pos": ""
+  },
+  {
+    "pid": "P-224323",
+    "name": "César Montes",
+    "team": "Mexico",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-345769",
+    "name": "Lee Gi-Hyuk",
+    "team": "South Korea",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-293691",
+    "name": "Alistair Johnston",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-269136",
+    "name": "Ermedin Demirovic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-305118",
+    "name": "Jovo Lukic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-365345",
+    "name": "Luc de Fougerolles",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-220538",
+    "name": "Nikola Katic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-84295",
+    "name": "Juan Jose Cáceres",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-48128",
+    "name": "Miguel Almirón",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-222776",
+    "name": "Tyler Adams",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-192278",
+    "name": "Diego Gómez",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-257754",
+    "name": "Alex Arce",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-181657",
+    "name": "Júnior Alonso",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-310372",
+    "name": "Mahmoud Abunada",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-310373",
+    "name": "Jassem Gaber",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-222628",
+    "name": "Denis Zakaria",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-173666",
+    "name": "Casemiro",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-259835",
+    "name": "Roger Ibañez",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-240369",
+    "name": "Jean-Ricner Bellegarde",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-283940",
+    "name": "Aaron Hickey",
+    "team": "Scotland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-368045",
+    "name": "Findlay Curtis",
+    "team": "Scotland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-141870",
+    "name": "Kenny McLean",
+    "team": "Scotland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-266575",
+    "name": "Yunus Akgün",
+    "team": "Turkey",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-284792",
+    "name": "Crysencio Summerville",
+    "team": "Netherlands",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-159255",
+    "name": "Memphis Depay",
+    "team": "Netherlands",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-296512",
+    "name": "Micky van de Ven",
+    "team": "Netherlands",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-184118",
+    "name": "Seko Fofana",
+    "team": "Ivory Coast",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-194711",
+    "name": "Franck Kessié",
+    "team": "Ivory Coast",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-346636",
+    "name": "Guela Doué",
+    "team": "Ivory Coast",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-286665",
+    "name": "Jackson Porozo",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-159152",
+    "name": "Rani Khedira",
+    "team": "Tunisia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-332394",
+    "name": "Sidny Lopes Cabral",
+    "team": "Cape Verde",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-250465",
+    "name": "Pedri",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-357112",
+    "name": "Marawan Attia",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-197163",
+    "name": "Timothy Castagne",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-265176",
+    "name": "Ahmed Fatouh",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-301327",
+    "name": "Maxim De Cuyper",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-256667",
+    "name": "Abdulelah Al-Amri",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-203453",
+    "name": "Ehsan Hajsafi",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-378968",
+    "name": "Zaid Tahseen",
+    "team": "Iraq",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-173907",
+    "name": "Marcel Sabitzer",
+    "team": "Austria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-199833",
+    "name": "Bernardo Silva",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-174322",
+    "name": "Chancel Mbemba",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-222670",
+    "name": "Nélson Semedo",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-329691",
+    "name": "Tomás Araújo",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-387659",
+    "name": "Caleb Yirenkyi",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-260346",
+    "name": "César Blackman",
+    "team": "Panama",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-285452",
+    "name": "Carlos Harvey",
+    "team": "Panama",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-173247",
+    "name": "Johan Mojica",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-362211",
+    "name": "Abdukodir Khusanov",
+    "team": "Uzbekistan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-256691",
+    "name": "Teboho Mokoena",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-301321",
+    "name": "Thalente Mbatha",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-151714",
+    "name": "Ladislav Krejcí",
+    "team": "Czech Republic",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-308979",
+    "name": "Amar Dedic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-102337",
+    "name": "Edin Dzeko",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-212237",
+    "name": "Nico Elvedi",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-318390",
+    "name": "Tarik Muharemovic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-238712",
+    "name": "Derek Cornelius",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-272874",
+    "name": "Homam Ahmed",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-219254",
+    "name": "Assim Madibo",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "red",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-268018",
+    "name": "Ahmed Fathy",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-274197",
+    "name": "Lee Kang-In",
+    "team": "South Korea",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-256598",
+    "name": "Paik Seung-Ho",
+    "team": "South Korea",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-328541",
+    "name": "Jordan Bos",
+    "team": "Australia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-332081",
+    "name": "Alessandro Circati",
+    "team": "Australia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-222396",
+    "name": "Antonee Robinson",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-207461",
+    "name": "Harry Souttar",
+    "team": "Australia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-282643",
+    "name": "Folarin Balogun",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-267053",
+    "name": "Jacob Italiano",
+    "team": "Australia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-272585",
+    "name": "Chris Richards",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-230963",
+    "name": "Issa Diop",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-104943",
+    "name": "Andy Robertson",
+    "team": "Scotland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-218703",
+    "name": "Carlens Arcus",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-250241",
+    "name": "Frantzdy Pierrot",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-186575",
+    "name": "Douglas Santos",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-333939",
+    "name": "Danley Jean Jacques",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-297328",
+    "name": "Matías Galarza",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-48128",
+    "name": "Miguel Almirón",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "red",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-287678",
+    "name": "Eren Elmali",
+    "team": "Turkey",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-250166",
+    "name": "Gabriel Gudmundsson",
+    "team": "Sweden",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-304242",
+    "name": "Yasin Ayari",
+    "team": "Sweden",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-356379",
+    "name": "Lucas Bergvall",
+    "team": "Sweden",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-270829",
+    "name": "Jordy Alcívar",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-138664",
+    "name": "Leandro Bacuna",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-216287",
+    "name": "Juninho Bacuna",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-317285",
+    "name": "Livano Comenencia",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-246281",
+    "name": "Juriën Gaari",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-178273",
+    "name": "Gervane Kastaneer",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-163850",
+    "name": "Salem Al-Dawsari",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-262468",
+    "name": "Mohamed Kanno",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-139437",
+    "name": "Romelu Lukaku",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-194863",
+    "name": "Saeid Ezatolahi",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-318577",
+    "name": "Nathan Ngoy",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-332394",
+    "name": "Sidny Lopes Cabral",
+    "team": "Cape Verde",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-215772",
+    "name": "Rodrigo Bentancur",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-234881",
+    "name": "Mathías Olivera",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-214683",
+    "name": "Diney Borges",
+    "team": "Cape Verde",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-328932",
+    "name": "Mohanad Lashin",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-228283",
+    "name": "Sarpreet Singh",
+    "team": "New Zealand",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-228279",
+    "name": "Callum McCowatt",
+    "team": "New Zealand",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-238906",
+    "name": "Stefan Posch",
+    "team": "Austria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-249663",
+    "name": "Facundo Medina",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-169189",
+    "name": "Konrad Laimer",
+    "team": "Austria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-153115",
+    "name": "Leandro Paredes",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-311149",
+    "name": "Amir Al-Ammari",
+    "team": "Iraq",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-290517",
+    "name": "Ramiz Zerrouki",
+    "team": "Algeria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-321503",
+    "name": "Husam Abu Dahab",
+    "team": "Jordan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-195266",
+    "name": "Odiljon Xamrobekov",
+    "team": "Uzbekistan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-337011",
+    "name": "Renato Veiga",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-238262",
+    "name": "Declan Rice",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-214412",
+    "name": "Iñaki Williams",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-201919",
+    "name": "Édgar Yoel Bárcenas",
+    "team": "Panama",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-341494",
+    "name": "Petar Sucic",
+    "team": "Croatia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-227697",
+    "name": "Jhon Lucumí",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-235875",
+    "name": "Charles Pickel",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-197399",
+    "name": "Jefferson Lerma",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-268018",
+    "name": "Ahmed Fathy",
+    "team": "Qatar",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-414676",
+    "name": "Ermin Mahmic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-205024",
+    "name": "Cyle Larin",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-149981",
+    "name": "Granit Xhaka",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-271879",
+    "name": "Liam Millar",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-89090",
+    "name": "Johny Placide",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-210778",
+    "name": "Duckens Nazon",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-304212",
+    "name": "Josué Casimir",
+    "team": "Haiti",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-170369",
+    "name": "Danilo",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-176287",
+    "name": "Fabinho",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-93435",
+    "name": "Ryan Christie",
+    "team": "Scotland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-241627",
+    "name": "Edson Álvarez",
+    "team": "Mexico",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-223818",
+    "name": "Aubrey Modiba",
+    "team": "South Africa",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-303464",
+    "name": "Cho Gue-Sung",
+    "team": "South Korea",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-210397",
+    "name": "Nicolas Pépé",
+    "team": "Ivory Coast",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-216287",
+    "name": "Juninho Bacuna",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-178273",
+    "name": "Gervane Kastaneer",
+    "team": "Curaçao",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-292062",
+    "name": "Piero Hincapié",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-359370",
+    "name": "Aleksandar Pavlovic",
+    "team": "Germany",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-262111",
+    "name": "Alan Franco",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-277352",
+    "name": "Gonzalo Plata",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-312862",
+    "name": "Isak Hien",
+    "team": "Sweden",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-202728",
+    "name": "Shogo Taniguchi",
+    "team": "Japan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-258906",
+    "name": "Viktor Gyökeres",
+    "team": "Sweden",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-178071",
+    "name": "Jackson Irvine",
+    "team": "Australia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-192278",
+    "name": "Diego Gómez",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-295771",
+    "name": "Sebastian Berhalter",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-205924",
+    "name": "Patrick Berg",
+    "team": "Norway",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-265919",
+    "name": "Aurélien Tchouaméni",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-244675",
+    "name": "Rebin Sulaka",
+    "team": "Iraq",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-251614",
+    "name": "Abdoulaye Seck",
+    "team": "Senegal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-311149",
+    "name": "Amir Al-Ammari",
+    "team": "Iraq",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-255889",
+    "name": "Pape Gueye",
+    "team": "Senegal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-345320",
+    "name": "Merchas Doski",
+    "team": "Iraq",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-286011",
+    "name": "Saud Abdulhamid",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-365810",
+    "name": "Wagner Pina",
+    "team": "Cape Verde",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-270417",
+    "name": "Nasser Al-Dawsari",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-283331",
+    "name": "Feras Al-Brikan",
+    "team": "Saudi Arabia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-297373",
+    "name": "Álex Baena",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-287497",
+    "name": "Juan Manuel Sanabria",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-188368",
+    "name": "Guillermo Varela",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-251889",
+    "name": "Nicolás de la Cruz",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-241466",
+    "name": "Agustín Canobbio",
+    "team": "Uruguay",
+    "year": 2026,
+    "type": "red",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-243943",
+    "name": "Hossein Kanani",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-314444",
+    "name": "Mahmoud Saber",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-265417",
+    "name": "Yasser Ibrahim",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-302404",
+    "name": "Ali Nemati",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-194863",
+    "name": "Saeid Ezatolahi",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-328932",
+    "name": "Mohanad Lashin",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-180674",
+    "name": "Shoja Khalilzadeh",
+    "team": "Iran",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-297798",
+    "name": "Marko Stamenic",
+    "team": "New Zealand",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-266555",
+    "name": "Elijah Just",
+    "team": "New Zealand",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-103485",
+    "name": "Ivan Perisic",
+    "team": "Croatia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-357205",
+    "name": "Kojo Peprah Oppong",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-267996",
+    "name": "José Fajardo",
+    "team": "Panama",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-298524",
+    "name": "Jarell Quansah",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-189775",
+    "name": "Andrés Andrade",
+    "team": "Panama",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-341736",
+    "name": "Gustavo Puerta",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-340240",
+    "name": "Noah Sadiki",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-362211",
+    "name": "Abdukodir Khusanov",
+    "team": "Uzbekistan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-291750",
+    "name": "Nathanaël Mbuku",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-321728",
+    "name": "Sherzod Nasrullaev",
+    "team": "Uzbekistan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-260932",
+    "name": "Samuel Moutoussamy",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-98193",
+    "name": "Marko Arnautovic",
+    "team": "Austria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-317847",
+    "name": "Mohannad Abu Taha",
+    "team": "Jordan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-274269",
+    "name": "Yazan Al-Arab",
+    "team": "Jordan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-289004",
+    "name": "Mohammed Abu Zraiq",
+    "team": "Jordan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-311163",
+    "name": "Nathan Saliba",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-363538",
+    "name": "Niko Sigur",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-357030",
+    "name": "Kaishu Sano",
+    "team": "Japan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-173666",
+    "name": "Casemiro",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-219362",
+    "name": "Daichi Kamada",
+    "team": "Japan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-170369",
+    "name": "Danilo",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-333663",
+    "name": "Junnosuke Suzuki",
+    "team": "Japan",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-202501",
+    "name": "Andrés Cubas",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-231182",
+    "name": "Kai Havertz",
+    "team": "Germany",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-303821",
+    "name": "Jamal Musiala",
+    "team": "Germany",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-297328",
+    "name": "Matías Galarza",
+    "team": "Paraguay",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-230963",
+    "name": "Issa Diop",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-319368",
+    "name": "Antonio Nusa",
+    "team": "Norway",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-262111",
+    "name": "Alan Franco",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-358746",
+    "name": "Kendry Páez",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-292062",
+    "name": "Piero Hincapié",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-289877",
+    "name": "Moisés Caicedo",
+    "team": "Ecuador",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-291281",
+    "name": "Jude Bellingham",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-340240",
+    "name": "Noah Sadiki",
+    "team": "DR Congo",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-191222",
+    "name": "Brandon Mechele",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-38721",
+    "name": "Lamine Camara",
+    "team": "Senegal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-282643",
+    "name": "Folarin Balogun",
+    "team": "United States",
+    "year": 2026,
+    "type": "red",
+    "pos": ""
+  },
+  {
+    "pid": "P-275414",
+    "name": "Stjepan Radeljic",
+    "team": "Bosnia and Herzegovina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-238906",
+    "name": "Stefan Posch",
+    "team": "Austria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-234878",
+    "name": "Rúben Dias",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-76762",
+    "name": "Luka Modric",
+    "team": "Croatia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-103485",
+    "name": "Ivan Perisic",
+    "team": "Croatia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-337306",
+    "name": "Farès Chaïbi",
+    "team": "Algeria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-287078",
+    "name": "Hicham Boudaoui",
+    "team": "Algeria",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-276440",
+    "name": "Haissem Hassan",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-265417",
+    "name": "Yasser Ibrahim",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-327173",
+    "name": "Kevin Pina",
+    "team": "Cape Verde",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-228262",
+    "name": "Gonzalo Montiel",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-239566",
+    "name": "Jhon Arias",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-387659",
+    "name": "Caleb Yirenkyi",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-318680",
+    "name": "Fatawu Issahaku",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-305669",
+    "name": "Alidu Seidu",
+    "team": "Ghana",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-301520",
+    "name": "Richard Ríos",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-328300",
+    "name": "Redouane Halhal",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-240233",
+    "name": "Achraf Hakimi",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-230626",
+    "name": "Richie Laryea",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-273499",
+    "name": "Jonathan David",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "FWD"
+  },
+  {
+    "pid": "P-291552",
+    "name": "Azzedine Ounahi",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-336595",
+    "name": "Bilal El Khannouss",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-365345",
+    "name": "Luc de Fougerolles",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-205024",
+    "name": "Cyle Larin",
+    "team": "Canada",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-328238",
+    "name": "Bradley Barcola",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-285226",
+    "name": "Manu Koné",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-286831",
+    "name": "Michael Olise",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-132948",
+    "name": "Neymar",
+    "team": "Brazil",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-238262",
+    "name": "Declan Rice",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-298524",
+    "name": "Jarell Quansah",
+    "team": "England",
+    "year": 2026,
+    "type": "red",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-265907",
+    "name": "Marc Guéhi",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-178746",
+    "name": "Jorge Sánchez",
+    "team": "Mexico",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-328464",
+    "name": "Nico O'Reilly",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-259975",
+    "name": "Johan Vásquez",
+    "team": "Mexico",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-127262",
+    "name": "Jordan Henderson",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-199833",
+    "name": "Bernardo Silva",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-337011",
+    "name": "Renato Veiga",
+    "team": "Portugal",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-265869",
+    "name": "Ferran Torres",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-256715",
+    "name": "Weston McKennie",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-301416",
+    "name": "Malik Tillman",
+    "team": "United States",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-308915",
+    "name": "Mostafa Shoubir",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-285057",
+    "name": "Hamdy Fathy",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-357112",
+    "name": "Marawan Attia",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-276440",
+    "name": "Haissem Hassan",
+    "team": "Egypt",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-149981",
+    "name": "Granit Xhaka",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-222628",
+    "name": "Denis Zakaria",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-272722",
+    "name": "Luis Suárez",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-197105",
+    "name": "Davinson Sánchez",
+    "team": "Colombia",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-243626",
+    "name": "Miro Muheim",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-230963",
+    "name": "Issa Diop",
+    "team": "Morocco",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-368992",
+    "name": "Pau Cubarsí",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-134947",
+    "name": "Kevin De Bruyne",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-159317",
+    "name": "Aymeric Laporte",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-164895",
+    "name": "Axel Witsel",
+    "team": "Belgium",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-206173",
+    "name": "Kristoffer Ajer",
+    "team": "Norway",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-202099",
+    "name": "Breel Embolo",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-202099",
+    "name": "Breel Embolo",
+    "team": "Switzerland",
+    "year": 2026,
+    "type": "red",
+    "pos": ""
+  },
+  {
+    "pid": "P-277208",
+    "name": "Thiago Almada",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-219713",
+    "name": "Lautaro Martínez",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-311743",
+    "name": "José Manuel López",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-176203",
+    "name": "Adrien Rabiot",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-259910",
+    "name": "Marc Cucurella",
+    "team": "Spain",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-231388",
+    "name": "Kylian Mbappé",
+    "team": "France",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-238472",
+    "name": "Elliot Anderson",
+    "team": "England",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-233937",
+    "name": "Lisandro Martínez",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-96970",
+    "name": "Cristian Romero",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-174466",
+    "name": "Rodrigo De Paul",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-233937",
+    "name": "Lisandro Martínez",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-153115",
+    "name": "Leandro Paredes",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": ""
+  },
+  {
+    "pid": "P-285450",
+    "name": "Enzo Fernández",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-96970",
+    "name": "Cristian Romero",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "DEF"
+  },
+  {
+    "pid": "P-285450",
+    "name": "Enzo Fernández",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "red",
+    "pos": "MID"
+  },
+  {
+    "pid": "P-249299",
+    "name": "Alexis Mac Allister",
+    "team": "Argentina",
+    "year": 2026,
+    "type": "yellow",
+    "pos": "MID"
+  }
+]

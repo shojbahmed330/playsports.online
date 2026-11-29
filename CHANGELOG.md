@@ -494,3 +494,11 @@
 - Sitemap parts now cache for 7 days at the edge; added un run seo:warm to pre-warm all 224 parts after every deploy.
 - Added a clean sitemap index URL /sitemap-index.xml (identical content) for GSC, since Google cached a 'Couldn't fetch' error against /sitemap.xml; robots.txt lists both.
 - GSC status is stale (last read Oct 30); resubmitting the new index path gives Google a URL without failed-fetch history.
+
+## 2026 World Cup data complete (2026-11-30)
+
+- Added the completed 2026 tournament dataset from ESPN: **308 goals** (14 own goals, 16 penalties), **283 cards** (268 yellow, 15 red) and all **104 matches** (group stage through the final).
+- 2026 results: **Spain beat Argentina 1–0** in the final; England beat France 6–4 for third. **Kylian Mbappé** won the Golden Boot with **10 goals**.
+- All-time top scorers now: Mbappé 22, Messi 21, Klose 16, Ronaldo 15, Müller/Kane 14. Updated the World Cup overview card, all-time records page, player/team/campaign/archive pages, wc_tournaments, wc_records, competition-records (Spain now 2 titles) and the champions registry.
+- Fixed the 2026 feed: wc2026.functions is pinned to season 2026 (the old liveWcYear() returned 2030 after July), ESPN gets dates=2026 (long date ranges return HTTP 400), and the 2026 tabs use the 2026 views even when 2030 is the next tournament.
+- Verified: 2026 Golden Boot list (Mbappé 10, Messi 8, Haaland/Bellingham 7), Group A–L tables, full Round of 32 bracket, 104-match archive, 308-goal records page.

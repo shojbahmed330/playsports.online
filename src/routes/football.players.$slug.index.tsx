@@ -35,7 +35,7 @@ export const Route = createFileRoute("/football/players/$slug/")({
     const { player, stats, aiFaqs } = loaderData;
     const path = `/football/players/${params.slug}`;
     const title = `${player.name} — ${stats.goalsTotal} World Cup Goals for ${player.team} | PlaySports`;
-    const desc = `${player.name} World Cup record: ${stats.goalsTotal} goals over ${stats.years.length} tournaments${stats.years.includes(2026) ? ", including the 2026 FIFA World Cup" : ""}. Year-by-year goals, cards, and career timeline.`;
+    const desc = `${player.name} World Cup record: ${stats.goalsTotal} goals over ${stats.years.length} tournament${stats.years.length === 1 ? "" : "s"}${stats.years.includes(2026) ? ", including the 2026 FIFA World Cup" : ""}. Year-by-year goals, cards, and career timeline.`;
     return {
       meta: [
         { title },

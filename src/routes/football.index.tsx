@@ -210,6 +210,7 @@ function Index() {
   const LIVE_YEAR = liveWcYear();
   const initialYear = search.year ?? LIVE_YEAR;
   const [year, setYear] = useState<number>(initialYear);
+  const isWc2026 = year === 2026;
   const [activeMatch, setActiveMatch] = useState<WCMatch | null>(null);
   const initialTab: SubNavTab = search.tab ?? "today";
   const [tab, setTab] = useState<SubNavTab>(initialTab);
@@ -251,7 +252,7 @@ function Index() {
   // "Today" is now the default landing when there's any live/today action;
   // otherwise fall back to the most relevant stage tab.
   useEffect(() => {
-    if (userPickedTab || pulse.loading || year !== LIVE_YEAR) return;
+    if (userPickedTab || pulse.loading || !isWc2026) return;
     if (pulse.liveCount > 0 || pulse.todayCount > 0) {
       setTab("today");
       return;
@@ -285,7 +286,7 @@ function Index() {
 
   // Reset to knockout when leaving the live year — scorers/today tabs are live-year only.
   useEffect(() => {
-    if (year !== LIVE_YEAR && (tab === "scorers" || tab === "today")) setTab("knockout");
+    if (!isWc2026 && (tab === "scorers" || tab === "today")) setTab("knockout");
   }, [year, tab, LIVE_YEAR]);
 
   useEffect(() => {
@@ -466,7 +467,7 @@ function Index() {
       <Breadcrumbs />
 
       {/* HERO — live-aware for the active WC year, classic for archive years */}
-      {year === LIVE_YEAR ? (
+      {isWc2026 ? (
         <>
           <FootballHero />
           <section className="relative overflow-hidden border-b border-border">
@@ -524,7 +525,7 @@ function Index() {
       {/* CONTENT */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6 space-y-6">
         <CurrentLeaguesStrip />
-        {year === LIVE_YEAR ? (
+        {isWc2026 ? (
           <>
             <FootballSubNav
               active={tab}
