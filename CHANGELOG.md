@@ -510,3 +510,9 @@
 - Consent banner sanitises the legacy 'AllSportsLive' copy to PlaySports at render time (DB copy still needs updating).
 - Verified no page-level horizontal overflow at 390px; tickers/subnavs are intentional horizontal scroll rails.
 - crypto_payments is still absent from the live DB (PGRST205); premium checkout remains blocked on the owner applying the migration.
+
+## Football LCP fix — tour no longer auto-opens (2026-11-30)
+
+- The first-visit quick tour auto-opened after 600 ms as a full-screen modal; Lighthouse picked it as the LCP element (5.6s). It is now opt-in via the existing 'Replay tour' button.
+- Football lab result: perf **63**, LCP **1.93s** (was 5.6s), FCP 1.93s, CLS 0.031. The LCP is now the early-painted 'FIFA World Cup 2026' H1.
+- First-time visitors see the content immediately; the tour remains available on demand.

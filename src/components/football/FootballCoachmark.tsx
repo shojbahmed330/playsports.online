@@ -35,20 +35,13 @@ export function FootballCoachmark({ force = false }: { force?: boolean }) {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
 
+  // The tour is opt-in via the Replay tour button. Auto-opening it covered
+  // the content on first visit (and was the late LCP element on mobile).
   useEffect(() => {
-    if (force) { setOpen(true); setStep(0); return; }
-    try {
-      if (localStorage.getItem(STORAGE_KEY) !== "1") {
-        // Delay a tick so the page paints first.
-        const t = setTimeout(() => {
-          setOpen(true);
-          // Mark as seen the moment we show it, so a refresh mid-tour
-          // doesn't re-trigger on the next visit.
-          try { localStorage.setItem(STORAGE_KEY, "1"); } catch { /* ignore */ }
-        }, 600);
-        return () => clearTimeout(t);
-      }
-    } catch { /* ignore */ }
+    if (force) {
+      setOpen(true);
+      setStep(0);
+    }
   }, [force]);
 
   const close = () => {

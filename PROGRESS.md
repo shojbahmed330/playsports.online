@@ -163,3 +163,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Consent banner shows PlaySports (legacy DB copy sanitised).
 - 390px layout verified; no page overflow.
 - crypto_payments table still missing (owner action).
+
+- Quick tour no longer auto-opens; football LCP improved 5.6s -> 1.93s (perf 63).
