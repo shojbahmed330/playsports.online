@@ -4,49 +4,81 @@ import type { ReactNode } from "react";
 import { EmptyState } from "@/components/ui/state";
 
 /**
- * Tiny safe Markdown-ish renderer: paragraphs, ## headings, - list items, **bold**.
+ * Tiny safe Markdown-ish renderer: paragraphs, #/## headings, - list items, **bold**.
+ * Line-based so headings and lists do not need a blank line before them.
  * Avoids dangerouslySetInnerHTML. Plain text only — no HTML in source.
  */
 function renderBody(body: string): ReactNode {
-  const blocks = body.replace(/\r\n/g, "\n").split(/\n{2,}/);
-  return blocks.map((block, i) => {
-    const trimmed = block.trim();
-    if (!trimmed) return null;
-    if (trimmed.startsWith("## ")) {
-      return (
-        <h2 key={i} className="text-xl font-bold mt-8 mb-3">
-          {renderInline(trimmed.slice(3))}
-        </h2>
-      );
+  const lines = body.replace(/\r\n/g, "\n").split("\n");
+  const out: ReactNode[] = [];
+  let i = 0;
+  let key = 0;
+
+  while (i < lines.length) {
+    const raw = lines[i] ?? "";
+    const line = raw.trim();
+
+    if (!line) {
+      i++;
+      continue;
     }
-    if (trimmed.startsWith("# ")) {
-      return (
-        <h2 key={i} className="text-2xl font-bold mt-8 mb-3">
-          {renderInline(trimmed.slice(2))}
-        </h2>
+
+    if (line.startsWith("## ")) {
+      out.push(
+        <h2 key={key++} className="text-xl font-bold mt-8 mb-3">
+          {renderInline(line.slice(3))}
+        </h2>,
       );
+      i++;
+      continue;
     }
-    const lines = trimmed.split("\n");
-    if (lines.every((l) => l.trim().startsWith("- "))) {
-      return (
-        <ul key={i} className="list-disc pl-6 my-3 space-y-1">
-          {lines.map((l, j) => (
-            <li key={j}>{renderInline(l.trim().slice(2))}</li>
+
+    if (line.startsWith("# ")) {
+      out.push(
+        <h2 key={key++} className="text-2xl font-bold mt-8 mb-3">
+          {renderInline(line.slice(2))}
+        </h2>,
+      );
+      i++;
+      continue;
+    }
+
+    if (line.startsWith("- ")) {
+      const items: string[] = [];
+      while (i < lines.length && (lines[i] ?? "").trim().startsWith("- ")) {
+        items.push((lines[i] ?? "").trim().slice(2));
+        i++;
+      }
+      out.push(
+        <ul key={key++} className="list-disc pl-6 my-3 space-y-1">
+          {items.map((item, j) => (
+            <li key={j}>{renderInline(item)}</li>
           ))}
-        </ul>
+        </ul>,
       );
+      continue;
     }
-    return (
-      <p key={i} className="my-3 leading-relaxed text-sm text-muted-foreground">
-        {lines.map((l, j) => (
+
+    const para: string[] = [];
+    while (i < lines.length) {
+      const t = (lines[i] ?? "").trim();
+      if (!t || t.startsWith("#") || t.startsWith("- ")) break;
+      para.push(lines[i] ?? "");
+      i++;
+    }
+    out.push(
+      <p key={key++} className="my-3 leading-relaxed text-sm text-muted-foreground">
+        {para.map((l, j) => (
           <span key={j}>
             {renderInline(l)}
-            {j < lines.length - 1 ? <br /> : null}
+            {j < para.length - 1 ? <br /> : null}
           </span>
         ))}
-      </p>
+      </p>,
     );
-  });
+  }
+
+  return out;
 }
 
 function renderInline(text: string): ReactNode {

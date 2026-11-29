@@ -83,7 +83,7 @@ export function SiteFooter() {
                   />
                   <h2 className="text-2xl font-black italic tracking-tighter uppercase">
                     Play
-                    <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text text-transparent">
+                    <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text pr-1 text-transparent">
                       Sports
                     </span>
                   </h2>

@@ -48,7 +48,7 @@ const BASE_SITEMAP_PARTS = ["core", "cricket", "us-sports", "hockey-soccer", "ne
 // repeatedly. Serve them from Vercel's CDN instead of re-running the function
 // on every request; a transient function/quota error (GSC saw HTTP 402 on
 // 2026-11-03) then no longer breaks the sitemap.
-const SITEMAP_CACHE_CONTROL = "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800";
+const SITEMAP_CACHE_CONTROL = "public, max-age=600, s-maxage=604800, stale-while-revalidate=604800";
 // Keep football split into very small category files so Google Search Console
 // does not intermittently mark large generated football sitemaps as Unknown.
 // The base category URL remains valid as page 1 for older submissions.

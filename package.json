@@ -17,6 +17,7 @@
     "seo:baseline": "node scripts/seo-baseline.mjs --all",
     "seo:guard": "node scripts/seo-guard.mjs",
     "seo:pagespeed": "node scripts/seo-pagespeed.mjs",
+    "seo:warm": "node scripts/seo-warm-sitemaps.mjs",
     "catalogue:cricket": "node scripts/generate-cricket-catalogue.mjs"
   },
   "dependencies": {

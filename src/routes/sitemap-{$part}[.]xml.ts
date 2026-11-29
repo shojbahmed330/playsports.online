@@ -19,7 +19,7 @@ import {
 
 // CDN-cache sitemap parts: Google fetches hundreds of them repeatedly and a
 // function/quota blip must not surface as a sitemap read error in GSC.
-const SITEMAP_CACHE_CONTROL = "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400";
+const SITEMAP_CACHE_CONTROL = "public, max-age=300, s-maxage=604800, stale-while-revalidate=604800";
 
 export const Route = createFileRoute("/sitemap-{$part}.xml")({
   server: {

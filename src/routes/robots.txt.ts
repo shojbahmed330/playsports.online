@@ -28,6 +28,7 @@ Disallow: /*?fbclid=
 Disallow: /*?gclid=
 
 Sitemap: https://www.playsports.online/sitemap.xml
+Sitemap: https://www.playsports.online/sitemap-index.xml
 `;
 
 export const Route = createFileRoute("/robots/txt")({

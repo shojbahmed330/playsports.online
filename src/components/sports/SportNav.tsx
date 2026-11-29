@@ -88,7 +88,7 @@ export function SportNav({ liveCount = 0 }: { liveCount?: number }) {
           <div className="leading-tight hidden xs:block sm:block">
             <div className="text-sm font-black tracking-tight">
               Play
-              <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-amber-300 to-cyan-300 bg-clip-text pr-0.5 text-transparent">
                 Sports
               </span>
             </div>

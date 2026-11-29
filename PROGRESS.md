@@ -141,3 +141,10 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 ## Brand refresh (2026-11-29)
 
 - New PlaySports logo + favicon set generated and rolled out to header, footer, error page, manifest, JSON-LD and OG image.
+
+## Logo/footer + sitemap re-read (2026-11-29)
+
+- Footer/header wordmark 'S' clipping fixed with gradient padding.
+- Legal page renderer fixed for headings/lists.
+- Sitemap 7-day edge cache + seo:warm script.
+- Added /sitemap-index.xml and listed it in robots for a clean GSC submission.

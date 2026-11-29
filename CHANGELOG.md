@@ -486,3 +486,11 @@
 - Regenerated icon-512.png, icon-192.png, pple-touch-icon.png, logo-64.png, avicon-32.png, avicon-16.png and the 1200x630 og-default.png social card.
 - Header uses the badge + gradient wordmark ('Scores · Stats · History'); footer, error page and JSON-LD publisher logo updated; favicon links include 16/32/192/512 and apple touch; manifest theme colour is now #070d1b.
 - Dynamic OG SVG fallback rebranded from AllSportsLive/AS to PlaySports/PS.
+
+## Logo/footer polish + sitemap re-read path (2026-11-29)
+
+- Fixed the footer wordmark's clipped final 'S' by extending the gradient background (pr-1) on the italic uppercase wordmark; same guard on the header and error page.
+- Rewrote LegalLayout's markdown renderer to be line-based so headings and lists render correctly without requiring blank lines (editorial/corrections/about pages).
+- Sitemap parts now cache for 7 days at the edge; added un run seo:warm to pre-warm all 224 parts after every deploy.
+- Added a clean sitemap index URL /sitemap-index.xml (identical content) for GSC, since Google cached a 'Couldn't fetch' error against /sitemap.xml; robots.txt lists both.
+- GSC status is stale (last read Oct 30); resubmitting the new index path gives Google a URL without failed-fetch history.

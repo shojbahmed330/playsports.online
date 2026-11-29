@@ -12,7 +12,7 @@ const BASE_CSS = `
       .top { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 0.25rem; padding: 0 1rem; height: 56px; border-bottom: 1px solid #1b2130; background: rgba(7,9,12,0.9); }
       .brand { font-weight: 800; letter-spacing: -0.02em; margin-right: auto; color: #f5f7fa; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
       .brand img { width: 28px; height: 28px; border-radius: 7px; }
-      .brand span { background: linear-gradient(90deg, #fcd34d, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .brand span { background: linear-gradient(90deg, #fcd34d, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 2px; }
       .top a.nav { color: #9aa4b2; font-size: 0.875rem; font-weight: 600; text-decoration: none; padding: 0 0.6rem; border-radius: 0.5rem; }
       .top a.nav:hover { color: #f5f7fa; }`;
 
