@@ -24,6 +24,13 @@
 > - Team-history index ও missing team-history → team directory/team page **301**।
 > - Legacy ID route-এর unknown ID → team directory **301** (soft 404 বন্ধ)।
 > - বাকি soft 404: `/cricket/team-history/new-zealand`, `/football/matches/croatia-vs-belgium-2022-12-01`, `/nhl/scores` — content enrichment দরকার।
+>
+> **Player-year cleanup (১ Dec ২০২৬):**
+> - ১ গোলের tournament page **1,151**টি এখন `noindex,follow`; sitemap থেকেও বাদ।
+> - ২+ গোলের **537**টি player-year page indexable ও sitemap-এ আছে।
+> - Main player page সবগুলো indexable রাখা হয়েছে।
+> - Sitemap এখন **167 children** (player 88, country 3)।
+> - Live verified: ২ গোলের page indexable, ১ গোলের page noindex।
 
 ---
 
