@@ -10,7 +10,7 @@ import { EmptyState, ErrorState } from "@/components/ui/state";
 export const Route = createFileRoute("/player/$sport/$slug")({
   loader: ({ params }) => {
     if (params.sport === "football_wc") {
-      throw redirect({ to: "/football/players/$slug", params: { slug: params.slug } });
+      throw redirect({ to: "/football/players/$slug", params: { slug: params.slug }, statusCode: 301 });
     }
     const p = findPlayer(params.sport, params.slug);
     if (!p) throw notFound();

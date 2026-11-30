@@ -9,7 +9,7 @@ export const Route = createFileRoute("/mls/team/$id")({
   loader: ({ params }) => {
     const t = getMlsTeamByEspnId(params.id);
     if (t) {
-      throw redirect({ to: "/mls/teams/$slug", params: { slug: t.slug } });
+      throw redirect({ to: "/mls/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
     }
     return null;
   },

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/nhl/team/$id")({
   loader: ({ params }) => {
     const t = getNhlTeamByEspnId(params.id);
     if (t) {
-      throw redirect({ to: "/nhl/teams/$slug", params: { slug: t.slug } });
+      throw redirect({ to: "/nhl/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
     }
     return null;
   },

@@ -1,10 +1,9 @@
-// Fresh sitemap-index URL.
+// Legacy alias for the sitemap index.
 //
-// Google Search Console cached a "Couldn't fetch" error for /sitemap.xml from
-// before the sitemap CDN-cache fix. This alias serves the identical index at a
-// clean path so GSC can be given a URL with no failed-fetch history.
+// /sitemap.xml is the canonical sitemap index. This alias used to serve an
+// identical index, which made Google Search Console report two copies of the
+// same sitemap. Keep the URL working with a permanent redirect instead.
 import { createFileRoute } from "@tanstack/react-router";
-import { renderSitemapIndex } from "./sitemap[.]xml";
 
 const BASE_URL = "https://www.playsports.online";
 
@@ -13,18 +12,18 @@ export const Route = createFileRoute("/sitemap-index.xml")({
     handlers: {
       HEAD: async () =>
         new Response(null, {
-          status: 200,
+          status: 301,
           headers: {
-            "Content-Type": "application/xml; charset=utf-8",
-            "Cache-Control": "public, max-age=600, s-maxage=604800, stale-while-revalidate=604800",
+            Location: `${BASE_URL}/sitemap.xml`,
+            "Cache-Control": "public, max-age=600, s-maxage=604800",
           },
         }),
       GET: async () =>
-        new Response(renderSitemapIndex(), {
+        new Response(null, {
+          status: 301,
           headers: {
-            "Content-Type": "application/xml; charset=utf-8",
-            "Cache-Control": "public, max-age=600, s-maxage=604800, stale-while-revalidate=604800",
-            "X-Sitemap-Type": "index",
+            Location: `${BASE_URL}/sitemap.xml`,
+            "Cache-Control": "public, max-age=600, s-maxage=604800",
           },
         }),
     },

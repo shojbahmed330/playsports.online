@@ -19,7 +19,7 @@ export const Route = createFileRoute("/news/$slug")({
     if (!article) {
       // Current recaps age out of the ESPN window; send old links to the hub
       // instead of returning a soft 404 for an indexed URL.
-      if (params.slug.startsWith("current-")) throw redirect({ to: "/news" });
+      if (params.slug.startsWith("current-")) throw redirect({ to: "/news", statusCode: 301 });
       throw notFound();
     }
     const related = pickRelatedNews(article.slug, article.sport, await listNewsRecaps(12), 3);

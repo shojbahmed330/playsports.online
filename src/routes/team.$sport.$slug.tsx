@@ -22,7 +22,7 @@ function formatDate(value?: string): string {
 export const Route = createFileRoute("/team/$sport/$slug")({
   loader: ({ params }) => {
     if (params.sport === "football_wc") {
-      throw redirect({ to: "/football/teams/$slug", params: { slug: params.slug } });
+      throw redirect({ to: "/football/teams/$slug", params: { slug: params.slug }, statusCode: 301 });
     }
     const team = findTeam(params.sport, params.slug);
     if (!team) throw notFound();

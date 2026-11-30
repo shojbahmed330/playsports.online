@@ -6,7 +6,7 @@ import { NbaTeamView } from "@/components/nba/NbaTeamView";
 export const Route = createFileRoute("/nba/team/$id")({
   loader: ({ params }) => {
     const t = getNbaTeamByEspnId(params.id);
-    if (t) throw redirect({ to: "/nba/teams/$slug", params: { slug: t.slug } });
+    if (t) throw redirect({ to: "/nba/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
     return null;
   },
   head: ({ params }) => ({

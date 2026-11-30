@@ -9,7 +9,7 @@ export const Route = createFileRoute("/mlb/team/$id")({
   loader: ({ params }) => {
     const t = getMlbTeamByEspnId(params.id);
     if (t) {
-      throw redirect({ to: "/mlb/teams/$slug", params: { slug: t.slug } });
+      throw redirect({ to: "/mlb/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
     }
     return null;
   },

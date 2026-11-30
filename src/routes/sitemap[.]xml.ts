@@ -427,15 +427,18 @@ function parseFootballSitemapPart(part: string): { category: FootballSitemapCate
 }
 
 function rootSitemapParts(): string[] {
+  // Keep the root index FLAT: every leaf urlset is listed directly. The
+  // /sitemap-football-<category>.xml nested indexes are redundant (and Google
+  // does not support nested sitemap indexes), so they are not advertised here.
+  // "legacy" is intentionally omitted: it currently has no URLs and GSC
+  // reports an empty sitemap as a fetch error.
   return [
     "core",
-    ...footballCategoryIndexParts(),
     ...footballSitemapParts(),
     "cricket",
     "us-sports",
     "hockey-soccer",
     "news",
-    "legacy",
   ];
 }
 

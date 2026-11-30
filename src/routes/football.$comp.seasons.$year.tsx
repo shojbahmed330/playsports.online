@@ -9,6 +9,7 @@ export const Route = createFileRoute("/football/$comp/seasons/$year")({
     throw redirect({
       to: "/football/$comp/history/$year",
       params: { comp: params.comp, year: params.year },
+      statusCode: 301,
     });
   },
 });
