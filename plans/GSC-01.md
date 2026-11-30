@@ -6,7 +6,7 @@
 **লাইভ যাচাই:** 2026-11-30  
 **মোট affected URL (৪টি টেবিলে):** 1,457
 
-> **আপডেট (১ Dec ২০২৬):** `/cricket/players/pakistan` এখন **301 → `/cricket/teams/pakistan`**; লাইভে 301→200 verified। বাকি 142টি 4xx URL আগেই 200 ছিল।
+> **আপডেট (১ Dec ২০২৬):** 143টি 4xx URL-এর **সবগুলোই এখন 200**। আলাদা একটি 404 (`/cricket/players/pakistan`) এখন **301 → `/cricket/teams/pakistan`**; লাইভে 301→200 verified।
 
 ---
 
@@ -14,7 +14,7 @@
 
 | GSC সমস্যা | সংখ্যা | বর্তমান লাইভ অবস্থা | রায় |
 |---|---:|---|---|
-| Blocked due to other 4xx issue | 143 | 142 এখন **200**; 1 এখন **301 → 200** (`/cricket/players/pakistan`) | সার্ভার-সাইডে ঠিক হয়েছে, GSC এখনো recrawl করেনি |
+| Blocked due to other 4xx issue | 143 | **143/143 এখন 200** | সার্ভার-সাইডে ঠিক হয়েছে, GSC এখনো recrawl করেনি |
 | Page with redirect | 110 | স্যাম্পল ও রুট কোড অনুযায়ী **307 Temporary Redirect** | ঠিক হয়নি — 301 করতে হবে |
 | Crawled — currently not indexed | 358 | 200, কিন্তু পাতাগুলো খুব পাতলা/একই টেমপ্লেট | ঠিক হয়নি — কনটেন্ট সমস্যা |
 | Discovered — currently not indexed | 846 | 200, কিন্তু অনেক hub/page Google crawl করেনি | ঠিক হয়নি — crawl path ও quality সমস্যা |
@@ -82,13 +82,13 @@
 
 ## ৩. লাইভ যাচাই — ঠিক আছে কি না?
 
-### ৩.১ 4xx: 142/143 এখন 200
+### ৩.১ 4xx: 143/143 এখন 200
 
 আমি 143টি URL-ই Googlebot user-agent দিয়ে আবার check করেছি:
 
-- **142টি এখন 200**
-- **1টি এখন 301 → 200** — `/cricket/players/pakistan` → `/cricket/teams/pakistan` (১ Dec ২০২৬-এ deploy হয়েছে)। এটি sitemap-এ নেই; সঠিক URL `/cricket/teams/pakistan` আগে থেকেই 200 ছিল।
+- **143টি এখন 200**
 - 103টি 4xx URL এখনো sitemap-এ আছে, কিন্তু এখন 200 — তাই sitemap থেকে সরানোর দরকার নেই।
+- **আলাদা 404 (4xx তালিকার নয়):** `/cricket/players/pakistan` ছিল একটি ভুল country slug; এটি "Crawled — currently not indexed" তালিকায় ছিল। এখন **301 → `/cricket/teams/pakistan`** (১ Dec ২০২৬-এ deploy হয়েছে); সঠিক URL `/cricket/teams/pakistan` 200।
 
 **তার মানে:** 4xx-এর মূল কারণটা সার্ভারে আর নেই। GSC-র ডেটা 27 November পর্যন্ত; এরপর সাইটে বড় deploy হয়েছে (27–30 November, 160+ commit)। তাই GSC পুরোনো ফলাফল দেখাচ্ছে।
 
@@ -183,7 +183,7 @@ GSC-র Chart.csv থেকে:
 - crawl budget নষ্ট হয়েছে
 - hub-এর child pageগুলো "Discovered" হয়ে আটকে আছে
 
-এখন 142/143 URL 200। তাই **প্রযুক্তিগত কারণটা ঠিক হয়েছে**, শুধু GSC recrawl বাকি।
+এখন 143/143 URL 200। তাই **প্রযুক্তিগত কারণটা ঠিক হয়েছে**, শুধু GSC recrawl বাকি।
 
 ### কারণ ২: পাতলা ও duplicate programmatic page (আসল বড় সমস্যা)
 
