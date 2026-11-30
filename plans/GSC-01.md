@@ -43,6 +43,7 @@
 > - League: MLB/NBA/NHL player career narratives, NBA Finals ও MLB World Series series narratives, cricket player summary।
 > - Live sample words: campaign 303, player 346, player-year 219, match 269, MLB player 122, NBA player 147।
 > - Verification: 110 redirect URL-এর 107টি 301, 1টি trailing-slash 307, 2টি query variant 200 (canonical `/football`); 8টি 404-এর সব 301; 4টি soft 404-এর 3টি 200, 1টি 301।
+> - H2H page: record summary, biggest win, venue/round details, campaign links (67 → 131 words)।
 > - Build fix: `scripts/fix-route-tree-paths.mjs` TanStack route-tree-এর absolute Windows paths normalize করে, যাতে junction path থেকেও `typecheck` clean থাকে।
 
 ---
