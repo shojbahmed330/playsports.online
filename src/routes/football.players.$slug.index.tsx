@@ -235,6 +235,12 @@ function FootballPlayerPage() {
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-[1.05] truncate">
                 {player.name}
               </h1>
+              <div className="mt-2">
+                <ShareButton
+                  title={`${player.name} World Cup record`}
+                  url={`/football/players/${player.slug}`}
+                />
+              </div>
               <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm sm:text-base text-muted-foreground">
                 <span className="text-lg leading-none" aria-hidden>
                   {flagOf(player.team)}
