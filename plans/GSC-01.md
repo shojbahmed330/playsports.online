@@ -7,6 +7,15 @@
 **মোট affected URL (৪টি টেবিলে):** 1,457
 
 > **আপডেট (১ Dec ২০২৬):** 143টি 4xx URL-এর **সবগুলোই এখন 200**। আলাদা একটি 404 (`/cricket/players/pakistan`) এখন **301 → `/cricket/teams/pakistan`**; লাইভে 301→200 verified।
+>
+> **GSC-তে সম্পন্ন (১ Dec ২০২৬):**
+> - ভুল HTML sitemap `/cricket/teams/pakistan` remove করা হয়েছে।
+> - `/sitemap-index.xml` + ৭টি nested index + stale leaf sitemap remove করা হয়েছে।
+> - এখন শুধু `/sitemap.xml` submitted; status **Success**।
+> - `/sitemap.xml` এখন **238টি flat leaf sitemap** — nested index বা empty legacy নেই।
+> - `/sitemap-index.xml` এখন **301 → `/sitemap.xml`**।
+> - ৪xx validation GSC-তে **Started** (143 pending)।
+> - `/cricket/teams/pakistan`, `/mlb/players`, `/players` — **Request Indexing** করা হয়েছে।
 
 ---
 
