@@ -270,7 +270,18 @@ function FootballTeamPage() {
                 <span className="tabular-nums">{stats.years.length}</span> tournaments ·{" "}
                 <span className="tabular-nums">{winPct}%</span> win rate
               </p>
-              <div className="mt-2"><ShareButton title={`${team.name} World Cup record`} url={`/football/teams/${team.slug}`} /></div>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <ShareButton title={`${team.name} World Cup record`} url={`/football/teams/${team.slug}`} />
+                {stats.years.includes(2026) && (
+                  <Link
+                    to="/football/campaigns/$slug"
+                    params={{ slug: `${slugify(team.name)}-world-cup-2026` }}
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[11px] font-semibold text-primary transition-colors hover:bg-primary/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    2026 campaign →
+                  </Link>
+                )}
+              </div>
             </div>
           </div>
 

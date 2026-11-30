@@ -566,3 +566,5 @@
 - Remaining contrast findings are mostly tertiary metadata; no structural a11y failures remain on the audited pages.
 
 - All-time appearances record updated: Lionel Messi now 34 matches across six tournaments (2006–2026), ahead of Matthäus (25), Klose (24), Maldini (23) and Maradona (21).
+
+- Team pages with 2026 history now link directly to their 2026 campaign page (share button alongside).
