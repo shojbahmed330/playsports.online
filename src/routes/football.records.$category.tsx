@@ -7,6 +7,7 @@ import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, collectionPage, faqPage, ldScript } from "@/lib/seo/jsonld";
 import { errorMessage } from "@/lib/error-message";
 import { EmptyState, ErrorState } from "@/components/ui/state";
+import { Wc2026Appearances } from "@/components/football/Wc2026Appearances";
 
 type Category = {
   slug: string;
@@ -173,6 +174,7 @@ function RecordsCategoryPage() {
           />
         )}
         {cat.slug === "2026-tournament" && <Live2026Records />}
+        {cat.slug === "2026-tournament" && <Wc2026Appearances />}
         {cat.slug === "tournament-totals" && <TournamentTotals />}
 
         <section className="rounded-2xl border border-border bg-card/40 p-5">

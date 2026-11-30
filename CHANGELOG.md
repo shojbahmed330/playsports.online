@@ -544,3 +544,9 @@
 
 - Player, team and news pages now expose the native share sheet (with clipboard fallback) using the same component as match pages; combined with the new per-page PNG OG cards, shared links preview correctly.
 - ShareButton is now a proper type=button control with a neutral accessible title.
+
+## 2026 appearance leaderboard (2026-11-30)
+
+- Generated src/data/wc_2026_appearances.json from all 104 ESPN match rosters: 1,039 players, 3,288 appearances, with starts and positions.
+- Added a server-rendered 'Most appearances · 2026' card to /football/records/2026-tournament (top 10, apps + starts).
+- Data includes substitutes and extra time; players are deduplicated by ESPN id.

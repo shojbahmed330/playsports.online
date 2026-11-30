@@ -181,3 +181,8 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Verified Mbappé/Spain/World Cup cards; fallback to og-default.png on failure.
 
 - Added share buttons to player, team and news pages (native share + clipboard fallback).
+
+## 2026 appearance leaderboard (2026-11-30)
+
+- Imported 1,039 player appearance rows (3,288 apps) from all 104 ESPN rosters.
+- Added the top-10 appearances card to the 2026 records page.
