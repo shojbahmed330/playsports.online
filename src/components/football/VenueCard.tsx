@@ -34,10 +34,10 @@ export function VenueCard({ fx }: { fx: Wc2026Fixture }) {
           <div className="text-gray-400 text-xs">{fx.city}</div>
         )}
         <div className="inline-flex items-center gap-2 text-xs text-gray-300 pt-1">
-          <Clock className="size-3.5 text-gray-500" />
+          <Clock className="size-3.5 text-muted-foreground" />
           <span className="font-semibold">{local}</span>
-          <span className="text-gray-500">·</span>
-          <span className="text-gray-500 truncate">{tz}</span>
+          <span className="text-muted-foreground">·</span>
+          <span className="text-muted-foreground truncate">{tz}</span>
         </div>
         {w && (
           <div className="mt-2 flex items-center gap-3 rounded-lg bg-black/40 px-3 py-2">
@@ -49,7 +49,7 @@ export function VenueCard({ fx }: { fx: Wc2026Fixture }) {
               <Wind className="size-3.5 text-sky-300" />
               <span className="font-bold tabular-nums">{w.windKph != null ? `${w.windKph} km/h` : "—"}</span>
             </div>
-            <span className="text-[10px] uppercase tracking-widest text-gray-500 ml-auto truncate">{w.description}</span>
+            <span className="text-[10px] uppercase tracking-widest text-muted-foreground ml-auto truncate">{w.description}</span>
           </div>
         )}
       </div>

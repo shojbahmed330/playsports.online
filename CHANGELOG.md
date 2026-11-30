@@ -557,3 +557,10 @@
 - Wired the existing offline ribbon globally so every route shows the offline state when the network drops.
 - Added the evergreen guide /guides/fifa-world-cup-2026-recap: final, semifinals, third-place match, Golden Boot, tournament numbers, hat-tricks and internal links. Added to the guide index and sitemap-core.
 - Verified the recap page returns 200 with the expected title and is present in sitemap-core.xml.
+
+## Accessibility pass + full crawl (2026-11-30)
+
+- Full sitemap crawl: **6,551 URLs / 246 sitemaps, 0 issues**, 0 failures. Includes the 2026 recap guide and all new 2026 player/team/campaign pages.
+- Accessibility (Lighthouse mobile): Home and Football **93 → 97**.
+- Brand link now has an explicit accessible name; football chip scroller uses role=group instead of an incomplete tablist; footer/nav 	ext-gray-500 and low-opacity white text moved to the theme's muted/readable tokens.
+- Remaining contrast findings are mostly tertiary metadata; no structural a11y failures remain on the audited pages.

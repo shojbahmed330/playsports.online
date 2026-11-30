@@ -69,7 +69,7 @@ export function ChipScroller({
       )}
       <div
         ref={ref}
-        role="tablist"
+        role="group"
         aria-label={ariaLabel}
         className={`flex gap-1 overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar ${
           align === "center" ? "justify-start sm:justify-center" : ""

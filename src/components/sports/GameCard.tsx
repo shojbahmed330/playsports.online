@@ -36,13 +36,13 @@ export function GameCard({ game, linkTo }: { game: SportGame; linkTo?: string })
         ) : (
           <span className="text-gray-300 font-semibold flex items-center gap-1.5">
             <span className="text-amber-400"><LocalTime ts={game.startTs} mode="day" /></span>
-            <span className="text-gray-500">·</span>
+            <span className="text-muted-foreground">·</span>
             <span><LocalTime ts={game.startTs} /></span>
           </span>
         )}
         {isPre && <Countdown ts={game.startTs} />}
         {(isLive || isFinal) && game.broadcast && (
-          <span className="text-gray-500 truncate ml-1 max-w-[110px] inline-flex items-center gap-1" title={game.broadcast}>
+          <span className="text-muted-foreground truncate ml-1 max-w-[110px] inline-flex items-center gap-1" title={game.broadcast}>
             <Tv className="size-3" /> {game.broadcast}
           </span>
         )}
@@ -54,7 +54,7 @@ export function GameCard({ game, linkTo }: { game: SportGame; linkTo?: string })
         <TeamRow t={game.home} winner={winnerHome} dim={isFinal && winnerAway} showScore={!isPre} />
       </div>
 
-      <div className="flex items-center justify-between px-3 py-1.5 text-[10px] text-gray-500 border-t border-gray-800/80 bg-gray-950/40">
+      <div className="flex items-center justify-between px-3 py-1.5 text-[10px] text-muted-foreground border-t border-gray-800/80 bg-gray-950/40">
         {game.venue ? (
           <span className="truncate inline-flex items-center gap-1">
             <MapPin className="size-3" /> {game.venue}
@@ -88,15 +88,15 @@ function TeamRow({
         {t.logo ? (
           <img src={t.logo} alt="" loading="lazy" className="size-6 object-contain"  decoding="async" />
         ) : (
-          <span className="text-[10px] text-gray-500">{t.abbr}</span>
+          <span className="text-[10px] text-muted-foreground">{t.abbr}</span>
         )}
       </div>
       <div className="min-w-0 flex-1">
-        <div className={`text-sm truncate ${dim ? "text-gray-500" : winner ? "text-white font-semibold" : "text-gray-200"}`}>
+        <div className={`text-sm truncate ${dim ? "text-muted-foreground" : winner ? "text-white font-semibold" : "text-gray-200"}`}>
           {t.shortName || t.name}
         </div>
         {t.record && (
-          <div className="text-[10px] text-gray-500 leading-tight">{t.record}</div>
+          <div className="text-[10px] text-muted-foreground leading-tight">{t.record}</div>
         )}
       </div>
       {showScore ? (

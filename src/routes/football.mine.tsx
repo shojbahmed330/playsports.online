@@ -62,7 +62,7 @@ function MinePage() {
             <Star aria-hidden="true" className="inline size-4 text-amber-300 mr-1 -mt-0.5" />
             My Football
           </h1>
-          <span className="text-[10px] uppercase tracking-widest text-gray-500">2026</span>
+          <span className="text-[10px] uppercase tracking-widest text-muted-foreground">2026</span>
         </div>
       </header>
 
@@ -77,7 +77,7 @@ function MinePage() {
             className="border-white/10 bg-white/[0.02]"
           />
         ) : q.isLoading ? (
-          <div role="status" className="flex items-center justify-center py-16 text-gray-500">
+          <div role="status" className="flex items-center justify-center py-16 text-muted-foreground">
             <Loader2
               aria-hidden="true"
               className="size-4 animate-spin mr-2 motion-reduce:animate-none"
@@ -164,13 +164,13 @@ function MinePage() {
                   >
                     {r.title}
                   </Link>
-                  <span className="text-gray-500 shrink-0 tabular-nums mx-3">
+                  <span className="text-muted-foreground shrink-0 tabular-nums mx-3">
                     {formatLocalTime(r.startMs)}
                   </span>
                   <button
                     type="button"
                     onClick={() => remove(r.matchId)}
-                    className="inline-flex min-h-11 items-center text-[10px] uppercase tracking-widest text-gray-500 hover:text-red-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="inline-flex min-h-11 items-center text-[10px] uppercase tracking-widest text-muted-foreground hover:text-red-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     Clear
                   </button>

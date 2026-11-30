@@ -12,7 +12,7 @@ export function StandingsTable({
 }) {
   if (groups.length === 0) {
     return (
-      <div className="rounded-2xl border border-dashed border-gray-800 p-8 text-center text-sm text-gray-500 bg-gray-900/40">
+      <div className="rounded-2xl border border-dashed border-gray-800 p-8 text-center text-sm text-muted-foreground bg-gray-900/40">
         Standings unavailable right now.
       </div>
     );
@@ -24,7 +24,7 @@ export function StandingsTable({
       label: "#",
       align: "left",
       width: "2.5rem",
-      render: (r) => <span className="text-gray-500 tabular-nums">{r._idx + 1}</span>,
+      render: (r) => <span className="text-muted-foreground tabular-nums">{r._idx + 1}</span>,
     },
     {
       key: "team",
@@ -55,7 +55,7 @@ export function StandingsTable({
       key: "gb",
       label: "GB",
       align: "right",
-      render: (r) => <span className="text-gray-500">{r.gamesBack ?? "–"}</span>,
+      render: (r) => <span className="text-muted-foreground">{r.gamesBack ?? "–"}</span>,
     },
   ];
 

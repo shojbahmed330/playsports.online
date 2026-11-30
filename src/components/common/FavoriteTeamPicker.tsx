@@ -68,15 +68,15 @@ function TeamGrid({ sport }: { sport: Sport }) {
     <div className="max-h-[60vh] flex flex-col">
       <div className="px-4 pt-3 pb-2 flex items-center gap-2 border-b border-white/5">
         <div className="relative flex-1">
-          <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 size-3.5 text-gray-500" />
+          <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 size-3.5 text-muted-foreground" />
           <Input
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={`Search ${SPORT_META[sport].label} teams…`}
-            className="pl-8 h-9 bg-white/5 border-white/10 text-sm text-white placeholder:text-gray-500"
+            className="pl-8 h-9 bg-white/5 border-white/10 text-sm text-white placeholder:text-muted-foreground"
           />
         </div>
-        <span className="text-[10px] uppercase tracking-widest text-gray-500 tabular-nums shrink-0">
+        <span className="text-[10px] uppercase tracking-widest text-muted-foreground tabular-nums shrink-0">
           {items.length} starred
         </span>
       </div>
@@ -99,13 +99,13 @@ function TeamGrid({ sport }: { sport: Sport }) {
               {active ? (
                 <Check className="size-3.5 text-amber-300 shrink-0" />
               ) : (
-                <Star className="size-3.5 text-gray-500 group-hover:text-amber-300 shrink-0" />
+                <Star className="size-3.5 text-muted-foreground group-hover:text-amber-300 shrink-0" />
               )}
             </button>
           );
         })}
         {filtered.length === 0 && (
-          <div className="col-span-full text-center text-xs text-gray-500 py-8">
+          <div className="col-span-full text-center text-xs text-muted-foreground py-8">
             No teams match "{q}".
           </div>
         )}

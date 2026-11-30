@@ -40,7 +40,7 @@ function TeamForm({ teamId, name }: { teamId: number; name: string }) {
       {q.isLoading ? (
         <div className="h-6 rounded bg-white/5 animate-pulse" />
       ) : list.length === 0 ? (
-        <div className="text-[11px] text-gray-500">No recent matches</div>
+        <div className="text-[11px] text-muted-foreground">No recent matches</div>
       ) : (
         <div className="flex items-center gap-1">
           {list.map((m, i) => <FormPill key={i} m={m} />)}

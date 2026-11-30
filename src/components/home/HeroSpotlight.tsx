@@ -189,7 +189,7 @@ export function HeroSpotlight({
                 )}
               </div>
             ) : (
-              <div className="h-[280px] rounded-2xl bg-gray-900/50 ring-1 ring-white/10 grid place-items-center text-sm text-gray-500">
+              <div className="h-[280px] rounded-2xl bg-gray-900/50 ring-1 ring-white/10 grid place-items-center text-sm text-muted-foreground">
                 <div className="flex items-center gap-2">
                   <Flame className="size-4 text-amber-400" /> Loading today's slate…
                 </div>

@@ -30,7 +30,7 @@ export function WinProbabilityChart({ fx }: { fx: Wc2026Fixture }) {
       <div className="flex items-center gap-2 mb-3">
         <LineChart className="size-4 text-amber-300" />
         <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-amber-200">Win Probability</h2>
-        <span className="ml-auto text-[10px] text-gray-500 tabular-nums">
+        <span className="ml-auto text-[10px] text-muted-foreground tabular-nums">
           {fx.status === "finished" ? "Final" : `${minute}'`}
         </span>
       </div>
@@ -47,7 +47,7 @@ export function WinProbabilityChart({ fx }: { fx: Wc2026Fixture }) {
         <div className="bg-gradient-to-r from-sky-400 to-sky-500 transition-all duration-500" style={{ width: `${pct(p.away)}%` }} />
       </div>
 
-      <p className="mt-2 text-[10px] text-gray-500 leading-snug">
+      <p className="mt-2 text-[10px] text-muted-foreground leading-snug">
         Estimated from live scoreline and remaining minutes. Not a betting projection.
       </p>
     </section>

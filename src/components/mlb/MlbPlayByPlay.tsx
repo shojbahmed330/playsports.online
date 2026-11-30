@@ -67,7 +67,7 @@ export function MlbPlayByPlay({ plays }: { plays: MlbPlay[] }) {
                       {lastPlay.awayScore ?? 0} — {lastPlay.homeScore ?? 0}
                     </span>
                   )}
-                  <span className={`text-white/40 text-xs transition-transform ${isOpen ? "rotate-90" : ""}`}>▶</span>
+                  <span className={`text-white/60 text-xs transition-transform ${isOpen ? "rotate-90" : ""}`}>▶</span>
                 </div>
               </button>
               {isOpen && (

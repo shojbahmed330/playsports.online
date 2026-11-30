@@ -189,7 +189,7 @@ export function LeaguePage({ sport }: { sport: SportConfig }) {
                 onClick={() => setFilter("final")}
               />
               {sbQ.isFetching && !sbQ.isLoading && (
-                <span className="ml-auto text-[10px] text-gray-500 inline-flex items-center gap-1.5">
+                <span className="ml-auto text-[10px] text-muted-foreground inline-flex items-center gap-1.5">
                   <span className="size-1.5 rounded-full bg-amber-400 animate-pulse" /> Updating…
                 </span>
               )}
@@ -414,7 +414,7 @@ function FeaturedRow({ t, live }: { t: import("@/lib/espn.functions").SportTeam;
       </div>
       <div className="flex-1 min-w-0">
         <div className="text-sm font-semibold text-white truncate">{t.name}</div>
-        {t.record && <div className="text-[10px] text-gray-500">{t.record}</div>}
+        {t.record && <div className="text-[10px] text-muted-foreground">{t.record}</div>}
       </div>
       <div className="text-2xl font-extrabold text-white tabular-nums">
         {live ? (t.score ?? 0) : "–"}

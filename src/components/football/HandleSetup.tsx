@@ -68,7 +68,7 @@ export function HandleSetup() {
         </button>
       </div>
       {save.error && <p className="mt-1 text-[11px] text-red-300">{(save.error as Error).message}</p>}
-      <p className="mt-1 text-[10px] text-gray-500">Shown on predictions & comments instead of your email.</p>
+      <p className="mt-1 text-[10px] text-muted-foreground">Shown on predictions & comments instead of your email.</p>
     </section>
   );
 }

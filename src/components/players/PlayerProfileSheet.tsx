@@ -228,9 +228,9 @@ function ProfileBody({ player }: { player: { name: string; country: string } }) 
               <div className="text-[10px] uppercase tracking-[0.2em] text-white/60 font-bold flex items-center gap-1.5">
                 <Award className="size-3 text-amber-300" /> Tournament breakdown
               </div>
-              <div className="text-[10px] text-white/40">{byYear.length} entries</div>
+              <div className="text-[10px] text-white/60">{byYear.length} entries</div>
             </div>
-            <div className="grid grid-cols-[minmax(60px,80px)_1fr_36px_28px_28px] gap-2 px-4 py-2 text-[9px] uppercase tracking-wider text-white/40 font-semibold">
+            <div className="grid grid-cols-[minmax(60px,80px)_1fr_36px_28px_28px] gap-2 px-4 py-2 text-[9px] uppercase tracking-wider text-white/60 font-semibold">
               <div>Year</div>
               <div>Output</div>
               <div className="text-right">Pen</div>
@@ -311,7 +311,7 @@ function ProfileBody({ player }: { player: { name: string; country: string } }) 
             href={`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(player.name + " footballer")}`}
             target="_blank"
             rel="noreferrer"
-            className="ml-auto inline-flex items-center gap-1.5 text-xs text-white/50 hover:text-amber-300 transition-colors"
+            className="ml-auto inline-flex items-center gap-1.5 text-xs text-white/65 hover:text-amber-300 transition-colors"
           >
             Wikipedia <ExternalLink className="size-3" />
           </a>
@@ -365,8 +365,8 @@ function MiniStat({
       className={`rounded-lg bg-gradient-to-b ${bg} to-transparent border border-white/5 py-2 text-center`}
     >
       <div className={`text-lg font-extrabold tabular-nums leading-none ${tint}`}>{value}</div>
-      <div className="text-[9px] uppercase tracking-wider text-white/50 mt-1">{label}</div>
-      {sub && <div className="text-[9px] text-white/40 mt-0.5">{sub}</div>}
+      <div className="text-[9px] uppercase tracking-wider text-white/65 mt-1">{label}</div>
+      {sub && <div className="text-[9px] text-white/60 mt-0.5">{sub}</div>}
     </div>
   );
 }

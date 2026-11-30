@@ -96,7 +96,7 @@ export function MatchPrediction({ fx }: { fx: Wc2026Fixture }) {
         <Target className="size-4 text-purple-300" />
         <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-purple-200">Predict the Score</h2>
         {total > 0 && (
-          <span className="ml-auto text-[10px] text-gray-500 tabular-nums">{total} pick{total === 1 ? "" : "s"}</span>
+          <span className="ml-auto text-[10px] text-muted-foreground tabular-nums">{total} pick{total === 1 ? "" : "s"}</span>
         )}
       </div>
 
@@ -126,7 +126,7 @@ export function MatchPrediction({ fx }: { fx: Wc2026Fixture }) {
         </button>
       )}
       {started && (
-        <p className="text-[10px] text-center text-gray-500 uppercase tracking-widest">
+        <p className="text-[10px] text-center text-muted-foreground uppercase tracking-widest">
           Picks locked — kickoff has passed
         </p>
       )}
@@ -152,7 +152,7 @@ export function MatchPrediction({ fx }: { fx: Wc2026Fixture }) {
           <ul className="space-y-1">
             {leaderQ.data.slice(0, 8).map((r, i) => (
               <li key={r.id} className="flex items-center gap-2 text-xs">
-                <span className="w-5 text-right tabular-nums text-gray-500">{i + 1}</span>
+                <span className="w-5 text-right tabular-nums text-muted-foreground">{i + 1}</span>
                 <span className="truncate flex-1 text-gray-200">{r.handle ?? "anonymous"}</span>
                 <span className="tabular-nums font-bold text-white">
                   {flagOf(fx.home.name)} {r.home_score}–{r.away_score} {flagOf(fx.away.name)}

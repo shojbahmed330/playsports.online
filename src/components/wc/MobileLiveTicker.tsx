@@ -45,7 +45,7 @@ export function MobileLiveTicker({ matches }: { matches: WCMatch[] }) {
             }`}
           >
             <div className="flex items-center justify-between mb-1">
-              <span className="text-[9px] uppercase tracking-widest text-gray-500 truncate">
+              <span className="text-[9px] uppercase tracking-widest text-muted-foreground truncate">
                 {m.round}
               </span>
               {live ? (
@@ -71,7 +71,7 @@ export function MobileLiveTicker({ matches }: { matches: WCMatch[] }) {
                 <span className="text-base">{flagOf(m.away_team)}</span>
               </span>
             </div>
-            <div className="flex items-center justify-end mt-1 text-[9px] text-gray-500">
+            <div className="flex items-center justify-end mt-1 text-[9px] text-muted-foreground">
               Match centre <ChevronRight className="size-3" />
             </div>
           </Link>

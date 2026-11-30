@@ -191,3 +191,8 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 
 - Install prompt (beforeinstallprompt, 30-day dismissal) and global offline ribbon.
 - New evergreen guide /guides/fifa-world-cup-2026-recap; in sitemap-core and verified 200.
+
+## Accessibility + crawl (2026-11-30)
+
+- 6,551 URLs / 246 sitemaps / 0 issues.
+- Home + Football a11y 97 (was 93/89); brand link named, chip scroller role fixed, contrast tokens improved.

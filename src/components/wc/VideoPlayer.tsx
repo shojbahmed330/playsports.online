@@ -50,7 +50,7 @@ export function VideoPlayer({
       <div className="h-[200px] rounded-xl bg-gray-800/50 border-2 border-dashed border-gray-700 hover:border-amber-500/30 transition-colors grid place-items-center">
         <div className="text-center">
           <Play className="w-12 h-12 text-gray-600 mx-auto" />
-          <div className="text-sm text-gray-500 mt-2">Match Footage</div>
+          <div className="text-sm text-muted-foreground mt-2">Match Footage</div>
           <div className="text-xs text-gray-600">Video will be available soon</div>
         </div>
       </div>

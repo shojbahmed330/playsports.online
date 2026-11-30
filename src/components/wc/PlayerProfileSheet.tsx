@@ -156,7 +156,7 @@ export function PlayerProfileSheet({
                         key={b.label}
                         className="rounded-lg border border-gray-800 bg-gray-900/60 px-3 py-2"
                       >
-                        <div className="text-[9px] uppercase tracking-wider text-gray-500">
+                        <div className="text-[9px] uppercase tracking-wider text-muted-foreground">
                           {b.label}
                         </div>
                         <div className="text-sm font-medium text-white truncate">{b.value}</div>

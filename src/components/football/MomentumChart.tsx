@@ -15,7 +15,7 @@ export function MomentumChart({ fx }: { fx: Wc2026Fixture }) {
       <div className="flex items-center gap-2 mb-3">
         <Activity className="size-4 text-rose-300" />
         <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-rose-200">Momentum</h2>
-        {fx.minute && <span className="ml-auto text-[10px] text-gray-500 tabular-nums">{fx.minute}'</span>}
+        {fx.minute && <span className="ml-auto text-[10px] text-muted-foreground tabular-nums">{fx.minute}'</span>}
       </div>
       <div className="flex items-center justify-between text-xs mb-1.5">
         <span className="font-bold text-emerald-300 truncate">{fx.home.code || fx.home.name}</span>
@@ -25,7 +25,7 @@ export function MomentumChart({ fx }: { fx: Wc2026Fixture }) {
         <div className="bg-gradient-to-r from-emerald-500 to-emerald-400 transition-all duration-500" style={{ width: `${homePct}%` }} />
         <div className="bg-gradient-to-r from-sky-400 to-sky-500 transition-all duration-500" style={{ width: `${awayPct}%` }} />
       </div>
-      <div className="flex items-center justify-between text-[10px] text-gray-500 mt-1 tabular-nums">
+      <div className="flex items-center justify-between text-[10px] text-muted-foreground mt-1 tabular-nums">
         <span>{homePct}%</span>
         <span>share of goals</span>
         <span>{awayPct}%</span>

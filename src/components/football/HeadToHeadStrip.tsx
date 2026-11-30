@@ -41,13 +41,13 @@ export function HeadToHeadStrip({ fx }: { fx: Wc2026Fixture }) {
         <TotalPill label="Draws" value={d} color="text-gray-300" />
         <TotalPill label={fx.away.code || fx.away.name} value={aW} color="text-sky-300" />
       </div>
-      <div className="text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 text-center">
+      <div className="text-[10px] uppercase tracking-widest text-muted-foreground mb-1.5 text-center">
         Goals · {hG}–{aG}
       </div>
       <ul className="space-y-1.5">
         {list.map((m, i) => (
           <li key={i} className="flex items-center justify-between rounded-lg bg-black/30 px-3 py-1.5 text-xs">
-            <span className="text-gray-500 tabular-nums text-[10px] w-16 shrink-0">
+            <span className="text-muted-foreground tabular-nums text-[10px] w-16 shrink-0">
               {new Date(m.date).toLocaleDateString(undefined, { year: "2-digit", month: "short" })}
             </span>
             <span className="flex-1 truncate text-gray-200 font-semibold text-right pr-2">{m.home}</span>
@@ -64,7 +64,7 @@ function TotalPill({ label, value, color }: { label: string; value: number; colo
   return (
     <div className="rounded-lg bg-black/40 py-2">
       <div className={`text-2xl font-black tabular-nums ${color}`}>{value}</div>
-      <div className="text-[10px] uppercase tracking-widest text-gray-500 truncate">{label}</div>
+      <div className="text-[10px] uppercase tracking-widest text-muted-foreground truncate">{label}</div>
     </div>
   );
 }
@@ -72,7 +72,7 @@ function TotalPill({ label, value, color }: { label: string; value: number; colo
 function SkelBox({ label }: { label: string }) {
   return (
     <section className="rounded-2xl border border-white/10 bg-gray-900/50 p-4 animate-pulse">
-      <div className="text-xs font-bold uppercase tracking-[0.18em] text-gray-500 mb-3">{label}</div>
+      <div className="text-xs font-bold uppercase tracking-[0.18em] text-muted-foreground mb-3">{label}</div>
       <div className="h-16 rounded-lg bg-white/5" />
     </section>
   );

@@ -78,7 +78,7 @@ export function MatchComments({ matchId }: { matchId: number }) {
       <div className="flex items-center gap-2">
         <MessageCircle className="size-4 text-cyan-300" />
         <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-200">Fan Talk</h2>
-        <span className="ml-auto text-[10px] text-gray-500 tabular-nums">{comments.length}</span>
+        <span className="ml-auto text-[10px] text-muted-foreground tabular-nums">{comments.length}</span>
       </div>
 
       {user ? (
@@ -91,7 +91,7 @@ export function MatchComments({ matchId }: { matchId: number }) {
             className="w-full text-sm bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-white placeholder:text-gray-600 focus:outline-none focus:border-cyan-500/50"
           />
           <div className="flex items-center justify-between">
-            <span className="text-[10px] text-gray-500 tabular-nums">{body.length}/500</span>
+            <span className="text-[10px] text-muted-foreground tabular-nums">{body.length}/500</span>
             <button
               onClick={() => post.mutate()}
               disabled={post.isPending || body.trim().length === 0}
@@ -111,9 +111,9 @@ export function MatchComments({ matchId }: { matchId: number }) {
       )}
 
       {q.isLoading ? (
-        <p className="text-[11px] text-gray-500">Loading…</p>
+        <p className="text-[11px] text-muted-foreground">Loading…</p>
       ) : comments.length === 0 ? (
-        <p className="text-[11px] text-gray-500 italic">Be the first to comment.</p>
+        <p className="text-[11px] text-muted-foreground italic">Be the first to comment.</p>
       ) : (
         <ul className="space-y-2 pt-1">
           {comments.map((c) => (
@@ -124,7 +124,7 @@ export function MatchComments({ matchId }: { matchId: number }) {
                 {(c.is_mine || isAdmin) && (
                   <button
                     onClick={() => del.mutate(c.id)}
-                    className="ml-auto text-gray-500 hover:text-red-400"
+                    className="ml-auto text-muted-foreground hover:text-red-400"
                     title="Delete"
                   >
                     <Trash2 className="size-3" />

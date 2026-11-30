@@ -35,7 +35,7 @@ export function NewsRail({ items }: { items: NewsItem[] }) {
                 <p className="text-xs text-gray-400 line-clamp-2">{n.description}</p>
               )}
               {n.publishedAt && (
-                <div className="text-[10px] text-gray-500 uppercase tracking-wider pt-1">
+                <div className="text-[10px] text-muted-foreground uppercase tracking-wider pt-1">
                   {new Date(n.publishedAt).toLocaleDateString(undefined, {
                     month: "short",
                     day: "numeric",
