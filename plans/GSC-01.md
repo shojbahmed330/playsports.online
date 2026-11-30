@@ -31,6 +31,12 @@
 > - Main player page সবগুলো indexable রাখা হয়েছে।
 > - Sitemap এখন **167 children** (player 88, country 3)।
 > - Live verified: ২ গোলের page indexable, ১ গোলের page noindex।
+>
+> **Thin-page enrichment (১ Dec ২০২৬):**
+> - Cricket team-history page: finals summary + titles/runner-up/win-rate stats যোগ; New Zealand page ১২৪ → ১৯০ words।
+> - Football match page: match summary + two campaign links + tournament link; Croatia–Belgium 2022 page ১৬১ → ২০৪ words।
+> - NHL/MLB/NBA/MLS scores page: page-specific intro (H2; layout-এর H1-এর সাথে duplicate এড়াতে)।
+> - এই পরিবর্তনগুলো live deploy হয়েছে; GSC recrawl-এর পর soft 404 কমা উচিত।
 
 ---
 
