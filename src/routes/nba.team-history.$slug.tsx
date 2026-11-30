@@ -1,5 +1,5 @@
 // Phase 3 — NBA per-team championship history programmatic SEO page.
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, ldScript, sportsTeam } from "@/lib/seo/jsonld";
 import { getNbaTeamHistory, type ChampionRow } from "@/lib/seo/multisport-programmatic";
@@ -12,7 +12,17 @@ import { errorMessage } from "@/lib/error-message";
 export const Route = createFileRoute("/nba/team-history/$slug")({
   loader: ({ params }) => {
     const h = getNbaTeamHistory(params.slug);
-    if (!h) throw notFound();
+    if (!h) {
+      const team = getNbaTeamBySlug(params.slug);
+      if (team) {
+        throw redirect({
+          to: "/nba/teams/$slug",
+          params: { slug: team.slug },
+          statusCode: 301,
+        });
+      }
+      throw notFound();
+    }
     return { h };
   },
   head: ({ params, loaderData }) => {

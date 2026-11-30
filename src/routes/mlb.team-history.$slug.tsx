@@ -1,5 +1,5 @@
 // Phase 3 — MLB per-team World Series history programmatic SEO page.
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, ldScript, sportsTeam } from "@/lib/seo/jsonld";
 import {
@@ -16,7 +16,17 @@ import { errorMessage } from "@/lib/error-message";
 export const Route = createFileRoute("/mlb/team-history/$slug")({
   loader: ({ params }) => {
     const h = getMlbTeamHistory(params.slug);
-    if (!h) throw notFound();
+    if (!h) {
+      const team = getMlbTeamBySlug(params.slug);
+      if (team) {
+        throw redirect({
+          to: "/mlb/teams/$slug",
+          params: { slug: team.slug },
+          statusCode: 301,
+        });
+      }
+      throw notFound();
+    }
     return { h };
   },
   head: ({ params, loaderData }) => {

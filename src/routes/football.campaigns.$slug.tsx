@@ -1,12 +1,12 @@
 import { errorMessage } from "@/lib/error-message";
 import { evergreenHeaders } from "@/lib/seo/cache-headers";
-import { createFileRoute, notFound, Link } from "@tanstack/react-router";
+import { createFileRoute, notFound, Link, redirect } from "@tanstack/react-router";
 import {
   getCampaignSummary,
   listCampaignSlugs,
   type CampaignSummary,
 } from "@/lib/seo/programmatic-pages";
-import { slugify } from "@/lib/seo/programmatic";
+import { findTeam, slugify } from "@/lib/seo/programmatic";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, articlePage, ldScript } from "@/lib/seo/jsonld";
 import { AdSlot } from "@/components/ads/AdSlot";
@@ -29,7 +29,35 @@ export const Route = createFileRoute("/football/campaigns/$slug")({
   headers: evergreenHeaders,
   loader: ({ params }) => {
     const c = getCampaignSummary(params.slug);
-    if (!c) throw notFound();
+    if (!c) {
+      // Old links sometimes use the pre-1990 team name with a modern year
+      // (e.g. west-germany-world-cup-2022). Send those to the modern campaign
+      // when it exists, otherwise to the team's current page.
+      const normalized = params.slug.replace(
+        /^west-germany-world-cup-/,
+        "germany-world-cup-",
+      );
+      if (normalized !== params.slug && getCampaignSummary(normalized)) {
+        throw redirect({
+          to: "/football/campaigns/$slug",
+          params: { slug: normalized },
+          statusCode: 301,
+        });
+      }
+      const m = params.slug.match(/^(.+)-world-cup-\d{4}$/);
+      if (m) {
+        const teamSlug = m[1] === "west-germany" ? "germany" : m[1];
+        const team = findTeam("football_wc", teamSlug);
+        if (team) {
+          throw redirect({
+            to: "/football/teams/$slug",
+            params: { slug: team.slug },
+            statusCode: 301,
+          });
+        }
+      }
+      throw notFound();
+    }
     return c;
   },
   head: ({ params, loaderData }) => {

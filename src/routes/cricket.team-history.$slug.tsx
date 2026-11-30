@@ -1,5 +1,5 @@
 // Phase 3 — Cricket per-team international/tournament history programmatic SEO page.
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, ldScript } from "@/lib/seo/jsonld";
 import { getCricketTeamHistory, type ChampionRow } from "@/lib/seo/multisport-programmatic";
@@ -14,7 +14,17 @@ import { errorMessage } from "@/lib/error-message";
 export const Route = createFileRoute("/cricket/team-history/$slug")({
   loader: ({ params }) => {
     const h = getCricketTeamHistory(params.slug);
-    if (!h) throw notFound();
+    if (!h) {
+      const team = getCricketTeamBySlug(params.slug);
+      if (team) {
+        throw redirect({
+          to: "/cricket/teams/$slug",
+          params: { slug: team.slug },
+          statusCode: 301,
+        });
+      }
+      throw notFound();
+    }
     return { h };
   },
   head: ({ params, loaderData }) => {

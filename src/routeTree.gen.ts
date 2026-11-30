@@ -111,6 +111,7 @@ import { Route as CricketRecordsIndexRouteImport } from './routes/cricket.record
 import { Route as CricketRecordsCategoryRouteImport } from './routes/cricket.records.$category'
 import { Route as CricketSeriesIndexRouteImport } from './routes/cricket.series.index'
 import { Route as CricketSeriesIdRouteImport } from './routes/cricket.series.$id'
+import { Route as CricketTeamHistoryIndexRouteImport } from './routes/cricket.team-history.index'
 import { Route as CricketTeamHistorySlugRouteImport } from './routes/cricket.team-history.$slug'
 import { Route as CricketTeamsIndexRouteImport } from './routes/cricket.teams.index'
 import { Route as CricketTeamsSlugRouteImport } from './routes/cricket.teams.$slug'
@@ -141,6 +142,7 @@ import { Route as MlbGameIdRouteImport } from './routes/mlb.game.$id'
 import { Route as MlbPlayerIdRouteImport } from './routes/mlb.player.$id'
 import { Route as MlbPlayersSlugRouteImport } from './routes/mlb.players_.$slug'
 import { Route as MlbRecordsCategoryRouteImport } from './routes/mlb.records.$category'
+import { Route as MlbTeamHistoryIndexRouteImport } from './routes/mlb.team-history.index'
 import { Route as MlbTeamHistorySlugRouteImport } from './routes/mlb.team-history.$slug'
 import { Route as MlbTeamIdRouteImport } from './routes/mlb.team.$id'
 import { Route as MlbTeamsSlugRouteImport } from './routes/mlb.teams_.$slug'
@@ -149,6 +151,7 @@ import { Route as MlsCupYearRouteImport } from './routes/mls.cup.$year'
 import { Route as MlsGameIdRouteImport } from './routes/mls.game.$id'
 import { Route as MlsPlayerIdRouteImport } from './routes/mls.player.$id'
 import { Route as MlsPlayersSlugRouteImport } from './routes/mls.players.$slug'
+import { Route as MlsTeamHistoryIndexRouteImport } from './routes/mls.team-history.index'
 import { Route as MlsTeamHistorySlugRouteImport } from './routes/mls.team-history.$slug'
 import { Route as MlsTeamIdRouteImport } from './routes/mls.team.$id'
 import { Route as MlsTeamsSlugRouteImport } from './routes/mls.teams_.$slug'
@@ -156,6 +159,7 @@ import { Route as NbaFinalsYearRouteImport } from './routes/nba.finals.$year'
 import { Route as NbaGameIdRouteImport } from './routes/nba.game.$id'
 import { Route as NbaPlayerIdRouteImport } from './routes/nba.player.$id'
 import { Route as NbaPlayersSlugRouteImport } from './routes/nba.players.$slug'
+import { Route as NbaTeamHistoryIndexRouteImport } from './routes/nba.team-history.index'
 import { Route as NbaTeamHistorySlugRouteImport } from './routes/nba.team-history.$slug'
 import { Route as NbaTeamIdRouteImport } from './routes/nba.team.$id'
 import { Route as NbaTeamsSlugRouteImport } from './routes/nba.teams_.$slug'
@@ -163,6 +167,7 @@ import { Route as NhlGameIdRouteImport } from './routes/nhl.game.$id'
 import { Route as NhlPlayerIdRouteImport } from './routes/nhl.player.$id'
 import { Route as NhlPlayersSlugRouteImport } from './routes/nhl.players.$slug'
 import { Route as NhlStanleyCupYearRouteImport } from './routes/nhl.stanley-cup.$year'
+import { Route as NhlTeamHistoryIndexRouteImport } from './routes/nhl.team-history.index'
 import { Route as NhlTeamHistorySlugRouteImport } from './routes/nhl.team-history.$slug'
 import { Route as NhlTeamIdRouteImport } from './routes/nhl.team.$id'
 import { Route as NhlTeamsSlugRouteImport } from './routes/nhl.teams_.$slug'
@@ -707,6 +712,11 @@ const CricketSeriesIdRoute = CricketSeriesIdRouteImport.update({
   path: '/series/$id',
   getParentRoute: () => CricketRoute,
 } as any)
+const CricketTeamHistoryIndexRoute = CricketTeamHistoryIndexRouteImport.update({
+  id: '/team-history/',
+  path: '/team-history/',
+  getParentRoute: () => CricketRoute,
+} as any)
 const CricketTeamHistorySlugRoute = CricketTeamHistorySlugRouteImport.update({
   id: '/team-history/$slug',
   path: '/team-history/$slug',
@@ -857,6 +867,11 @@ const MlbRecordsCategoryRoute = MlbRecordsCategoryRouteImport.update({
   path: '/records/$category',
   getParentRoute: () => MlbRoute,
 } as any)
+const MlbTeamHistoryIndexRoute = MlbTeamHistoryIndexRouteImport.update({
+  id: '/team-history/',
+  path: '/team-history/',
+  getParentRoute: () => MlbRoute,
+} as any)
 const MlbTeamHistorySlugRoute = MlbTeamHistorySlugRouteImport.update({
   id: '/team-history/$slug',
   path: '/team-history/$slug',
@@ -897,6 +912,11 @@ const MlsPlayersSlugRoute = MlsPlayersSlugRouteImport.update({
   path: '/players/$slug',
   getParentRoute: () => MlsRoute,
 } as any)
+const MlsTeamHistoryIndexRoute = MlsTeamHistoryIndexRouteImport.update({
+  id: '/team-history/',
+  path: '/team-history/',
+  getParentRoute: () => MlsRoute,
+} as any)
 const MlsTeamHistorySlugRoute = MlsTeamHistorySlugRouteImport.update({
   id: '/team-history/$slug',
   path: '/team-history/$slug',
@@ -932,6 +952,11 @@ const NbaPlayersSlugRoute = NbaPlayersSlugRouteImport.update({
   path: '/players/$slug',
   getParentRoute: () => NbaRoute,
 } as any)
+const NbaTeamHistoryIndexRoute = NbaTeamHistoryIndexRouteImport.update({
+  id: '/team-history/',
+  path: '/team-history/',
+  getParentRoute: () => NbaRoute,
+} as any)
 const NbaTeamHistorySlugRoute = NbaTeamHistorySlugRouteImport.update({
   id: '/team-history/$slug',
   path: '/team-history/$slug',
@@ -965,6 +990,11 @@ const NhlPlayersSlugRoute = NhlPlayersSlugRouteImport.update({
 const NhlStanleyCupYearRoute = NhlStanleyCupYearRouteImport.update({
   id: '/stanley-cup/$year',
   path: '/stanley-cup/$year',
+  getParentRoute: () => NhlRoute,
+} as any)
+const NhlTeamHistoryIndexRoute = NhlTeamHistoryIndexRouteImport.update({
+  id: '/team-history/',
+  path: '/team-history/',
   getParentRoute: () => NhlRoute,
 } as any)
 const NhlTeamHistorySlugRoute = NhlTeamHistorySlugRouteImport.update({
@@ -1296,6 +1326,7 @@ export interface FileRoutesByFullPath {
   '/cricket/players/': typeof CricketPlayersIndexRoute
   '/cricket/records/': typeof CricketRecordsIndexRoute
   '/cricket/series/': typeof CricketSeriesIndexRoute
+  '/cricket/team-history/': typeof CricketTeamHistoryIndexRoute
   '/cricket/teams/': typeof CricketTeamsIndexRoute
   '/cricket/tournaments/': typeof CricketTournamentsIndexRoute
   '/football/$comp/': typeof FootballCompIndexRoute
@@ -1303,6 +1334,10 @@ export interface FileRoutesByFullPath {
   '/football/countries/': typeof FootballCountriesIndexRoute
   '/football/players/': typeof FootballPlayersIndexRoute
   '/football/top-scorers/': typeof FootballTopScorersIndexRoute
+  '/mlb/team-history/': typeof MlbTeamHistoryIndexRoute
+  '/mls/team-history/': typeof MlsTeamHistoryIndexRoute
+  '/nba/team-history/': typeof NbaTeamHistoryIndexRoute
+  '/nhl/team-history/': typeof NhlTeamHistoryIndexRoute
   '/api/public/hooks/gsc-sync': typeof ApiPublicHooksGscSyncRoute
   '/api/public/hooks/weekly-digest': typeof ApiPublicHooksWeeklyDigestRoute
   '/cricket/ipl/teams/$teamId': typeof CricketIplTeamsTeamIdRoute
@@ -1471,6 +1506,7 @@ export interface FileRoutesByTo {
   '/cricket/players': typeof CricketPlayersIndexRoute
   '/cricket/records': typeof CricketRecordsIndexRoute
   '/cricket/series': typeof CricketSeriesIndexRoute
+  '/cricket/team-history': typeof CricketTeamHistoryIndexRoute
   '/cricket/teams': typeof CricketTeamsIndexRoute
   '/cricket/tournaments': typeof CricketTournamentsIndexRoute
   '/football/$comp': typeof FootballCompIndexRoute
@@ -1478,6 +1514,10 @@ export interface FileRoutesByTo {
   '/football/countries': typeof FootballCountriesIndexRoute
   '/football/players': typeof FootballPlayersIndexRoute
   '/football/top-scorers': typeof FootballTopScorersIndexRoute
+  '/mlb/team-history': typeof MlbTeamHistoryIndexRoute
+  '/mls/team-history': typeof MlsTeamHistoryIndexRoute
+  '/nba/team-history': typeof NbaTeamHistoryIndexRoute
+  '/nhl/team-history': typeof NhlTeamHistoryIndexRoute
   '/api/public/hooks/gsc-sync': typeof ApiPublicHooksGscSyncRoute
   '/api/public/hooks/weekly-digest': typeof ApiPublicHooksWeeklyDigestRoute
   '/cricket/ipl/teams/$teamId': typeof CricketIplTeamsTeamIdRoute
@@ -1658,6 +1698,7 @@ export interface FileRoutesById {
   '/cricket/players/': typeof CricketPlayersIndexRoute
   '/cricket/records/': typeof CricketRecordsIndexRoute
   '/cricket/series/': typeof CricketSeriesIndexRoute
+  '/cricket/team-history/': typeof CricketTeamHistoryIndexRoute
   '/cricket/teams/': typeof CricketTeamsIndexRoute
   '/cricket/tournaments/': typeof CricketTournamentsIndexRoute
   '/football/$comp/': typeof FootballCompIndexRoute
@@ -1665,6 +1706,10 @@ export interface FileRoutesById {
   '/football/countries/': typeof FootballCountriesIndexRoute
   '/football/players/': typeof FootballPlayersIndexRoute
   '/football/top-scorers/': typeof FootballTopScorersIndexRoute
+  '/mlb/team-history/': typeof MlbTeamHistoryIndexRoute
+  '/mls/team-history/': typeof MlsTeamHistoryIndexRoute
+  '/nba/team-history/': typeof NbaTeamHistoryIndexRoute
+  '/nhl/team-history/': typeof NhlTeamHistoryIndexRoute
   '/api/public/hooks/gsc-sync': typeof ApiPublicHooksGscSyncRoute
   '/api/public/hooks/weekly-digest': typeof ApiPublicHooksWeeklyDigestRoute
   '/cricket/ipl/teams/$teamId': typeof CricketIplTeamsTeamIdRoute
@@ -1847,6 +1892,7 @@ export interface FileRouteTypes {
     | '/cricket/players/'
     | '/cricket/records/'
     | '/cricket/series/'
+    | '/cricket/team-history/'
     | '/cricket/teams/'
     | '/cricket/tournaments/'
     | '/football/$comp/'
@@ -1854,6 +1900,10 @@ export interface FileRouteTypes {
     | '/football/countries/'
     | '/football/players/'
     | '/football/top-scorers/'
+    | '/mlb/team-history/'
+    | '/mls/team-history/'
+    | '/nba/team-history/'
+    | '/nhl/team-history/'
     | '/api/public/hooks/gsc-sync'
     | '/api/public/hooks/weekly-digest'
     | '/cricket/ipl/teams/$teamId'
@@ -2022,6 +2072,7 @@ export interface FileRouteTypes {
     | '/cricket/players'
     | '/cricket/records'
     | '/cricket/series'
+    | '/cricket/team-history'
     | '/cricket/teams'
     | '/cricket/tournaments'
     | '/football/$comp'
@@ -2029,6 +2080,10 @@ export interface FileRouteTypes {
     | '/football/countries'
     | '/football/players'
     | '/football/top-scorers'
+    | '/mlb/team-history'
+    | '/mls/team-history'
+    | '/nba/team-history'
+    | '/nhl/team-history'
     | '/api/public/hooks/gsc-sync'
     | '/api/public/hooks/weekly-digest'
     | '/cricket/ipl/teams/$teamId'
@@ -2208,6 +2263,7 @@ export interface FileRouteTypes {
     | '/cricket/players/'
     | '/cricket/records/'
     | '/cricket/series/'
+    | '/cricket/team-history/'
     | '/cricket/teams/'
     | '/cricket/tournaments/'
     | '/football/$comp/'
@@ -2215,6 +2271,10 @@ export interface FileRouteTypes {
     | '/football/countries/'
     | '/football/players/'
     | '/football/top-scorers/'
+    | '/mlb/team-history/'
+    | '/mls/team-history/'
+    | '/nba/team-history/'
+    | '/nhl/team-history/'
     | '/api/public/hooks/gsc-sync'
     | '/api/public/hooks/weekly-digest'
     | '/cricket/ipl/teams/$teamId'
@@ -3012,6 +3072,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CricketSeriesIdRouteImport
       parentRoute: typeof CricketRoute
     }
+    '/cricket/team-history/': {
+      id: '/cricket/team-history/'
+      path: '/team-history'
+      fullPath: '/cricket/team-history/'
+      preLoaderRoute: typeof CricketTeamHistoryIndexRouteImport
+      parentRoute: typeof CricketRoute
+    }
     '/cricket/team-history/$slug': {
       id: '/cricket/team-history/$slug'
       path: '/team-history/$slug'
@@ -3222,6 +3289,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MlbRecordsCategoryRouteImport
       parentRoute: typeof MlbRoute
     }
+    '/mlb/team-history/': {
+      id: '/mlb/team-history/'
+      path: '/team-history'
+      fullPath: '/mlb/team-history/'
+      preLoaderRoute: typeof MlbTeamHistoryIndexRouteImport
+      parentRoute: typeof MlbRoute
+    }
     '/mlb/team-history/$slug': {
       id: '/mlb/team-history/$slug'
       path: '/team-history/$slug'
@@ -3278,6 +3352,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MlsPlayersSlugRouteImport
       parentRoute: typeof MlsRoute
     }
+    '/mls/team-history/': {
+      id: '/mls/team-history/'
+      path: '/team-history'
+      fullPath: '/mls/team-history/'
+      preLoaderRoute: typeof MlsTeamHistoryIndexRouteImport
+      parentRoute: typeof MlsRoute
+    }
     '/mls/team-history/$slug': {
       id: '/mls/team-history/$slug'
       path: '/team-history/$slug'
@@ -3327,6 +3408,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NbaPlayersSlugRouteImport
       parentRoute: typeof NbaRoute
     }
+    '/nba/team-history/': {
+      id: '/nba/team-history/'
+      path: '/team-history'
+      fullPath: '/nba/team-history/'
+      preLoaderRoute: typeof NbaTeamHistoryIndexRouteImport
+      parentRoute: typeof NbaRoute
+    }
     '/nba/team-history/$slug': {
       id: '/nba/team-history/$slug'
       path: '/team-history/$slug'
@@ -3374,6 +3462,13 @@ declare module '@tanstack/react-router' {
       path: '/stanley-cup/$year'
       fullPath: '/nhl/stanley-cup/$year'
       preLoaderRoute: typeof NhlStanleyCupYearRouteImport
+      parentRoute: typeof NhlRoute
+    }
+    '/nhl/team-history/': {
+      id: '/nhl/team-history/'
+      path: '/team-history'
+      fullPath: '/nhl/team-history/'
+      preLoaderRoute: typeof NhlTeamHistoryIndexRouteImport
       parentRoute: typeof NhlRoute
     }
     '/nhl/team-history/$slug': {
@@ -3619,6 +3714,7 @@ interface CricketRouteChildren {
   CricketPlayersIndexRoute: typeof CricketPlayersIndexRoute
   CricketRecordsIndexRoute: typeof CricketRecordsIndexRoute
   CricketSeriesIndexRoute: typeof CricketSeriesIndexRoute
+  CricketTeamHistoryIndexRoute: typeof CricketTeamHistoryIndexRoute
   CricketTeamsIndexRoute: typeof CricketTeamsIndexRoute
   CricketTournamentsIndexRoute: typeof CricketTournamentsIndexRoute
   CricketIplTeamsTeamIdRoute: typeof CricketIplTeamsTeamIdRoute
@@ -3648,6 +3744,7 @@ const CricketRouteChildren: CricketRouteChildren = {
   CricketPlayersIndexRoute: CricketPlayersIndexRoute,
   CricketRecordsIndexRoute: CricketRecordsIndexRoute,
   CricketSeriesIndexRoute: CricketSeriesIndexRoute,
+  CricketTeamHistoryIndexRoute: CricketTeamHistoryIndexRoute,
   CricketTeamsIndexRoute: CricketTeamsIndexRoute,
   CricketTournamentsIndexRoute: CricketTournamentsIndexRoute,
   CricketIplTeamsTeamIdRoute: CricketIplTeamsTeamIdRoute,
@@ -3839,6 +3936,7 @@ interface MlbRouteChildren {
   MlbTeamIdRoute: typeof MlbTeamIdRoute
   MlbTeamsSlugRoute: typeof MlbTeamsSlugRoute
   MlbWorldSeriesYearRoute: typeof MlbWorldSeriesYearRoute
+  MlbTeamHistoryIndexRoute: typeof MlbTeamHistoryIndexRoute
 }
 
 const MlbRouteChildren: MlbRouteChildren = {
@@ -3859,6 +3957,7 @@ const MlbRouteChildren: MlbRouteChildren = {
   MlbTeamIdRoute: MlbTeamIdRoute,
   MlbTeamsSlugRoute: MlbTeamsSlugRoute,
   MlbWorldSeriesYearRoute: MlbWorldSeriesYearRoute,
+  MlbTeamHistoryIndexRoute: MlbTeamHistoryIndexRoute,
 }
 
 const MlbRouteWithChildren = MlbRoute._addFileChildren(MlbRouteChildren)
@@ -3879,6 +3978,7 @@ interface MlsRouteChildren {
   MlsTeamHistorySlugRoute: typeof MlsTeamHistorySlugRoute
   MlsTeamIdRoute: typeof MlsTeamIdRoute
   MlsTeamsSlugRoute: typeof MlsTeamsSlugRoute
+  MlsTeamHistoryIndexRoute: typeof MlsTeamHistoryIndexRoute
 }
 
 const MlsRouteChildren: MlsRouteChildren = {
@@ -3897,6 +3997,7 @@ const MlsRouteChildren: MlsRouteChildren = {
   MlsTeamHistorySlugRoute: MlsTeamHistorySlugRoute,
   MlsTeamIdRoute: MlsTeamIdRoute,
   MlsTeamsSlugRoute: MlsTeamsSlugRoute,
+  MlsTeamHistoryIndexRoute: MlsTeamHistoryIndexRoute,
 }
 
 const MlsRouteWithChildren = MlsRoute._addFileChildren(MlsRouteChildren)
@@ -3917,6 +4018,7 @@ interface NbaRouteChildren {
   NbaTeamHistorySlugRoute: typeof NbaTeamHistorySlugRoute
   NbaTeamIdRoute: typeof NbaTeamIdRoute
   NbaTeamsSlugRoute: typeof NbaTeamsSlugRoute
+  NbaTeamHistoryIndexRoute: typeof NbaTeamHistoryIndexRoute
 }
 
 const NbaRouteChildren: NbaRouteChildren = {
@@ -3935,6 +4037,7 @@ const NbaRouteChildren: NbaRouteChildren = {
   NbaTeamHistorySlugRoute: NbaTeamHistorySlugRoute,
   NbaTeamIdRoute: NbaTeamIdRoute,
   NbaTeamsSlugRoute: NbaTeamsSlugRoute,
+  NbaTeamHistoryIndexRoute: NbaTeamHistoryIndexRoute,
 }
 
 const NbaRouteWithChildren = NbaRoute._addFileChildren(NbaRouteChildren)
@@ -3955,6 +4058,7 @@ interface NhlRouteChildren {
   NhlTeamHistorySlugRoute: typeof NhlTeamHistorySlugRoute
   NhlTeamIdRoute: typeof NhlTeamIdRoute
   NhlTeamsSlugRoute: typeof NhlTeamsSlugRoute
+  NhlTeamHistoryIndexRoute: typeof NhlTeamHistoryIndexRoute
 }
 
 const NhlRouteChildren: NhlRouteChildren = {
@@ -3973,6 +4077,7 @@ const NhlRouteChildren: NhlRouteChildren = {
   NhlTeamHistorySlugRoute: NhlTeamHistorySlugRoute,
   NhlTeamIdRoute: NhlTeamIdRoute,
   NhlTeamsSlugRoute: NhlTeamsSlugRoute,
+  NhlTeamHistoryIndexRoute: NhlTeamHistoryIndexRoute,
 }
 
 const NhlRouteWithChildren = NhlRoute._addFileChildren(NhlRouteChildren)

@@ -1,13 +1,12 @@
 // Legacy id-based team route — 301 redirects to canonical slug URL when known.
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { getNbaTeamByEspnId } from "@/lib/seo/nba-entities";
-import { NbaTeamView } from "@/components/nba/NbaTeamView";
 
 export const Route = createFileRoute("/nba/team/$id")({
   loader: ({ params }) => {
     const t = getNbaTeamByEspnId(params.id);
     if (t) throw redirect({ to: "/nba/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
-    return null;
+    throw redirect({ to: "/nba/teams", statusCode: 301 });
   },
   head: ({ params }) => ({
     meta: [
@@ -15,8 +14,4 @@ export const Route = createFileRoute("/nba/team/$id")({
       { name: "robots", content: "noindex" },
     ],
   }),
-  component: () => {
-    const { id } = Route.useParams();
-    return <NbaTeamView id={id} />;
-  },
 });

@@ -1,6 +1,7 @@
-import { createFileRoute, notFound, Link } from "@tanstack/react-router";
+import { createFileRoute, notFound, Link, redirect } from "@tanstack/react-router";
 import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { findCountryYear, teamYearStats, slugify } from "@/lib/seo/programmatic";
+import { getCampaignSummary } from "@/lib/seo/programmatic-pages";
 import { getTournament } from "@/data/wc_tournaments";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, faqPage, ldScript, sportsTeam } from "@/lib/seo/jsonld";
@@ -14,6 +15,16 @@ export const Route = createFileRoute("/football/countries/$slug/world-cup-{$year
   loader: ({ params }) => {
     const year = Number(params.year);
     if (!Number.isFinite(year)) throw notFound();
+    // The richer campaign page owns the same (team, year) data. Keep one
+    // canonical URL instead of competing with a near-duplicate country page.
+    const campaignSlug = `${params.slug}-world-cup-${year}`;
+    if (getCampaignSummary(campaignSlug)) {
+      throw redirect({
+        to: "/football/campaigns/$slug",
+        params: { slug: campaignSlug },
+        statusCode: 301,
+      });
+    }
     const cy = findCountryYear(params.slug, year);
     if (!cy) throw notFound();
     const stats = teamYearStats(cy.countryName, year);

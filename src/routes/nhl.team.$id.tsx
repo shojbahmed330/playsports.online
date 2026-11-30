@@ -1,9 +1,8 @@
 // Legacy id-based team route — 301 redirects to the canonical slug URL
-// when the ESPN id maps to a known franchise; otherwise falls back to
-// rendering the same team view (unknown ids still work).
+// when the ESPN id maps to a known franchise; unknown ids go to the
+// team directory instead of rendering a soft 404.
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { getNhlTeamByEspnId } from "@/lib/seo/nhl-entities";
-import { NhlTeamView } from "@/components/nhl/NhlTeamView";
 
 export const Route = createFileRoute("/nhl/team/$id")({
   loader: ({ params }) => {
@@ -11,7 +10,7 @@ export const Route = createFileRoute("/nhl/team/$id")({
     if (t) {
       throw redirect({ to: "/nhl/teams/$slug", params: { slug: t.slug }, statusCode: 301 });
     }
-    return null;
+    throw redirect({ to: "/nhl/teams", statusCode: 301 });
   },
   head: ({ params }) => ({
     meta: [
@@ -19,8 +18,4 @@ export const Route = createFileRoute("/nhl/team/$id")({
       { name: "robots", content: "noindex" },
     ],
   }),
-  component: () => {
-    const { id } = Route.useParams();
-    return <NhlTeamView id={id} />;
-  },
 });

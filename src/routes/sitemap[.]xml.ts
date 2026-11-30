@@ -5,7 +5,11 @@ import { COMPETITIONS } from "@/lib/competitions";
 import { COMPETITION_EDITIONS } from "@/data/competition-editions";
 import { WC_TOURNAMENTS } from "@/data/wc_tournaments";
 import { WC2026_VENUES, venueSlug } from "@/data/wc2026_venues";
-import { programmaticCampaignUrls, programmaticTopScorerUrls } from "@/lib/seo/programmatic-pages";
+import {
+  listCampaignSlugs,
+  programmaticCampaignUrls,
+  programmaticTopScorerUrls,
+} from "@/lib/seo/programmatic-pages";
 import {
   mlbProgrammaticUrls,
   nbaProgrammaticUrls,
@@ -315,17 +319,22 @@ function footballPlayerSitemapEntries(): SitemapEntry[] {
 }
 
 function footballCountrySitemapEntries(): SitemapEntry[] {
+  const campaignSlugs = new Set(listCampaignSlugs().map((c) => c.slug));
   return [
     ...WC_TOURNAMENTS.map((t) => ({
       path: `/football/tournaments/${t.year}`,
       changefreq: "monthly" as const,
       priority: "0.75",
     })),
-    ...listCountryYears().map((cy) => ({
-      path: `/football/countries/${cy.countrySlug}/world-cup-${cy.year}`,
-      changefreq: "yearly" as const,
-      priority: "0.65",
-    })),
+    // Country-year URLs whose campaign page exists now 301 to that campaign,
+    // so keep them out of the sitemap and index only the canonical page.
+    ...listCountryYears()
+      .filter((cy) => !campaignSlugs.has(`${cy.countrySlug}-world-cup-${cy.year}`))
+      .map((cy) => ({
+        path: `/football/countries/${cy.countrySlug}/world-cup-${cy.year}`,
+        changefreq: "yearly" as const,
+        priority: "0.65",
+      })),
   ];
 }
 
