@@ -527,3 +527,8 @@
 ## 2026 scorer assists support (2026-11-30)
 
 - Wc2026PlayerEvent/getWc2026TopScorers now carry an optional assist when the provider includes the second participant; the Golden Boot panel shows 'N assists' when present. ESPN's scoreboard details usually omit assists, so the value may stay empty unless the summary feed is used.
+
+## Internal links + search discovery polish (2026-11-30)
+
+- Football hub internal links now include World Cup 2026 and the 2026 Golden Boot records page.
+- Footer search placeholder now reflects the site-wide search (teams, players, competitions, guides, venues).

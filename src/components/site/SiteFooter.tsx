@@ -46,7 +46,7 @@ export function SiteFooter() {
             id="footer-site-search"
             name="q"
             type="search"
-            placeholder="Search any country, player, year or World Cup…"
+            placeholder="Search any team, player, competition, guide or venue…"
             className="min-h-11 flex-1 rounded-xl border border-border bg-background px-4 text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           />
           <button

@@ -172,3 +172,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - CDN caching extended to teams, players, campaigns, news and trust pages; verified HIT.
 
 - 2026 scorer assists supported when ESPN supplies them; scoreboard details usually omit the assist, so values may be empty.
+
+- Added World Cup 2026 / 2026 Golden Boot internal links and updated the footer search copy.
