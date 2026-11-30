@@ -102,13 +102,13 @@ function TeamRow({
       {showScore ? (
         <div
           className={`shrink-0 text-xl font-extrabold ${
-            dim ? "text-gray-600" : winner ? "text-amber-400" : "text-gray-100"
+            dim ? "text-muted-foreground" : winner ? "text-amber-400" : "text-gray-100"
           }`}
         >
           <ScoreFlip value={t.score} />
         </div>
       ) : (
-        <div className="shrink-0 text-[10px] text-gray-600 font-bold">{t.abbr}</div>
+        <div className="shrink-0 text-[10px] text-muted-foreground font-bold">{t.abbr}</div>
       )}
     </div>
   );

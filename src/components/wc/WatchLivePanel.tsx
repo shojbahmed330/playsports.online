@@ -34,7 +34,7 @@ export function WatchLivePanel({ compact = false }: { compact?: boolean }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className={`group relative w-full overflow-hidden rounded-2xl border border-live/40 bg-live text-live-foreground shadow-[var(--shadow-elevated)] transition-all hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${compact ? "min-h-11 px-4 py-3 text-caption" : "min-h-11 px-5 py-4 text-body"} font-bold`}
+        className={`group relative w-full overflow-hidden rounded-2xl border border-live/40 bg-live/15 text-live hover:bg-live/25 shadow-[var(--shadow-elevated)] transition-all hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${compact ? "min-h-11 px-4 py-3 text-caption" : "min-h-11 px-5 py-4 text-body"} font-bold`}
         aria-label="Watch live now"
       >
         <span
@@ -43,7 +43,7 @@ export function WatchLivePanel({ compact = false }: { compact?: boolean }) {
         />
         <span className="relative flex items-center justify-center gap-3">
           <span className="relative grid place-items-center">
-            <span className="absolute size-5 rounded-full bg-live-foreground/40 animate-ping motion-reduce:animate-none" aria-hidden="true" />
+            <span className="absolute size-5 rounded-full bg-live/50 animate-ping motion-reduce:animate-none" aria-hidden="true" />
             <Radio className="relative size-5" aria-hidden="true" />
           </span>
           <span className="uppercase tracking-wide">Watch Live Now</span>

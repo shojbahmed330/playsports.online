@@ -88,7 +88,7 @@ export function MatchComments({ matchId }: { matchId: number }) {
             onChange={(e) => setBody(e.target.value.slice(0, 500))}
             placeholder="Say something about the match…"
             rows={2}
-            className="w-full text-sm bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-white placeholder:text-gray-600 focus:outline-none focus:border-cyan-500/50"
+            className="w-full text-sm bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-white placeholder:text-muted-foreground focus:outline-none focus:border-cyan-500/50"
           />
           <div className="flex items-center justify-between">
             <span className="text-[10px] text-muted-foreground tabular-nums">{body.length}/500</span>
@@ -120,7 +120,7 @@ export function MatchComments({ matchId }: { matchId: number }) {
             <li key={c.id} className="rounded-lg bg-black/30 border border-white/5 p-2.5">
               <div className="flex items-center gap-2 mb-1">
                 <span className="text-[11px] font-bold text-cyan-200">{c.handle ?? "anonymous"}</span>
-                <span className="text-[10px] text-gray-600">· {relTime(c.created_at)}</span>
+                <span className="text-[10px] text-muted-foreground">· {relTime(c.created_at)}</span>
                 {(c.is_mine || isAdmin) && (
                   <button
                     onClick={() => del.mutate(c.id)}

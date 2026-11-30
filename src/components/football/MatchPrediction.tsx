@@ -110,7 +110,7 @@ export function MatchPrediction({ fx }: { fx: Wc2026Fixture }) {
       ) : (
         <div className="flex items-center justify-center gap-3 sm:gap-5 py-1">
           <Picker label={fx.home.name} value={h} onChange={setH} disabled={started || save.isPending} />
-          <span className="text-gray-600 text-lg font-bold">:</span>
+          <span className="text-muted-foreground text-lg font-bold">:</span>
           <Picker label={fx.away.name} value={a} onChange={setA} disabled={started || save.isPending} align="right" />
         </div>
       )}
@@ -138,7 +138,7 @@ export function MatchPrediction({ fx }: { fx: Wc2026Fixture }) {
         <div className="rounded-lg border border-white/5 bg-black/40 p-3 flex items-center justify-between text-xs">
           <span className="text-gray-400">Community average</span>
           <span className="font-black tabular-nums text-white">
-            {avg.h} <span className="text-gray-600">:</span> {avg.a}
+            {avg.h} <span className="text-muted-foreground">:</span> {avg.a}
           </span>
         </div>
       )}

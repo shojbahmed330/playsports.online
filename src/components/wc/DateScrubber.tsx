@@ -142,7 +142,7 @@ export function DateScrubber({ matches, value, onChange, className = "" }: DateS
               <div className="min-w-0">
                 <div className={`truncate text-micro uppercase ${value ? "text-primary" : isDisplayToday ? "text-primary/90" : "text-muted-foreground"}`}>
                   {value ? display.weekday : isDisplayToday ? "Today" : display.weekday}
-                  <span className="ml-1 opacity-60">· {display.month}</span>
+                  <span className="ml-1">· {display.month}</span>
                 </div>
                 <div className={`truncate text-xl font-black leading-tight tabular-nums ${value ? "text-foreground" : "text-foreground"}`}>
                   {display.day}{" "}
@@ -216,7 +216,7 @@ export function DateScrubber({ matches, value, onChange, className = "" }: DateS
             <div className="min-w-0 flex-1">
               <div className={`truncate text-micro uppercase ${value ? "text-primary" : isDisplayToday ? "text-primary/90" : "text-muted-foreground"}`}>
                 {value ? display.weekday : isDisplayToday ? "Today" : display.weekday}
-                <span className="ml-1 opacity-60">· {display.month}</span>
+                <span className="ml-1">· {display.month}</span>
               </div>
               <div className="flex items-baseline gap-2 truncate text-xl font-black leading-tight tabular-nums text-foreground">
                 {display.day}

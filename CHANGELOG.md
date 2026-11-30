@@ -575,3 +575,9 @@
 - This is required before enabling AdSense (currently disabled in site_settings).
 
 - Accessibility follow-up: Hub, timezone, Watch Live and Mine controls now expose accessible names that include their visible labels; football a11y label mismatches reduced from 6 to 3 (Home/Football remain 97).
+
+## Accessibility 100 + consent-safe ads (2026-11-30)
+
+- Home and Football Lighthouse accessibility now **100** (was 93/89 at the start of the pass). Fixed brand/tab landmark names, label-content mismatches, low-contrast gray text and the Watch Live/2026 LIVE chips using design tokens only.
+- AdSense now requires explicit advertising consent before the script loads; no ads before a decision.
+- Verified the consent banner renders 'PlaySports' copy in a fresh browser session; AdSense remains disabled in site_settings.

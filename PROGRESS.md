@@ -200,3 +200,9 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - AdSense loader now requires explicit advertising consent before loading; no ads before a consent decision.
 
 - Aligned Hub/timezone/Watch Live/Mine accessible names with visible labels; a11y stays 97.
+
+## A11y 100 + consent-safe ads (2026-11-30)
+
+- Home/Football a11y 100; contrast and label fixes using tokens.
+- AdSense loader consent-gated (no script before opt-in).
+- Consent banner verified as PlaySports in a fresh session.

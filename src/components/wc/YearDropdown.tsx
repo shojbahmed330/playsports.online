@@ -41,7 +41,7 @@ export function YearDropdown({
           </span>
           <span className="tabular-nums text-foreground">{year}</span>
           {isLive && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-live/20 px-1.5 py-px text-micro font-extrabold uppercase text-live ring-1 ring-live/50">
+            <span className="inline-flex items-center gap-1 rounded-full bg-live/20 px-1.5 py-px text-micro font-extrabold uppercase text-foreground ring-1 ring-live/40">
               <span className="size-1 rounded-full bg-live animate-pulse motion-reduce:animate-none" aria-hidden="true" /> Live
             </span>
           )}
@@ -79,7 +79,7 @@ export function YearDropdown({
                 <span className="flex-1 text-caption text-muted-foreground">TBD</span>
               )}
               {live && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-live/20 px-1.5 py-px text-micro font-extrabold uppercase text-live ring-1 ring-live/50">
+                <span className="inline-flex items-center gap-1 rounded-full bg-live/20 px-1.5 py-px text-micro font-extrabold uppercase text-foreground ring-1 ring-live/40">
                   <span className="size-1 rounded-full bg-live animate-pulse motion-reduce:animate-none" aria-hidden="true" /> Live
                 </span>
               )}
