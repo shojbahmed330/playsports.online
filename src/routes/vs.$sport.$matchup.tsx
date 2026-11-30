@@ -152,6 +152,15 @@ function H2HPage() {
     else if (aScore < bScore) bW++;
     else dr++;
   });
+  const latest = matches[matches.length - 1];
+  const biggest = matches.reduce((best: any, m: any) => {
+    if (!best) return m;
+    return Math.abs(m.home_score - m.away_score) >
+      Math.abs(best.home_score - best.away_score)
+      ? m
+      : best;
+  }, null);
+  const years = Array.from(new Set(matches.map((m: any) => m.tournament_year))).slice(-8);
 
   return (
     <div className="container mx-auto px-4 py-6 pb-20 max-w-4xl">
@@ -204,6 +213,18 @@ function H2HPage() {
         Aggregate goals: {h2h.teamA} {aG} — {bG} {h2h.teamB}
       </p>
 
+      <p className="mb-4 max-w-3xl text-sm leading-relaxed text-foreground/90">
+        {h2h.teamA} and {h2h.teamB} have met {matches.length} time
+        {matches.length === 1 ? "" : "s"} at the FIFA World Cup. {h2h.teamA} have {aW} win
+        {aW === 1 ? "" : "s"}, {h2h.teamB} have {bW}, with {dr} draw{dr === 1 ? "" : "s"}.
+        {latest
+          ? ` The most recent meeting was ${latest.home_team} ${latest.home_score}–${latest.away_score} ${latest.away_team} at the ${latest.tournament_year} tournament.`
+          : ""}
+        {biggest
+          ? ` The biggest margin was ${biggest.home_team} ${biggest.home_score}–${biggest.away_score} ${biggest.away_team} in ${biggest.tournament_year}.`
+          : ""}
+      </p>
+
       <AffiliateStrip placement="inline" sport={Route.useParams().sport} />
 
       <section className="mt-8">
@@ -221,9 +242,14 @@ function H2HPage() {
                 className="flex justify-between rounded-xl border border-border bg-card/40 px-3 py-2 text-sm"
               >
                 <span>
-                  {[formatDate(m.match_date), `WC ${m.tournament_year}`]
-                    .filter(Boolean)
-                    .join(" · ")}
+                  <span className="block">
+                    {[formatDate(m.match_date), `WC ${m.tournament_year}`]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </span>
+                  <span className="block text-xs text-muted-foreground">
+                    {[m.round, m.stadium, m.city].filter(Boolean).join(" · ")}
+                  </span>
                 </span>
                 <span className="font-medium">
                   {m.home_team} {m.home_score}–{m.away_score} {m.away_team}
@@ -252,6 +278,32 @@ function H2HPage() {
           View {h2h.teamB}
         </Link>
       </section>
+
+      {years.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-3 text-xl font-semibold">Campaigns at those World Cups</h2>
+          <div className="flex flex-wrap gap-2">
+            {years.map((year: number) => (
+              <span key={year} className="flex flex-wrap gap-2">
+                <Link
+                  to="/football/campaigns/$slug"
+                  params={{ slug: `${slug(h2h.teamA)}-world-cup-${year}` }}
+                  className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {h2h.teamA} {year}
+                </Link>
+                <Link
+                  to="/football/campaigns/$slug"
+                  params={{ slug: `${slug(h2h.teamB)}-world-cup-${year}` }}
+                  className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {h2h.teamB} {year}
+                </Link>
+              </span>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }
