@@ -1,12 +1,16 @@
 // Phase 2.1 (cricket) — SSR-friendly player profile.
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { z } from "zod";
 import { zodValidator } from "@/lib/zod-validator";
 import { SportNav } from "@/components/sports/SportNav";
 import { CricketSubNav } from "@/components/cricket/CricketSubNav";
 import { athlete, breadcrumbList, faqPage, ldScript } from "@/lib/seo/jsonld";
 import { canonical } from "@/lib/seo/canonical";
-import { getCricketPlayerBySlug, listCricketPlayers } from "@/lib/seo/cricket-entities";
+import {
+  getCricketPlayerBySlug,
+  getCricketTeamBySlug,
+  listCricketPlayers,
+} from "@/lib/seo/cricket-entities";
 import { fetchCricketPlayer, findCricketAthleteByName } from "@/lib/cricket.functions";
 import { cricketPlayerAliasId, cricketPlayerNameFromSlug } from "@/lib/cricket-player-slug";
 import { LivePlayerProfile } from "@/components/cricket/LivePlayerProfile";
@@ -20,6 +24,17 @@ export const Route = createFileRoute("/cricket/players/$slug")({
   validateSearch: zodValidator(z.object({ athlete: z.string().optional() })),
   loaderDeps: ({ search }) => ({ athlete: search.athlete }),
   loader: async ({ params, deps }) => {
+    // Country/franchise names are team pages, not players. Google found
+    // /cricket/players/pakistan from an old link and kept reporting a 404.
+    const team = getCricketTeamBySlug(params.slug);
+    if (team) {
+      throw redirect({
+        to: "/cricket/teams/$slug",
+        params: { slug: team.slug },
+        statusCode: 301,
+      });
+    }
+
     const player = getCricketPlayerBySlug(params.slug);
     if (player) {
       const aiFaqs = await readCachedFaqs("cricket_player", params.slug);
