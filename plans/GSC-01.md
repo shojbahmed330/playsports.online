@@ -47,6 +47,7 @@
 > - Cricket highlights: match summary + format/stage/venue/date facts (→ 249 words)।
 > - MLB/NBA/NHL/MLS team pages: SSR club snapshot with league, city, titles, championship years (117–130 words)।
 > - Competition edition pages: winner/runner-up/top scorer/best player narrative (→ 112 words)।
+> - Trailing slash: server middleware এখন `/path/` → `/path` **301**; আগের 307 আর নেই।
 > - Build fix: `scripts/fix-route-tree-paths.mjs` TanStack route-tree-এর absolute Windows paths normalize করে, যাতে junction path থেকেও `typecheck` clean থাকে।
 
 ---
