@@ -53,11 +53,11 @@ export const COMPETITION_RECORDS: Record<string, CompetitionRecords> = {
       { rank: 8, title: "England", value: "1 title", context: "1966" },
     ],
     "most-appearances": [
-      { rank: 1, title: "Lionel Messi", value: "26 matches", context: "Argentina · 5 tournaments" },
+      { rank: 1, title: "Lionel Messi", value: "34 matches", context: "Argentina · 6 tournaments (2006–2026)" },
       { rank: 2, title: "Lothar Matthäus", value: "25 matches", context: "West Germany / Germany · 5 tournaments" },
       { rank: 3, title: "Miroslav Klose", value: "24 matches", context: "Germany · 4 tournaments" },
       { rank: 4, title: "Paolo Maldini", value: "23 matches", context: "Italy · 4 tournaments" },
-      { rank: 4, title: "Diego Maradona", value: "21 matches", context: "Argentina · 4 tournaments" },
+      { rank: 5, title: "Diego Maradona", value: "21 matches", context: "Argentina · 4 tournaments" },
     ],
     "records-and-firsts": [
       { title: "First edition", value: "1930 · Uruguay", context: "Uruguay beat Argentina 4–2 in the first final" },

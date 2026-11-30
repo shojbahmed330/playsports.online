@@ -564,3 +564,5 @@
 - Accessibility (Lighthouse mobile): Home and Football **93 → 97**.
 - Brand link now has an explicit accessible name; football chip scroller uses role=group instead of an incomplete tablist; footer/nav 	ext-gray-500 and low-opacity white text moved to the theme's muted/readable tokens.
 - Remaining contrast findings are mostly tertiary metadata; no structural a11y failures remain on the audited pages.
+
+- All-time appearances record updated: Lionel Messi now 34 matches across six tournaments (2006–2026), ahead of Matthäus (25), Klose (24), Maldini (23) and Maradona (21).
