@@ -40,7 +40,7 @@ export function TimezonePicker({ compact = false }: { compact?: boolean } = {}) 
               ? "border-primary/50 bg-primary/10 text-primary hover:bg-primary/20"
               : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-primary"}
             ${compact ? "px-2 text-micro" : "px-2.5 text-micro"}`}
-          aria-label="Change timezone"
+          aria-label={`Change timezone (${short})`}
         >
           <Globe className={compact ? "size-3" : "size-3.5"} aria-hidden="true" />
           <span className="font-bold uppercase">{short}</span>

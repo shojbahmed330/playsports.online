@@ -91,7 +91,7 @@ export function FootballSubNav({
             <Link
               to="/mine"
               className="tap-target inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 text-caption font-semibold text-primary transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:px-4"
-              aria-label="My starred teams"
+              aria-label="Mine — my starred teams"
             >
               <Star className="size-4" aria-hidden="true" /> Mine
             </Link>

@@ -163,7 +163,7 @@ function SportDropdown({
             current.grad,
             "text-white ring-1 ring-white/20 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.7)] hover:brightness-110 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
           ].join(" ")}
-          aria-label="Hub — switch sport"
+          aria-label={`Hub — switch sport (${current.label})`}
         >
           <span
             className="size-7 rounded-full grid place-items-center bg-black/25 backdrop-blur-sm ring-1 ring-white/25 text-base leading-none"

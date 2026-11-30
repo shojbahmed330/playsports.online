@@ -573,3 +573,5 @@
 
 - AdSense now loads only when the user has explicitly accepted advertising consent; the previous behaviour loaded the ad script before a decision. A rejection keeps ads off. Analytics was already consent-gated.
 - This is required before enabling AdSense (currently disabled in site_settings).
+
+- Accessibility follow-up: Hub, timezone, Watch Live and Mine controls now expose accessible names that include their visible labels; football a11y label mismatches reduced from 6 to 3 (Home/Football remain 97).

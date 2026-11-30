@@ -198,3 +198,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - Home + Football a11y 97 (was 93/89); brand link named, chip scroller role fixed, contrast tokens improved.
 
 - AdSense loader now requires explicit advertising consent before loading; no ads before a consent decision.
+
+- Aligned Hub/timezone/Watch Live/Mine accessible names with visible labels; a11y stays 97.

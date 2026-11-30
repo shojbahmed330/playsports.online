@@ -35,7 +35,7 @@ export function WatchLivePanel({ compact = false }: { compact?: boolean }) {
         type="button"
         onClick={() => setOpen(true)}
         className={`group relative w-full overflow-hidden rounded-2xl border border-live/40 bg-live text-live-foreground shadow-[var(--shadow-elevated)] transition-all hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${compact ? "min-h-11 px-4 py-3 text-caption" : "min-h-11 px-5 py-4 text-body"} font-bold`}
-        aria-label="Open live stream"
+        aria-label="Watch live now"
       >
         <span
           aria-hidden="true"
