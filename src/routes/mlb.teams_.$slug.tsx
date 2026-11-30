@@ -6,6 +6,8 @@ import { breadcrumbList, faqPage, ldScript, sportsTeam } from "@/lib/seo/jsonld"
 import { canonical } from "@/lib/seo/canonical";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
+import { getMlbTeamHistory } from "@/lib/seo/multisport-programmatic";
+import { TeamHistorySnapshot } from "@/components/seo/TeamHistorySnapshot";
 
 export const Route = createFileRoute("/mlb/teams_/$slug")({
   loader: ({ params }) => {
@@ -97,8 +99,20 @@ export const Route = createFileRoute("/mlb/teams_/$slug")({
 
 function TeamSlugPage() {
   const { team } = Route.useLoaderData();
+  const history = getMlbTeamHistory(team.slug);
+  const championships = history?.championships ?? [];
   return (
     <div className="space-y-6">
+      <TeamHistorySnapshot
+        name={team.name}
+        league="MLB"
+        division={`${team.league} ${team.division}`}
+        city={team.city}
+        titles={championships.length}
+        years={championships.map((c) => c.year)}
+        titleLabel="World Series title"
+        historyHref={`/mlb/team-history/${team.slug}`}
+      />
       <MlbTeamView id={team.espnId} />
       <RelatedTeams currentSlug={team.slug} league={team.league} division={team.division} />
     </div>

@@ -6,6 +6,8 @@ import { breadcrumbList, faqPage, ldScript, sportsTeam } from "@/lib/seo/jsonld"
 import { canonical } from "@/lib/seo/canonical";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
+import { getNhlTeamHistory } from "@/lib/seo/multisport-programmatic";
+import { TeamHistorySnapshot } from "@/components/seo/TeamHistorySnapshot";
 
 export const Route = createFileRoute("/nhl/teams_/$slug")({
   loader: ({ params }) => {
@@ -94,8 +96,20 @@ export const Route = createFileRoute("/nhl/teams_/$slug")({
 
 function TeamSlugPage() {
   const { team } = Route.useLoaderData();
+  const history = getNhlTeamHistory(team.slug);
+  const championships = history?.championships ?? [];
   return (
     <div className="space-y-6">
+      <TeamHistorySnapshot
+        name={team.name}
+        league="NHL"
+        division={`${team.conference} ${team.division}`}
+        city={team.city}
+        titles={championships.length}
+        years={championships.map((c) => c.year)}
+        titleLabel="Stanley Cup"
+        historyHref={`/nhl/team-history/${team.slug}`}
+      />
       <NhlTeamView id={team.espnId} />
       <RelatedTeams currentSlug={team.slug} conference={team.conference} division={team.division} />
     </div>

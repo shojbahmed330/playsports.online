@@ -154,6 +154,7 @@ function CricketHighlightPage() {
     .slice(0, 8);
   const teamAHasProfile = !!getCricketTeamBySlug(slugify(h.teamA));
   const teamBHasProfile = !!getCricketTeamBySlug(slugify(h.teamB));
+  const summary = `${h.teamA} and ${h.teamB} met in the ${h.stage} of the ${h.tournament} at ${h.venue} on ${formatDate(h.date)}. ${h.result}. The match was played in ${h.format} format; the full highlights are embedded above.`;
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -174,10 +175,26 @@ function CricketHighlightPage() {
         <h1 className="text-2xl md:text-3xl font-bold mb-2">
           {h.teamA} vs {h.teamB} — {h.tournament} {h.stage}
         </h1>
-        <p className="text-muted-foreground mb-4">
+        <p className="text-muted-foreground mb-3">
           {h.venue} · {formatDate(h.date)} · <span className="uppercase">{h.format}</span> —{" "}
           {h.result}
         </p>
+        <p className="mb-4 max-w-3xl text-sm leading-relaxed text-foreground/90">{summary}</p>
+        <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {[
+            { label: "Format", value: h.format },
+            { label: "Stage", value: h.stage },
+            { label: "Venue", value: h.venue },
+            { label: "Date", value: formatDate(h.date) },
+          ].map((x) => (
+            <div key={x.label} className="rounded-xl border border-border bg-card px-3 py-2">
+              <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-bold">
+                {x.label}
+              </div>
+              <div className="mt-1 text-sm font-bold">{x.value}</div>
+            </div>
+          ))}
+        </div>
 
         {h.youtubeId ? (
           <div className="aspect-video overflow-hidden rounded-lg border">

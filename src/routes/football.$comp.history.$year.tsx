@@ -108,6 +108,9 @@ function EditionPage() {
   const comp = requireCompetition(data.comp.slug);
   const label = formatSeasonLabel(comp, data.year);
   const e = data.edition;
+  const narrative = e
+    ? `${e.winner} won the ${comp.name} ${label}${e.host ? ` in ${e.host}` : ""}${e.runnerUp ? `, beating ${e.runnerUp}` : ""}${e.finalScore ? ` ${e.finalScore}` : ""}.${e.topScorer ? ` ${e.topScorer.name} was the top scorer with ${e.topScorer.goals} goals.` : ""}${e.bestPlayer ? ` ${e.bestPlayer.name} was named ${e.bestPlayer.award}.` : ""}${e.format ? ` The edition featured ${e.format}.` : ""}`
+    : `The ${comp.name} ${label} edition is not in the archive.`;
 
   return (
     <CompetitionPageShell comp={comp} season={data.year}>
@@ -123,6 +126,7 @@ function EditionPage() {
           {comp.shortName} {label}
         </h2>
         {e?.blurb && <p className="text-sm text-muted-foreground mt-2 max-w-2xl">{e.blurb}</p>}
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">{narrative}</p>
       </div>
 
       {e ? (
