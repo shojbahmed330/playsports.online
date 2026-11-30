@@ -572,6 +572,170 @@ export const GUIDES: Guide[] = [
       <p>Explore the full <a href="/football/tournaments/2026">2026 World Cup archive</a>, the <a href="/football/teams/spain">Spain team profile</a> or <a href="/football/players/kylian-mbappe/world-cup-goals">Mbappé's World Cup goals</a>.</p>
     `,
   },
+  {
+    slug: "fifa-world-cup-2026-group-stage",
+    title: "World Cup 2026 Group Stage — Final Tables & Qualifiers",
+    description:
+      "All 12 final 2026 World Cup group tables, the 24 automatic qualifiers and the eight best third-placed teams that reached the Round of 32.",
+    updated: "2026-11-30",
+    keyword: "fifa world cup 2026 group stage",
+    faqs: [
+      { q: "How many groups were at the 2026 World Cup?", a: "Twelve groups of four teams, labelled A to L, for a total of 48 teams." },
+      { q: "How many teams advanced from the 2026 group stage?", a: "32 teams: the 12 group winners, 12 runners-up and the eight best third-placed teams." },
+      { q: "Who won Group A at the 2026 World Cup?", a: "Mexico won Group A with 9 points from three wins." },
+      { q: "Which third-placed teams missed the Round of 32?", a: "Iran, South Korea, Scotland and Uruguay missed out on the eight best third-place places." },
+    ],
+    html: `
+      <p><strong>Quick answer:</strong> The 2026 World Cup group stage had 12 groups of four. The top two from each group advanced automatically, joined by the eight best third-placed teams — 32 teams into the new Round of 32.</p>
+
+      <h2>How the 2026 group stage worked</h2>
+      <p>Each team played three group matches. The 12 group winners and 12 runners-up qualified directly; the 12 third-placed teams were ranked by points, goal difference and goals scored, with the best eight also advancing. The bottom team in each group was eliminated.</p>
+
+      <h2>Group winners</h2>
+      <ul>
+        <li><strong>Mexico</strong> — 9 pts (3-0-0)</li>
+        <li><strong>Switzerland</strong> — 7 pts (2-1-0)</li>
+        <li><strong>Brazil</strong> — 7 pts (2-1-0)</li>
+        <li><strong>United States</strong> — 6 pts (2-0-1)</li>
+        <li><strong>Germany</strong> — 6 pts (2-0-1)</li>
+        <li><strong>Netherlands</strong> — 7 pts (2-1-0)</li>
+        <li><strong>Belgium</strong> — 5 pts (1-2-0)</li>
+        <li><strong>Spain</strong> — 7 pts (2-1-0)</li>
+        <li><strong>France</strong> — 9 pts (3-0-0)</li>
+        <li><strong>Argentina</strong> — 9 pts (3-0-0)</li>
+        <li><strong>Colombia</strong> — 7 pts (2-1-0)</li>
+        <li><strong>England</strong> — 7 pts (2-1-0)</li>
+      </ul>
+
+      <h2>Runners-up</h2>
+      <ul>
+        <li><strong>South Africa</strong> — 4 pts (1-1-1)</li>
+        <li><strong>Canada</strong> — 4 pts (1-1-1)</li>
+        <li><strong>Morocco</strong> — 7 pts (2-1-0)</li>
+        <li><strong>Australia</strong> — 4 pts (1-1-1)</li>
+        <li><strong>Ivory Coast</strong> — 6 pts (2-0-1)</li>
+        <li><strong>Japan</strong> — 5 pts (1-2-0)</li>
+        <li><strong>Egypt</strong> — 5 pts (1-2-0)</li>
+        <li><strong>Cape Verde</strong> — 3 pts (0-3-0)</li>
+        <li><strong>Norway</strong> — 6 pts (2-0-1)</li>
+        <li><strong>Austria</strong> — 4 pts (1-1-1)</li>
+        <li><strong>Portugal</strong> — 5 pts (1-2-0)</li>
+        <li><strong>Croatia</strong> — 6 pts (2-0-1)</li>
+      </ul>
+
+      <h2>Best third-placed teams</h2>
+      <ul>
+        <li><strong>Bosnia and Herzegovina</strong> (Group B) — 4 pts, GD -1</li>
+        <li><strong>Paraguay</strong> (Group D) — 4 pts, GD -2</li>
+        <li><strong>Ecuador</strong> (Group E) — 4 pts, GD 0</li>
+        <li><strong>Sweden</strong> (Group F) — 4 pts, GD 0</li>
+        <li><strong>Senegal</strong> (Group I) — 3 pts, GD +2</li>
+        <li><strong>Algeria</strong> (Group J) — 4 pts, GD -2</li>
+        <li><strong>DR Congo</strong> (Group K) — 4 pts, GD +1</li>
+        <li><strong>Ghana</strong> (Group L) — 4 pts, GD 0</li>
+      </ul>
+      <p>Missed out: South Korea (Group A), Scotland (Group C), Iran (Group G), Uruguay (Group H).</p>
+
+      <h2>Final group tables</h2>
+      <h2>Group A</h2>
+      <ul>
+        <li><strong>1. Mexico</strong> — 9 pts, 3-0-0, 6-0 · advanced</li>
+        <li><strong>2. South Africa</strong> — 4 pts, 1-1-1, 2-3 · advanced</li>
+        <li><strong>3. South Korea</strong> — 3 pts, 1-0-2, 2-3 · eliminated</li>
+        <li><strong>4. Czech Republic</strong> — 1 pts, 0-1-2, 2-6 · eliminated</li>
+      </ul>
+
+      <h2>Group B</h2>
+      <ul>
+        <li><strong>1. Switzerland</strong> — 7 pts, 2-1-0, 7-3 · advanced</li>
+        <li><strong>2. Canada</strong> — 4 pts, 1-1-1, 8-3 · advanced</li>
+        <li><strong>3. Bosnia and Herzegovina</strong> — 4 pts, 1-1-1, 5-6 · advanced</li>
+        <li><strong>4. Qatar</strong> — 1 pts, 0-1-2, 2-10 · eliminated</li>
+      </ul>
+
+      <h2>Group C</h2>
+      <ul>
+        <li><strong>1. Brazil</strong> — 7 pts, 2-1-0, 7-1 · advanced</li>
+        <li><strong>2. Morocco</strong> — 7 pts, 2-1-0, 6-3 · advanced</li>
+        <li><strong>3. Scotland</strong> — 3 pts, 1-0-2, 1-4 · eliminated</li>
+        <li><strong>4. Haiti</strong> — 0 pts, 0-0-3, 2-8 · eliminated</li>
+      </ul>
+
+      <h2>Group D</h2>
+      <ul>
+        <li><strong>1. United States</strong> — 6 pts, 2-0-1, 8-4 · advanced</li>
+        <li><strong>2. Australia</strong> — 4 pts, 1-1-1, 2-2 · advanced</li>
+        <li><strong>3. Paraguay</strong> — 4 pts, 1-1-1, 2-4 · advanced</li>
+        <li><strong>4. Turkey</strong> — 3 pts, 1-0-2, 3-5 · eliminated</li>
+      </ul>
+
+      <h2>Group E</h2>
+      <ul>
+        <li><strong>1. Germany</strong> — 6 pts, 2-0-1, 10-4 · advanced</li>
+        <li><strong>2. Ivory Coast</strong> — 6 pts, 2-0-1, 4-2 · advanced</li>
+        <li><strong>3. Ecuador</strong> — 4 pts, 1-1-1, 2-2 · advanced</li>
+        <li><strong>4. Curaçao</strong> — 1 pts, 0-1-2, 1-9 · eliminated</li>
+      </ul>
+
+      <h2>Group F</h2>
+      <ul>
+        <li><strong>1. Netherlands</strong> — 7 pts, 2-1-0, 10-4 · advanced</li>
+        <li><strong>2. Japan</strong> — 5 pts, 1-2-0, 7-3 · advanced</li>
+        <li><strong>3. Sweden</strong> — 4 pts, 1-1-1, 7-7 · advanced</li>
+        <li><strong>4. Tunisia</strong> — 0 pts, 0-0-3, 2-12 · eliminated</li>
+      </ul>
+
+      <h2>Group G</h2>
+      <ul>
+        <li><strong>1. Belgium</strong> — 5 pts, 1-2-0, 6-2 · advanced</li>
+        <li><strong>2. Egypt</strong> — 5 pts, 1-2-0, 5-3 · advanced</li>
+        <li><strong>3. Iran</strong> — 3 pts, 0-3-0, 3-3 · eliminated</li>
+        <li><strong>4. New Zealand</strong> — 1 pts, 0-1-2, 4-10 · eliminated</li>
+      </ul>
+
+      <h2>Group H</h2>
+      <ul>
+        <li><strong>1. Spain</strong> — 7 pts, 2-1-0, 5-0 · advanced</li>
+        <li><strong>2. Cape Verde</strong> — 3 pts, 0-3-0, 2-2 · advanced</li>
+        <li><strong>3. Uruguay</strong> — 2 pts, 0-2-1, 3-4 · eliminated</li>
+        <li><strong>4. Saudi Arabia</strong> — 2 pts, 0-2-1, 1-5 · eliminated</li>
+      </ul>
+
+      <h2>Group I</h2>
+      <ul>
+        <li><strong>1. France</strong> — 9 pts, 3-0-0, 10-2 · advanced</li>
+        <li><strong>2. Norway</strong> — 6 pts, 2-0-1, 8-7 · advanced</li>
+        <li><strong>3. Senegal</strong> — 3 pts, 1-0-2, 8-6 · advanced</li>
+        <li><strong>4. Iraq</strong> — 0 pts, 0-0-3, 1-12 · eliminated</li>
+      </ul>
+
+      <h2>Group J</h2>
+      <ul>
+        <li><strong>1. Argentina</strong> — 9 pts, 3-0-0, 8-1 · advanced</li>
+        <li><strong>2. Austria</strong> — 4 pts, 1-1-1, 6-6 · advanced</li>
+        <li><strong>3. Algeria</strong> — 4 pts, 1-1-1, 5-7 · advanced</li>
+        <li><strong>4. Jordan</strong> — 0 pts, 0-0-3, 3-8 · eliminated</li>
+      </ul>
+
+      <h2>Group K</h2>
+      <ul>
+        <li><strong>1. Colombia</strong> — 7 pts, 2-1-0, 4-1 · advanced</li>
+        <li><strong>2. Portugal</strong> — 5 pts, 1-2-0, 6-1 · advanced</li>
+        <li><strong>3. DR Congo</strong> — 4 pts, 1-1-1, 4-3 · advanced</li>
+        <li><strong>4. Uzbekistan</strong> — 0 pts, 0-0-3, 2-11 · eliminated</li>
+      </ul>
+
+      <h2>Group L</h2>
+      <ul>
+        <li><strong>1. England</strong> — 7 pts, 2-1-0, 6-2 · advanced</li>
+        <li><strong>2. Croatia</strong> — 6 pts, 2-0-1, 5-5 · advanced</li>
+        <li><strong>3. Ghana</strong> — 4 pts, 1-1-1, 2-2 · advanced</li>
+        <li><strong>4. Panama</strong> — 0 pts, 0-0-3, 0-4 · eliminated</li>
+      </ul>
+
+      <p>Explore the <a href="/football?year=2026&tab=groups">live 2026 group tables</a>, the <a href="/guides/fifa-world-cup-2026-recap">2026 tournament recap</a> or the <a href="/football/records/2026-tournament">2026 records</a>.</p>
+    `,
+  },
 ];
 
 export function getGuide(slug: string): Guide | null {
