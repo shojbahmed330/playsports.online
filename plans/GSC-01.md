@@ -37,6 +37,13 @@
 > - Football match page: match summary + two campaign links + tournament link; Croatia–Belgium 2022 page ১৬১ → ২০৪ words।
 > - NHL/MLB/NBA/MLS scores page: page-specific intro (H2; layout-এর H1-এর সাথে duplicate এড়াতে)।
 > - এই পরিবর্তনগুলো live deploy হয়েছে; GSC recrawl-এর পর soft 404 কমা উচিত।
+>
+> **Full enrichment (১ Dec ২০২৬):**
+> - Football: campaign page-এ group table + tournament context; player page-এ scoring profile, teammates, team results; player-year page-এ team results, other scorers, tournament top scorers; match page-এ group table + context।
+> - League: MLB/NBA/NHL player career narratives, NBA Finals ও MLB World Series series narratives, cricket player summary।
+> - Live sample words: campaign 303, player 346, player-year 219, match 269, MLB player 122, NBA player 147।
+> - Verification: 110 redirect URL-এর 107টি 301, 1টি trailing-slash 307, 2টি query variant 200 (canonical `/football`); 8টি 404-এর সব 301; 4টি soft 404-এর 3টি 200, 1টি 301।
+> - Build fix: `scripts/fix-route-tree-paths.mjs` TanStack route-tree-এর absolute Windows paths normalize করে, যাতে junction path থেকেও `typecheck` clean থাকে।
 
 ---
 
