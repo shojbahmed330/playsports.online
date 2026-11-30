@@ -174,3 +174,8 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 - 2026 scorer assists supported when ESPN supplies them; scoreboard details usually omit the assist, so values may be empty.
 
 - Added World Cup 2026 / 2026 Golden Boot internal links and updated the footer search copy.
+
+## Per-page OG PNG (2026-11-30)
+
+- Dynamic 1200x630 PNG OG cards via resvg-wasm + Inter; page-specific meta on player/team/comp/archive/match/venue pages.
+- Verified Mbappé/Spain/World Cup cards; fallback to og-default.png on failure.

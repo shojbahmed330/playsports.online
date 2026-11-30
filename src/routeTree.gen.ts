@@ -166,6 +166,7 @@ import { Route as NhlStanleyCupYearRouteImport } from './routes/nhl.stanley-cup.
 import { Route as NhlTeamHistorySlugRouteImport } from './routes/nhl.team-history.$slug'
 import { Route as NhlTeamIdRouteImport } from './routes/nhl.team.$id'
 import { Route as NhlTeamsSlugRouteImport } from './routes/nhl.teams_.$slug'
+import { Route as OgTypeSlugDotpngRouteImport } from './routes/og.$type.$slug[.]png'
 import { Route as OgTypeSlugDotsvgRouteImport } from './routes/og.$type.$slug[.]svg'
 import { Route as PlayerSportSlugRouteImport } from './routes/player.$sport.$slug'
 import { Route as TeamSportSlugRouteImport } from './routes/team.$sport.$slug'
@@ -981,6 +982,11 @@ const NhlTeamsSlugRoute = NhlTeamsSlugRouteImport.update({
   path: '/teams/$slug',
   getParentRoute: () => NhlRoute,
 } as any)
+const OgTypeSlugDotpngRoute = OgTypeSlugDotpngRouteImport.update({
+  id: '/og/$type/$slug.png',
+  path: '/og/$type/$slug.png',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const OgTypeSlugDotsvgRoute = OgTypeSlugDotsvgRouteImport.update({
   id: '/og/$type/$slug.svg',
   path: '/og/$type/$slug.svg',
@@ -1278,6 +1284,7 @@ export interface FileRoutesByFullPath {
   '/nhl/team-history/$slug': typeof NhlTeamHistorySlugRoute
   '/nhl/team/$id': typeof NhlTeamIdRoute
   '/nhl/teams/$slug': typeof NhlTeamsSlugRoute
+  '/og/$type/$slug.png': typeof OgTypeSlugDotpngRoute
   '/og/$type/$slug.svg': typeof OgTypeSlugDotsvgRoute
   '/player/$sport/$slug': typeof PlayerSportSlugRoute
   '/team/$sport/$slug': typeof TeamSportSlugRoute
@@ -1452,6 +1459,7 @@ export interface FileRoutesByTo {
   '/nhl/team-history/$slug': typeof NhlTeamHistorySlugRoute
   '/nhl/team/$id': typeof NhlTeamIdRoute
   '/nhl/teams/$slug': typeof NhlTeamsSlugRoute
+  '/og/$type/$slug.png': typeof OgTypeSlugDotpngRoute
   '/og/$type/$slug.svg': typeof OgTypeSlugDotsvgRoute
   '/player/$sport/$slug': typeof PlayerSportSlugRoute
   '/team/$sport/$slug': typeof TeamSportSlugRoute
@@ -1638,6 +1646,7 @@ export interface FileRoutesById {
   '/nhl/team-history/$slug': typeof NhlTeamHistorySlugRoute
   '/nhl/team/$id': typeof NhlTeamIdRoute
   '/nhl/teams_/$slug': typeof NhlTeamsSlugRoute
+  '/og/$type/$slug.png': typeof OgTypeSlugDotpngRoute
   '/og/$type/$slug.svg': typeof OgTypeSlugDotsvgRoute
   '/player/$sport/$slug': typeof PlayerSportSlugRoute
   '/team/$sport/$slug': typeof TeamSportSlugRoute
@@ -1826,6 +1835,7 @@ export interface FileRouteTypes {
     | '/nhl/team-history/$slug'
     | '/nhl/team/$id'
     | '/nhl/teams/$slug'
+    | '/og/$type/$slug.png'
     | '/og/$type/$slug.svg'
     | '/player/$sport/$slug'
     | '/team/$sport/$slug'
@@ -2000,6 +2010,7 @@ export interface FileRouteTypes {
     | '/nhl/team-history/$slug'
     | '/nhl/team/$id'
     | '/nhl/teams/$slug'
+    | '/og/$type/$slug.png'
     | '/og/$type/$slug.svg'
     | '/player/$sport/$slug'
     | '/team/$sport/$slug'
@@ -2185,6 +2196,7 @@ export interface FileRouteTypes {
     | '/nhl/team-history/$slug'
     | '/nhl/team/$id'
     | '/nhl/teams_/$slug'
+    | '/og/$type/$slug.png'
     | '/og/$type/$slug.svg'
     | '/player/$sport/$slug'
     | '/team/$sport/$slug'
@@ -2273,6 +2285,7 @@ export interface RootRouteChildren {
   ApiPublicSyncSportsRoute: typeof ApiPublicSyncSportsRoute
   ApiPublicTrackClickRoute: typeof ApiPublicTrackClickRoute
   ArchiveSportYearRoute: typeof ArchiveSportYearRoute
+  OgTypeSlugDotpngRoute: typeof OgTypeSlugDotpngRoute
   OgTypeSlugDotsvgRoute: typeof OgTypeSlugDotsvgRoute
   PlayerSportSlugRoute: typeof PlayerSportSlugRoute
   TeamSportSlugRoute: typeof TeamSportSlugRoute
@@ -3384,6 +3397,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NhlTeamsSlugRouteImport
       parentRoute: typeof NhlRoute
     }
+    '/og/$type/$slug.png': {
+      id: '/og/$type/$slug.png'
+      path: '/og/$type/$slug.png'
+      fullPath: '/og/$type/$slug.png'
+      preLoaderRoute: typeof OgTypeSlugDotpngRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/og/$type/$slug.svg': {
       id: '/og/$type/$slug.svg'
       path: '/og/$type/$slug.svg'
@@ -4004,6 +4024,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiPublicSyncSportsRoute: ApiPublicSyncSportsRoute,
   ApiPublicTrackClickRoute: ApiPublicTrackClickRoute,
   ArchiveSportYearRoute: ArchiveSportYearRoute,
+  OgTypeSlugDotpngRoute: OgTypeSlugDotpngRoute,
   OgTypeSlugDotsvgRoute: OgTypeSlugDotsvgRoute,
   PlayerSportSlugRoute: PlayerSportSlugRoute,
   TeamSportSlugRoute: TeamSportSlugRoute,

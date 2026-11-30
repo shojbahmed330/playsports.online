@@ -5,7 +5,7 @@ import { SITE_URL, canonical } from "./canonical";
 type Crumb = { name: string; path: string };
 
 const DEFAULT_EVENT_LOCATION = "Venue to be announced";
-const DEFAULT_EVENT_IMAGE = canonical("/og/default/play-sports-event.svg");
+const DEFAULT_EVENT_IMAGE = canonical("/og/default/play-sports-event.png");
 
 function eventOrganizerName(sport: string) {
   if (/soccer|football/i.test(sport)) return "FIFA World Cup";

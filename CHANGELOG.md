@@ -532,3 +532,10 @@
 
 - Football hub internal links now include World Cup 2026 and the 2026 Golden Boot records page.
 - Footer search placeholder now reflects the site-wide search (teams, players, competitions, guides, venues).
+
+## Per-page OG PNG cards (2026-11-30)
+
+- Added /og/{type}/{slug}.png using @resvg/resvg-wasm + self-hosted Inter woff2 fonts; the SVG renderer is shared with the .svg preview route.
+- Player, team, H2H, archive, match, competition and venue pages now emit page-specific 1200x630 PNG og:image and 	witter:image; campaign and player-year pages use the same card. JSON-LD's default event image is PNG too.
+- The resvg wasm (2.4 MB) is served from /og/resvg.wasm with immutable caching; only social/crawler requests fetch it. If rendering fails, the route redirects to og-default.png.
+- Verified live: Mbappé player card, Spain team card, World Cup competition card; meta tags point at the PNG endpoints.

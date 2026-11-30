@@ -61,11 +61,11 @@ export const Route = createFileRoute("/football/venues_/$slug")({
         { property: "og:url", content: url },
         { property: "og:type", content: "article" },
         { property: "og:site_name", content: "PlaySports" },
-        { property: "og:image", content: `${BASE}/og-default.png` },
+        { property: "og:image", content: `${BASE}/og/venue/${params.slug}.png` },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: title },
         { name: "twitter:description", content: description },
-        { name: "twitter:image", content: `${BASE}/og-default.png` },
+        { name: "twitter:image", content: `${BASE}/og/venue/${params.slug}.png` },
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: [
