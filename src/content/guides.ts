@@ -499,6 +499,79 @@ export const GUIDES: Guide[] = [
       <p>Follow the current NHL playoffs live on <a href="/nhl/scores">PlaySports NHL</a>.</p>
     `,
   },
+  {
+    slug: "fifa-world-cup-2026-recap",
+    title: "FIFA World Cup 2026 Recap — Spain Champions, Mbappé Golden Boot",
+    description:
+      "Spain beat Argentina 1–0 in the 2026 World Cup final. Full recap: semifinals, third-place match, Kylian Mbappé's 10-goal Golden Boot and the tournament in numbers.",
+    updated: "2026-11-30",
+    keyword: "fifa world cup 2026 recap",
+    faqs: [
+      {
+        q: "Who won the 2026 FIFA World Cup?",
+        a: "Spain won the 2026 FIFA World Cup, beating Argentina 1–0 in the final at MetLife Stadium on 19 July 2026. Ferran Torres scored the winner in extra time.",
+      },
+      {
+        q: "Who won the Golden Boot at the 2026 World Cup?",
+        a: "Kylian Mbappé won the Golden Boot with 10 goals for France, including one penalty. Lionel Messi was second with 8 goals.",
+      },
+      {
+        q: "Who finished third at the 2026 World Cup?",
+        a: "England finished third after beating France 6–4 in the third-place play-off.",
+      },
+      {
+        q: "How many goals were scored at the 2026 World Cup?",
+        a: "308 goals were scored in 104 matches, an average of 2.96 goals per match.",
+      },
+      {
+        q: "Where was the 2026 World Cup final played?",
+        a: "The final was played at MetLife Stadium in East Rutherford, New Jersey, on 19 July 2026.",
+      },
+    ],
+    html: `
+      <p><strong>Quick answer:</strong> Spain won the 2026 FIFA World Cup, beating Argentina 1–0 in the final. Kylian Mbappé won the Golden Boot with 10 goals, and England finished third.</p>
+
+      <h2>The final: Spain 1–0 Argentina</h2>
+      <p>Spain won their second World Cup title — 16 years after their first in 2010 — with a 1–0 extra-time win over Argentina at MetLife Stadium. Ferran Torres scored the only goal in the 106th minute, assisted by Nico Williams. Argentina, the 2022 champions, could not find an equaliser.</p>
+
+      <h2>Knockout results</h2>
+      <ul>
+        <li><strong>Semi-final:</strong> Spain 2–0 France</li>
+        <li><strong>Semi-final:</strong> Argentina 2–1 England</li>
+        <li><strong>Third-place play-off:</strong> England 6–4 France</li>
+        <li><strong>Final:</strong> Spain 1–0 Argentina (after extra time)</li>
+      </ul>
+
+      <h2>2026 Golden Boot</h2>
+      <ol>
+        <li><strong>Kylian Mbappé</strong> (France) — 10 goals (1 penalty)</li>
+        <li><strong>Lionel Messi</strong> (Argentina) — 8</li>
+        <li><strong>Erling Haaland</strong> (Norway) — 7</li>
+        <li><strong>Jude Bellingham</strong> (England) — 7</li>
+        <li><strong>Harry Kane</strong> (England) — 6 (2 penalties)</li>
+        <li><strong>Ousmane Dembélé</strong> (France) — 6</li>
+        <li><strong>Mikel Oyarzabal</strong> (Spain) — 5 (1 penalty)</li>
+      </ol>
+      <p>See the full <a href="/football/records/2026-tournament">2026 records and appearance leaderboard</a>.</p>
+
+      <h2>The tournament in numbers</h2>
+      <ul>
+        <li><strong>48 teams</strong>, the first expanded World Cup</li>
+        <li><strong>104 matches</strong> across the United States, Canada and Mexico</li>
+        <li><strong>308 goals</strong> — 2.96 per match</li>
+        <li><strong>16 host cities</strong>, from Vancouver to Mexico City</li>
+        <li><strong>283 cards</strong> — 268 yellow, 15 red</li>
+      </ul>
+
+      <h2>Hat-tricks and biggest win</h2>
+      <p>Four players scored a hat-trick: Lionel Messi (Argentina vs Algeria), Jonathan David (Canada vs Qatar), Ousmane Dembélé (France vs Norway) and Bukayo Saka (England vs France). The biggest win was Germany 7–1 Curaçao in the group stage.</p>
+
+      <h2>What changed in 2026</h2>
+      <p>The expanded 48-team format added a Round of 32, with the 12 group winners and runners-up joined by the eight best third-placed teams. The tournament ran from 11 June to 19 July 2026.</p>
+
+      <p>Explore the full <a href="/football/tournaments/2026">2026 World Cup archive</a>, the <a href="/football/teams/spain">Spain team profile</a> or <a href="/football/players/kylian-mbappe/world-cup-goals">Mbappé's World Cup goals</a>.</p>
+    `,
+  },
 ];
 
 export function getGuide(slug: string): Guide | null {

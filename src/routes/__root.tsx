@@ -20,6 +20,8 @@ import { Breadcrumbs } from "../components/nav/Breadcrumbs";
 import { SportNav } from "../components/sports/SportNav";
 import { AnalyticsLoader } from "../components/site/AnalyticsLoader";
 import { CookieConsent } from "../components/site/CookieConsent";
+import { InstallPrompt } from "../components/site/InstallPrompt";
+import { OfflineRibbon } from "../components/football/OfflineRibbon";
 import { SiteFooter } from "../components/site/SiteFooter";
 import { FootballLiveBadge } from "../components/football/FootballLiveBadge";
 
@@ -262,6 +264,7 @@ function RootComponent() {
       </a>
       <AdSenseLoader />
       <AnalyticsLoader />
+      <OfflineRibbon />
       {/* Site-wide top banner — shows on every route once AdSense is configured. */}
       <AdSlot slot="header" className="px-4" />
       {!sectionOwnsHeader && (
@@ -282,6 +285,7 @@ function RootComponent() {
       {/* Global "Live now" pill — WC 2026 live match one-tap access. */}
       <FootballLiveBadge />
       <CookieConsent />
+      <InstallPrompt />
       <Toaster position="bottom-right" theme="dark" richColors />
     </QueryClientProvider>
   );

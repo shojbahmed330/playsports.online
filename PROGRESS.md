@@ -186,3 +186,8 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 
 - Imported 1,039 player appearance rows (3,288 apps) from all 104 ESPN rosters.
 - Added the top-10 appearances card to the 2026 records page.
+
+## PWA + 2026 recap guide (2026-11-30)
+
+- Install prompt (beforeinstallprompt, 30-day dismissal) and global offline ribbon.
+- New evergreen guide /guides/fifa-world-cup-2026-recap; in sitemap-core and verified 200.

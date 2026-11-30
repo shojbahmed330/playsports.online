@@ -550,3 +550,10 @@
 - Generated src/data/wc_2026_appearances.json from all 104 ESPN match rosters: 1,039 players, 3,288 appearances, with starts and positions.
 - Added a server-rendered 'Most appearances · 2026' card to /football/records/2026-tournament (top 10, apps + starts).
 - Data includes substitutes and extra time; players are deduplicated by ESPN id.
+
+## PWA install prompt, offline ribbon + 2026 recap guide (2026-11-30)
+
+- Added a compact PWA install banner (only after eforeinstallprompt, 30-day dismissal, hidden in standalone mode and on admin/auth/premium/mine).
+- Wired the existing offline ribbon globally so every route shows the offline state when the network drops.
+- Added the evergreen guide /guides/fifa-world-cup-2026-recap: final, semifinals, third-place match, Golden Boot, tournament numbers, hat-tricks and internal links. Added to the guide index and sitemap-core.
+- Verified the recap page returns 200 with the expected title and is present in sitemap-core.xml.
