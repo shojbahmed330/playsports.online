@@ -9,6 +9,11 @@ import { getRecapLinkForMatch } from "@/lib/news.server";
 import { MatchRecapCard } from "@/components/news/MatchRecapCard";
 import { relatedMatches } from "@/lib/seo/related";
 import { EmptyState, ErrorState } from "@/components/ui/state";
+import {
+  groupTableForTeam,
+  matchNarrative,
+  tournamentContext,
+} from "@/lib/seo/football-enrichment";
 
 function formatDate(value?: string | null): string {
   if (!value) return "";
@@ -122,6 +127,9 @@ export const Route = createFileRoute("/football/matches/$slug")({
 function MatchSlugPage() {
   const { match: m, highlight, recap } = Route.useLoaderData();
   const ytId = highlight?.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/)?.[1];
+  const narrative = matchNarrative(m);
+  const context = tournamentContext(m.tournament_year);
+  const group = groupTableForTeam(m.home_team, m.tournament_year);
   return (
     <div className="container mx-auto px-4 py-6 pb-20 max-w-4xl">
       <nav className="text-xs text-muted-foreground mb-3" aria-label="Breadcrumb">
@@ -152,15 +160,7 @@ function MatchSlugPage() {
         {m.stadium ? ` · ${m.stadium}${m.city ? ", " + m.city : ""}` : ""}
       </p>
 
-      <p className="max-w-3xl text-sm leading-relaxed text-foreground/90 mb-4">
-        {m.home_team} and {m.away_team} met in the {m.round ?? "tournament"} at the{" "}
-        {m.tournament_year} FIFA World Cup
-        {m.stadium ? ` at ${m.stadium}${m.city ? ` in ${m.city}` : ""}` : ""}. The match finished{" "}
-        {m.home_score}–{m.away_score};{" "}
-        {m.home_score === m.away_score
-          ? "neither side could find a winner."
-          : `${m.home_score > m.away_score ? m.home_team : m.away_team} took the win.`}
-      </p>
+      <p className="max-w-3xl text-sm leading-relaxed text-foreground/90 mb-4">{narrative}</p>
 
       <div className="mb-6 flex flex-wrap gap-2 text-sm">
         <Link
@@ -257,6 +257,53 @@ function MatchSlugPage() {
           ))}
         </div>
       </section>
+
+      {context && (
+        <section className="mt-8">
+          <h2 className="text-xl font-semibold mb-3">Tournament context</h2>
+          <p className="text-sm text-muted-foreground">
+            Host: <strong>{context.host}</strong> · Champion: <strong>{context.champion}</strong> ·
+            Top scorer: <strong>{context.topScorer}</strong> ({context.topScorerGoals} goals) ·{" "}
+            {context.teams} teams, {context.matches} matches, {context.totalGoals} goals.
+          </p>
+        </section>
+      )}
+
+      {group && (
+        <section className="mt-8">
+          <h2 className="text-xl font-semibold mb-3">{group.label} table</h2>
+          <div className="overflow-x-auto rounded-xl border border-border">
+            <table className="w-full text-sm">
+              <thead className="bg-muted/50 text-xs uppercase tracking-wide text-muted-foreground">
+                <tr>
+                  <th scope="col" className="px-3 py-2 text-left">Team</th>
+                  <th scope="col" className="px-2 py-2 text-right">P</th>
+                  <th scope="col" className="px-2 py-2 text-right">W</th>
+                  <th scope="col" className="px-2 py-2 text-right">D</th>
+                  <th scope="col" className="px-2 py-2 text-right">L</th>
+                  <th scope="col" className="px-2 py-2 text-right">GF</th>
+                  <th scope="col" className="px-2 py-2 text-right">GA</th>
+                  <th scope="col" className="px-2 py-2 text-right">Pts</th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.rows.map((r) => (
+                  <tr key={r.team} className="border-t border-border">
+                    <td className="px-3 py-2">{r.team}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.played}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.won}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.drawn}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.lost}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.gf}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.ga}</td>
+                    <td className="px-2 py-2 text-right font-bold tabular-nums">{r.points}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
     </div>
   );
 }

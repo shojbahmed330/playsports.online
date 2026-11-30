@@ -13,6 +13,12 @@ import { AdSlot } from "@/components/ads/AdSlot";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { relatedCampaigns } from "@/lib/seo/related";
+import {
+  campaignNarrative,
+  groupTableForTeam,
+  teamCardSummary,
+  tournamentContext,
+} from "@/lib/seo/football-enrichment";
 
 function formatDate(iso: string): string {
   const d = new Date(`${iso}T00:00:00Z`);
@@ -154,6 +160,10 @@ function CampaignPage() {
   const otherYears = listCampaignSlugs()
     .filter((x) => x.team === c.team && x.year !== c.year)
     .slice(0, 12);
+  const narrative = campaignNarrative(c);
+  const group = groupTableForTeam(c.team, c.year);
+  const context = tournamentContext(c.year);
+  const cards = teamCardSummary(c.team, c.year);
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-6 pb-20">
@@ -173,10 +183,11 @@ function CampaignPage() {
       <h1 className="mb-2 text-2xl font-bold md:text-3xl">
         {c.team} at the {c.year} FIFA World Cup
       </h1>
-      <p className="mb-6 text-muted-foreground" data-speakable>
+      <p className="mb-3 text-muted-foreground" data-speakable>
         {c.finalPosition ? `Finished as ${c.finalPosition}. ` : ""}Record {c.wins}W–{c.draws}D–
         {c.losses}L across {c.matches.length} matches ({c.goalsFor} for, {c.goalsAgainst} against).
       </p>
+      <p className="mb-6 max-w-3xl text-sm leading-relaxed">{narrative}</p>
 
       <div className="mb-6 grid grid-cols-3 gap-3">
         <StatCard label="Wins" value={c.wins} />
@@ -242,6 +253,78 @@ function CampaignPage() {
           </div>
         )}
       </section>
+
+      {group && (
+        <section className="mb-8">
+          <h2 className="mb-3 text-lg font-semibold">{group.label} table</h2>
+          <div className="overflow-x-auto rounded-2xl border border-border">
+            <table className="w-full text-sm">
+              <caption className="sr-only">
+                {group.label} standings at the {c.year} FIFA World Cup
+              </caption>
+              <thead className="bg-muted/50 text-xs uppercase tracking-wide text-muted-foreground">
+                <tr>
+                  <th scope="col" className="px-3 py-2 text-left">Team</th>
+                  <th scope="col" className="px-2 py-2 text-right">P</th>
+                  <th scope="col" className="px-2 py-2 text-right">W</th>
+                  <th scope="col" className="px-2 py-2 text-right">D</th>
+                  <th scope="col" className="px-2 py-2 text-right">L</th>
+                  <th scope="col" className="px-2 py-2 text-right">GF</th>
+                  <th scope="col" className="px-2 py-2 text-right">GA</th>
+                  <th scope="col" className="px-2 py-2 text-right">GD</th>
+                  <th scope="col" className="px-2 py-2 text-right">Pts</th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.rows.map((r) => (
+                  <tr
+                    key={r.team}
+                    className={`border-t border-border ${r.team === c.team ? "bg-gold/10 font-semibold" : ""}`}
+                  >
+                    <td className="px-3 py-2">{r.team}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.played}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.won}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.drawn}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.lost}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.gf}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.ga}</td>
+                    <td className="px-2 py-2 text-right tabular-nums">{r.gd > 0 ? `+${r.gd}` : r.gd}</td>
+                    <td className="px-2 py-2 text-right font-bold tabular-nums">{r.points}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs text-muted-foreground">
+            Points use the {c.year >= 1994 ? "3" : "2"}-points-for-a-win rule of the era.
+          </p>
+        </section>
+      )}
+
+      {context && (
+        <section className="mb-8">
+          <h2 className="mb-3 text-lg font-semibold">Tournament context</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {[
+              { label: "Host", value: context.host },
+              { label: "Champion", value: context.champion },
+              { label: "Top scorer", value: `${context.topScorer} (${context.topScorerGoals})` },
+              { label: "Goals", value: String(context.totalGoals) },
+            ].map((x) => (
+              <div key={x.label} className="rounded-xl border border-border bg-card/60 px-4 py-3">
+                <div className="text-[10px] uppercase tracking-widest text-muted-foreground">
+                  {x.label}
+                </div>
+                <div className="mt-1 text-sm font-bold">{x.value}</div>
+              </div>
+            ))}
+          </div>
+          <p className="mt-3 text-sm text-muted-foreground">
+            {context.teams} teams played {context.matches} matches. {c.team} collected{" "}
+            {cards.total} card{cards.total === 1 ? "" : "s"} ({cards.yellow} yellow, {cards.red} red).
+          </p>
+        </section>
+      )}
 
       {c.topScorers.length > 0 && (
         <section className="mb-8">

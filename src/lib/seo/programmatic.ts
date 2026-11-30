@@ -21,9 +21,9 @@ export function slugify(s: string): string {
     .replace(/(^-|-$)/g, "");
 }
 
-type Goal = { pid: string; name: string; team: string; pteam?: string; year: number; og?: boolean; pen?: boolean; pos?: string };
-type Card = { pid?: string; name: string; team: string; year: number; type?: string };
-type Match = { home_team: string; away_team: string; home_score: number; away_score: number; match_date?: string; tournament_year: number; round?: string; stadium?: string; city?: string };
+export type Goal = { pid: string; name: string; team: string; pteam?: string; year: number; og?: boolean; pen?: boolean; pos?: string };
+export type Card = { pid?: string; name: string; team: string; year: number; type?: string };
+export type Match = { home_team: string; away_team: string; home_score: number; away_score: number; match_date?: string; tournament_year: number; round?: string; stadium?: string; city?: string };
 
 const GOALS = [...(goalsData as Goal[]), ...(goals2026 as Goal[])];
 const CARDS = [...(cardsData as Card[]), ...(cards2026 as Card[])];
@@ -92,6 +92,45 @@ export function listPlayers(): PlayerRow[] {
 
 export function findPlayer(sport: string, slug: string): PlayerRow | null {
   return listPlayers().find((p) => p.sport === sport && p.slug === slug) ?? null;
+}
+
+export function tournamentMatches(year: number): Match[] {
+  return GROUPS[String(year)] ?? [];
+}
+
+export function teamYearMatches(team: string, year: number): Match[] {
+  return tournamentMatches(year).filter(
+    (m) => m.home_team === team || m.away_team === team,
+  );
+}
+
+export function teamYearGoals(team: string, year: number): Goal[] {
+  return GOALS.filter((g) => g.team === team && g.year === year);
+}
+
+export function teamYearCards(team: string, year: number): Card[] {
+  return CARDS.filter((c) => c.team === team && c.year === year);
+}
+
+export function playerGoals(name: string, year?: number): Goal[] {
+  return GOALS.filter((g) => g.name === name && (year === undefined || g.year === year));
+}
+
+export function playerCards(name: string, year?: number): Card[] {
+  return CARDS.filter((c) => c.name === name && (year === undefined || c.year === year));
+}
+
+export function yearTopScorers(year: number, limit = 5): Array<{ name: string; team: string; goals: number }> {
+  const map = new Map<string, { name: string; team: string; goals: number }>();
+  for (const g of GOALS) {
+    if (g.year !== year || g.og) continue;
+    const cur = map.get(g.name) ?? { name: g.name, team: g.team, goals: 0 };
+    cur.goals++;
+    map.set(g.name, cur);
+  }
+  return Array.from(map.values())
+    .sort((a, b) => b.goals - a.goals || a.name.localeCompare(b.name))
+    .slice(0, limit);
 }
 
 export function playerStats(name: string) {

@@ -2,7 +2,7 @@ import { errorMessage } from "@/lib/error-message";
 import { evergreenHeaders } from "@/lib/seo/cache-headers";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { useMemo } from "react";
-import { findPlayer, playerStats, listPlayers, slugify } from "@/lib/seo/programmatic";
+import { findPlayer, playerStats, listPlayers, slugify, teamYearMatches } from "@/lib/seo/programmatic";
 import { getPlayerStatHistory } from "@/lib/seo/leaderboards";
 import { canonical } from "@/lib/seo/canonical";
 import { breadcrumbList, athlete, faqPage, ldScript } from "@/lib/seo/jsonld";
@@ -17,6 +17,7 @@ import { Trophy, Target, Flag, ShieldAlert, Goal as GoalIcon } from "lucide-reac
 import { useMergedGoals } from "@/lib/use-merged-goals";
 import { useMergedCards } from "@/lib/use-merged-cards";
 import { EmptyState, ErrorState } from "@/components/ui/state";
+import { playerGoalBreakdown, teammateScorers } from "@/lib/seo/football-enrichment";
 
 export const Route = createFileRoute("/football/players/$slug/")({
   headers: evergreenHeaders,
@@ -160,6 +161,27 @@ function FootballPlayerPage() {
     };
     return { stats: nextStats, hist: { name: player.name, team: player.team, rows, totals } };
   }, [ALL_GOALS, ALL_CARDS, player, loaderStats, loaderHist]);
+  const breakdown = playerGoalBreakdown(player.name);
+  const teammates = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const year of stats.years) {
+      for (const s of teammateScorers(player.team, year, player.name)) {
+        map.set(s.name, (map.get(s.name) ?? 0) + s.goals);
+      }
+    }
+    return Array.from(map.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 8)
+      .map(([name, goals]) => ({ name, goals }));
+  }, [player.name, player.team, stats.years]);
+  const teamMatches = useMemo(
+    () =>
+      stats.years
+        .flatMap((year) => teamYearMatches(player.team, year))
+        .sort((a, b) => (a.match_date ?? "").localeCompare(b.match_date ?? ""))
+        .slice(-8),
+    [player.team, stats.years],
+  );
   const related = listPlayers()
     .filter((p) => p.team === player.team && p.slug !== player.slug)
     .slice(0, 12);
@@ -383,6 +405,71 @@ function FootballPlayerPage() {
             {has2026 ? ` Also featured at the 2026 FIFA World Cup.` : ""}
           </p>
         </section>
+
+        <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+          <h2 className="text-lg sm:text-xl font-bold mb-3">Scoring profile</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {[
+              { label: "Open play", value: breakdown.openPlay },
+              { label: "Penalties", value: breakdown.penalties },
+              { label: "Own goals", value: breakdown.ownGoals },
+              { label: "Cards", value: breakdown.cards },
+            ].map((x) => (
+              <div key={x.label} className="rounded-xl bg-background/60 px-3 py-2 ring-1 ring-border">
+                <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-bold">
+                  {x.label}
+                </div>
+                <div className="text-lg font-black tabular-nums">{x.value}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {teammates.length > 0 && (
+          <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <h2 className="text-lg sm:text-xl font-bold mb-3">
+              Teammates who also scored
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {teammates.map((t) => (
+                <Link
+                  key={t.name}
+                  to="/football/players/$slug"
+                  params={{ slug: slugify(t.name) }}
+                  className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs font-medium hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {t.name} · {t.goals}
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {teamMatches.length > 0 && (
+          <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <h2 className="text-lg sm:text-xl font-bold mb-3">
+              {player.team} results at those World Cups
+            </h2>
+            <ul className="divide-y divide-border">
+              {teamMatches.map((m, i) => {
+                const isHome = m.home_team === player.team;
+                const my = isHome ? m.home_score : m.away_score;
+                const op = isHome ? m.away_score : m.home_score;
+                const opp = isHome ? m.away_team : m.home_team;
+                return (
+                  <li key={`${m.tournament_year}-${i}`} className="flex items-center justify-between gap-3 py-2 text-sm">
+                    <span className="min-w-0 truncate text-muted-foreground">
+                      {m.tournament_year} · {m.round ?? "World Cup"} · {opp}
+                    </span>
+                    <span className="shrink-0 font-mono font-bold tabular-nums">
+                      {my}–{op}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
 
         <AdSlot slot="in_content" />
 

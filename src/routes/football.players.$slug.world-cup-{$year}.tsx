@@ -1,6 +1,6 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { evergreenHeaders } from "@/lib/seo/cache-headers";
-import { findPlayerYear, playerYearStats, slugify } from "@/lib/seo/programmatic";
+import { findPlayerYear, playerYearStats, slugify, teamYearMatches } from "@/lib/seo/programmatic";
 import { getTournament } from "@/data/wc_tournaments";
 import { canonical } from "@/lib/seo/canonical";
 import { athlete, breadcrumbList, faqPage, ldScript } from "@/lib/seo/jsonld";
@@ -11,6 +11,11 @@ import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import { relatedForFootballPlayer } from "@/lib/seo/related";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
+import {
+  playerYearNarrative,
+  teammateScorers,
+  tournamentTopScorers,
+} from "@/lib/seo/football-enrichment";
 
 // The URL segment /world-cup-{param} collides with two conceptually
 // different pages:
@@ -333,6 +338,10 @@ function YearView() {
   const data = Route.useLoaderData();
   if (data.kind !== "year") return null;
   const { player, stats, t, isTopScorer } = data;
+  const narrative = playerYearNarrative(player.playerName, player.team, player.year, stats);
+  const mates = teammateScorers(player.team, player.year, player.playerName);
+  const topScorers = tournamentTopScorers(player.year, 5);
+  const teamMatches = teamYearMatches(player.team, player.year);
   return (
     <div className="min-h-screen bg-background pb-24">
       <header className="bg-gradient-to-br from-amber-600 via-orange-600 to-rose-600 py-10 px-4">
@@ -393,6 +402,66 @@ function YearView() {
           <Stat label="Cards" value={stats.cards} />
         </section>
 
+        <p className="max-w-3xl text-sm leading-relaxed text-foreground/90">{narrative}</p>
+
+        {teamMatches.length > 0 && (
+          <section className="rounded-2xl border border-border bg-card/40 p-5">
+            <h2 className="text-xl font-bold mb-2">{player.team} at {player.year}</h2>
+            <ul className="divide-y divide-border text-sm">
+              {teamMatches.map((m, i) => {
+                const isHome = m.home_team === player.team;
+                const my = isHome ? m.home_score : m.away_score;
+                const op = isHome ? m.away_score : m.home_score;
+                const opp = isHome ? m.away_team : m.home_team;
+                return (
+                  <li key={`${m.match_date ?? "match"}-${i}`} className="flex items-center justify-between gap-3 py-2">
+                    <span className="min-w-0 truncate text-muted-foreground">
+                      {m.round ?? "World Cup"} · {opp}
+                    </span>
+                    <span className="shrink-0 font-mono font-bold tabular-nums">
+                      {my}–{op}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+
+        {mates.length > 0 && (
+          <section className="rounded-2xl border border-border bg-card/40 p-5">
+            <h2 className="text-xl font-bold mb-2">Other {player.team} scorers in {player.year}</h2>
+            <div className="flex flex-wrap gap-2">
+              {mates.map((m) => (
+                <Link
+                  key={m.name}
+                  to="/football/players/$slug"
+                  params={{ slug: slugify(m.name) }}
+                  className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs font-medium hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {m.name} · {m.goals}
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {topScorers.length > 0 && (
+          <section className="rounded-2xl border border-border bg-card/40 p-5">
+            <h2 className="text-xl font-bold mb-2">{player.year} top scorers</h2>
+            <ol className="space-y-1 text-sm">
+              {topScorers.map((s, i) => (
+                <li key={s.name} className="flex items-center justify-between gap-3">
+                  <span className="min-w-0 truncate">
+                    {i + 1}. {s.name} <span className="text-muted-foreground">({s.team})</span>
+                  </span>
+                  <span className="shrink-0 font-mono font-bold tabular-nums">{s.goals}</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
         {t && (
           <section className="rounded-2xl border border-border bg-card/40 p-5">
             <h2 className="text-xl font-bold mb-2">{t.year} Tournament Context</h2>
@@ -409,11 +478,11 @@ function YearView() {
                 → Full {player.year} tournament page
               </Link>
               <Link
-                to="/football/countries/$slug/world-cup-{$year}"
-                params={{ slug: slugify(player.team), year: String(player.year) }}
+                to="/football/campaigns/$slug"
+                params={{ slug: `${slugify(player.team)}-world-cup-${player.year}` }}
                 className="inline-flex min-h-11 items-center text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
-                → {player.team} at {player.year} World Cup
+                → {player.team} campaign at {player.year}
               </Link>
               <Link
                 to="/football/players/$slug"
