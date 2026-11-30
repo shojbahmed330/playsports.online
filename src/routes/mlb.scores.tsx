@@ -75,6 +75,15 @@ function ScoresPage() {
 
   return (
     <div className="space-y-4">
+      <header className="space-y-2">
+        <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          MLB Scores &amp; Schedule
+        </h2>
+        <p className="max-w-3xl text-sm text-muted-foreground">
+          Live MLB scores, final results and upcoming games by date. Pick a date to see every
+          matchup, then jump to standings, teams or the playoff race.
+        </p>
+      </header>
       <DateScrubber selected={day} onChange={setDay} />
       <div className="flex flex-wrap items-center gap-2">
         <Chip

@@ -145,12 +145,46 @@ function MatchSlugPage() {
       <h1 className="text-2xl md:text-3xl font-bold mb-2">
         {m.home_team} {m.home_score}–{m.away_score} {m.away_team}
       </h1>
-      <p className="text-muted-foreground mb-6" data-speakable>
+      <p className="text-muted-foreground mb-3" data-speakable>
         FIFA World Cup {m.tournament_year}
         {m.round ? ` · ${m.round}` : ""}
         {m.match_date ? ` · ${formatDate(m.match_date)}` : ""}
         {m.stadium ? ` · ${m.stadium}${m.city ? ", " + m.city : ""}` : ""}
       </p>
+
+      <p className="max-w-3xl text-sm leading-relaxed text-foreground/90 mb-4">
+        {m.home_team} and {m.away_team} met in the {m.round ?? "tournament"} at the{" "}
+        {m.tournament_year} FIFA World Cup
+        {m.stadium ? ` at ${m.stadium}${m.city ? ` in ${m.city}` : ""}` : ""}. The match finished{" "}
+        {m.home_score}–{m.away_score};{" "}
+        {m.home_score === m.away_score
+          ? "neither side could find a winner."
+          : `${m.home_score > m.away_score ? m.home_team : m.away_team} took the win.`}
+      </p>
+
+      <div className="mb-6 flex flex-wrap gap-2 text-sm">
+        <Link
+          to="/football/campaigns/$slug"
+          params={{ slug: `${slugify(m.home_team)}-world-cup-${m.tournament_year}` }}
+          className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          {m.home_team} campaign
+        </Link>
+        <Link
+          to="/football/campaigns/$slug"
+          params={{ slug: `${slugify(m.away_team)}-world-cup-${m.tournament_year}` }}
+          className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          {m.away_team} campaign
+        </Link>
+        <Link
+          to="/football/tournaments/$year"
+          params={{ year: String(m.tournament_year) }}
+          className="inline-flex min-h-11 items-center rounded-full bg-muted px-3 text-xs font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          World Cup {m.tournament_year}
+        </Link>
+      </div>
 
       <div className="grid grid-cols-2 gap-3 mb-6">
         <TeamCard team={m.home_team} score={m.home_score} />

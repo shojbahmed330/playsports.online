@@ -118,6 +118,9 @@ export const Route = createFileRoute("/cricket/team-history/$slug")({
 function CricketTeamHistoryPage() {
   const { h } = Route.useLoaderData();
   const team = getCricketTeamBySlug(h.slug);
+  const finals = h.championships.length + h.runnerUps.length;
+  const latestRunnerUp = [...h.runnerUps].sort((a, b) => b.year - a.year)[0];
+  const winRate = finals ? Math.round((h.championships.length / finals) * 100) : null;
   return (
     <div className="min-h-screen">
       <SportNav />
@@ -142,6 +145,25 @@ function CricketTeamHistoryPage() {
               → {team.name} squad & fixtures
             </Link>
           ) : null}
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-foreground/90">
+            {h.name} have won {h.championships.length} major title
+            {h.championships.length === 1 ? "" : "s"} and finished as runner-up{" "}
+            {h.runnerUps.length} time{h.runnerUps.length === 1 ? "" : "s"} across{" "}
+            {h.appearances} tracked tournament appearance
+            {h.appearances === 1 ? "" : "s"}.
+            {finals > 0 && h.championships.length === 0
+              ? ` They have reached ${finals} major final${finals === 1 ? "" : "s"} but are still chasing a first tracked title.`
+              : ""}
+            {latestRunnerUp
+              ? ` Their most recent final was ${latestRunnerUp.seasonLabel}, where they lost to ${latestRunnerUp.champion}${latestRunnerUp.result ? ` (${latestRunnerUp.result})` : ""}.`
+              : ""}
+          </p>
+          <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <Stat label="Finals" value={finals} />
+            <Stat label="Titles" value={h.championships.length} />
+            <Stat label="Runner-up" value={h.runnerUps.length} />
+            <Stat label="Win rate" value={winRate === null ? "—" : `${winRate}%`} />
+          </div>
         </header>
 
         {h.championships.length > 0 && (
@@ -200,6 +222,17 @@ function CricketTeamHistoryPage() {
         </div>
         <RelatedLinks title="Explore more cricket teams" links={relatedForCricketTeam(h.slug)} />
       </main>
+    </div>
+  );
+}
+
+function Stat({ label, value }: { label: string; value: number | string }) {
+  return (
+    <div className="rounded-xl bg-background/60 px-3 py-2 ring-1 ring-border">
+      <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-bold">
+        {label}
+      </div>
+      <div className="text-lg font-black tabular-nums text-foreground">{value}</div>
     </div>
   );
 }
