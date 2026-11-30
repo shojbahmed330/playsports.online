@@ -3,17 +3,15 @@ import { useAdSenseSettings } from "@/lib/site-settings";
 import { useConsent } from "@/lib/consent";
 
 /**
- * Injects the Google AdSense loader script (pagead) once when AdSense is
- * enabled in site_settings AND the user has consented to advertising
- * (or hasn't decided yet — Google's own non-personalized fallback applies).
+ * Injects the Google AdSense loader script once when AdSense is enabled in
+ * site_settings AND the user has explicitly consented to advertising.
+ * No ad script is loaded before consent, and a rejection keeps it off.
  */
 export function AdSenseLoader() {
   const { data } = useAdSenseSettings();
   const { choice } = useConsent();
   const configured = data?.enabled && /^ca-pub-\d+$/.test(data?.client ?? "");
-  // Block ads outright only when the user explicitly rejected advertising.
-  const blocked = choice.decided && !choice.advertising;
-  const enabled = configured && !blocked;
+  const enabled = configured && choice.decided && choice.advertising;
 
   useEffect(() => {
     if (typeof window === "undefined") return;
