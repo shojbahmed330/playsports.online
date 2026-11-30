@@ -104,6 +104,9 @@ export const Route = createFileRoute("/football/players/$slug/world-cup-{$year}"
       meta: [
         { title },
         { name: "description", content: desc },
+        // One-goal tournament pages are intentionally kept for readers but
+        // kept out of the index; the main player page carries the same data.
+        ...(stats.goals < 2 ? [{ name: "robots", content: "noindex,follow" }] : []),
         { property: "og:title", content: title },
         { property: "og:description", content: desc },
         { property: "og:url", content: canonical(path) },

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
-import { listTeams, listPlayers, listH2H, listArchives, listCountryYears, listPlayerYears } from "@/lib/seo/programmatic";
+import { listTeams, listPlayers, listH2H, listArchives, listCountryYears, listPlayerYears, playerYearStats } from "@/lib/seo/programmatic";
 import { COMPETITIONS } from "@/lib/competitions";
 import { COMPETITION_EDITIONS } from "@/data/competition-editions";
 import { WC_TOURNAMENTS } from "@/data/wc_tournaments";
@@ -310,11 +310,13 @@ function footballPlayerSitemapEntries(): SitemapEntry[] {
       changefreq: "monthly" as const,
       priority: "0.6",
     })),
-    ...listPlayerYears().map((py) => ({
-      path: `/football/players/${py.playerSlug}/world-cup-${py.year}`,
-      changefreq: "yearly" as const,
-      priority: "0.55",
-    })),
+    ...listPlayerYears()
+      .filter((py) => playerYearStats(py.playerName, py.year).goals >= 2)
+      .map((py) => ({
+        path: `/football/players/${py.playerSlug}/world-cup-${py.year}`,
+        changefreq: "yearly" as const,
+        priority: "0.55",
+      })),
   ];
 }
 
