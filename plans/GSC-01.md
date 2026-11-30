@@ -16,6 +16,14 @@
 > - `/sitemap-index.xml` এখন **301 → `/sitemap.xml`**।
 > - ৪xx validation GSC-তে **Started** (143 pending)।
 > - `/cricket/teams/pakistan`, `/mlb/players`, `/players` — **Request Indexing** করা হয়েছে।
+>
+> **পরের ব্যাচ (১ Dec ২০২৬):**
+> - Country-year → campaign **301** deployed; ৫৪৯টি duplicate URL consolidate হয়েছে।
+> - Sitemap এখন **218 children**, country-year entry **0**।
+> - ৮টি 404-এর সবগুলো relevant page-এ **301**; GSC-তে 404 validation **Started**।
+> - Team-history index ও missing team-history → team directory/team page **301**।
+> - Legacy ID route-এর unknown ID → team directory **301** (soft 404 বন্ধ)।
+> - বাকি soft 404: `/cricket/team-history/new-zealand`, `/football/matches/croatia-vs-belgium-2022-12-01`, `/nhl/scores` — content enrichment দরকার।
 
 ---
 
