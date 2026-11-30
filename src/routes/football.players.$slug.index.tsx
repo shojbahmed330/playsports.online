@@ -12,6 +12,7 @@ import { FaqSection } from "@/components/seo/FaqSection";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import { relatedForFootballPlayer } from "@/lib/seo/related";
 import { flagOf } from "@/lib/flags";
+import { ShareButton } from "@/components/football/ShareButton";
 import { Trophy, Target, Flag, ShieldAlert, Goal as GoalIcon } from "lucide-react";
 import { useMergedGoals } from "@/lib/use-merged-goals";
 import { useMergedCards } from "@/lib/use-merged-cards";

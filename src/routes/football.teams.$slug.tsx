@@ -10,6 +10,7 @@ import { FaqSection } from "@/components/seo/FaqSection";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import { relatedForFootballTeam } from "@/lib/seo/related";
 import { flagOf } from "@/lib/flags";
+import { ShareButton } from "@/components/football/ShareButton";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 
 function formatMatchDate(value?: string): string {
@@ -269,6 +270,7 @@ function FootballTeamPage() {
                 <span className="tabular-nums">{stats.years.length}</span> tournaments ·{" "}
                 <span className="tabular-nums">{winPct}%</span> win rate
               </p>
+              <div className="mt-2"><ShareButton title={`${team.name} World Cup record`} url={`/football/teams/${team.slug}`} /></div>
             </div>
           </div>
 

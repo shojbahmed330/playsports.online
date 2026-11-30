@@ -179,3 +179,5 @@ Updated: 2026-11-28 (session 2 — redesign pass + production deploy)
 
 - Dynamic 1200x630 PNG OG cards via resvg-wasm + Inter; page-specific meta on player/team/comp/archive/match/venue pages.
 - Verified Mbappé/Spain/World Cup cards; fallback to og-default.png on failure.
+
+- Added share buttons to player, team and news pages (native share + clipboard fallback).

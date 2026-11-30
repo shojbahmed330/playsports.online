@@ -8,6 +8,7 @@ import { pickRelatedNews, recapMatchPath } from "@/lib/news-feed";
 import { formatNewsDate } from "@/lib/news-date";
 import { markdownToHtml } from "@/lib/markdown-lite";
 import { articlePage, breadcrumbList, ldScript } from "@/lib/seo/jsonld";
+import { ShareButton } from "@/components/football/ShareButton";
 import { EmptyState, ErrorState } from "@/components/ui/state";
 import { errorMessage } from "@/lib/error-message";
 
@@ -151,6 +152,9 @@ function NewsArticlePage() {
               {article.headline}
             </h1>
             <p className="text-base text-muted-foreground leading-relaxed">{article.summary}</p>
+            <div className="flex items-center gap-2">
+              <ShareButton title={article.headline} url={`/news/${article.slug}`} />
+            </div>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
               <span>
                 {article.homeTeam}

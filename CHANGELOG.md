@@ -539,3 +539,8 @@
 - Player, team, H2H, archive, match, competition and venue pages now emit page-specific 1200x630 PNG og:image and 	witter:image; campaign and player-year pages use the same card. JSON-LD's default event image is PNG too.
 - The resvg wasm (2.4 MB) is served from /og/resvg.wasm with immutable caching; only social/crawler requests fetch it. If rendering fails, the route redirects to og-default.png.
 - Verified live: Mbappé player card, Spain team card, World Cup competition card; meta tags point at the PNG endpoints.
+
+## Share buttons on player/team/news pages (2026-11-30)
+
+- Player, team and news pages now expose the native share sheet (with clipboard fallback) using the same component as match pages; combined with the new per-page PNG OG cards, shared links preview correctly.
+- ShareButton is now a proper type=button control with a neutral accessible title.
