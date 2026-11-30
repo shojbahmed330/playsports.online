@@ -101,6 +101,9 @@ export const Route = createFileRoute("/nba/players/$slug")({
 function PlayerSlugPage() {
   const { player } = Route.useLoaderData();
   const sorted = [...player.honors].sort((a, b) => b.year - a.year);
+  const narrative = buildNarrative(player);
+  const years = sorted.map((h) => h.year).filter((y): y is number => typeof y === "number");
+  const teams = new Set(sorted.map((h) => h.team).filter(Boolean));
   return (
     <div className="space-y-6 pb-16">
       <header className="rounded-2xl ring-1 ring-border p-6 relative overflow-hidden bg-gradient-to-br from-[#17408b] to-[#f58426]">
@@ -113,6 +116,21 @@ function PlayerSlugPage() {
           <p className="text-sm text-white/85 mt-1">{player.honors.length}× NBA Finals MVP</p>
         </div>
       </header>
+
+      <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">{narrative}</p>
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {[
+          { label: "Finals MVPs", value: player.honors.length },
+          { label: "First year", value: years.length ? Math.min(...years) : "—" },
+          { label: "Last year", value: years.length ? Math.max(...years) : "—" },
+          { label: "Teams", value: teams.size },
+        ].map((x) => (
+          <div key={x.label} className="rounded-xl border border-border bg-card px-4 py-3">
+            <div className="text-[10px] uppercase tracking-widest text-muted-foreground">{x.label}</div>
+            <div className="mt-1 text-2xl font-black tabular-nums">{x.value}</div>
+          </div>
+        ))}
+      </div>
 
       <section className="rounded-2xl bg-card ring-1 ring-border p-4">
         <h2 className="text-sm font-bold text-foreground mb-3">Finals MVP</h2>
@@ -150,6 +168,30 @@ function PlayerSlugPage() {
       />
     </div>
   );
+}
+
+function buildNarrative(
+  p: NonNullable<ReturnType<typeof getNbaPlayerBySlug>>,
+): string {
+  const count = p.honors.length;
+  if (!count) return `${p.name} does not have an NBA Finals MVP award on record.`;
+  const years = p.honors
+    .map((h) => h.year)
+    .filter((y): y is number => typeof y === "number")
+    .sort((a, b) => a - b);
+  const teams = Array.from(new Set(p.honors.map((h) => h.team).filter(Boolean)));
+  const parts = [
+    `${p.name} won the NBA Finals MVP ${count} time${count === 1 ? "" : "s"}${years.length ? ` between ${years[0]} and ${years[years.length - 1]}` : ""}.`,
+  ];
+  if (teams.length) {
+    parts.push(
+      `The award${count === 1 ? "" : "s"} came with the ${teams.join(", ")}.`,
+    );
+  }
+  parts.push(
+    `Each Finals MVP links to the full championship series recap for that season.`,
+  );
+  return parts.join(" ");
 }
 
 function TeamPill({ teamName }: { teamName: string }) {

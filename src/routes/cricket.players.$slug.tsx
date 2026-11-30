@@ -245,6 +245,13 @@ function CricketPlayerProfile() {
   const related = listCricketPlayers()
     .filter((p) => p.slug !== player.slug && (!player.country || p.country === player.country))
     .slice(0, 8);
+  const categories = new Set(player.records.map((r) => r.category)).size;
+  const narrative = player.records.length
+    ? `${player.name}${player.country ? ` of ${player.country}` : ""} appears in the PlaySports cricket records archive across ${player.records.length} entr${player.records.length === 1 ? "y" : "ies"}. Their headline records include ${player.records
+        .slice(0, 3)
+        .map((r) => `${r.category} (${r.value})`)
+        .join(", ")}.`
+    : `${player.name}${player.country ? ` of ${player.country}` : ""} is in the cricket player registry; career records are still being compiled.`;
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -288,6 +295,20 @@ function CricketPlayerProfile() {
             )}
           </div>
         </header>
+
+        <p className="mb-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">{narrative}</p>
+        <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {[
+            { label: "Records", value: player.records.length },
+            { label: "Categories", value: categories },
+            { label: "Country", value: player.country ?? "—" },
+          ].map((x) => (
+            <div key={x.label} className="rounded-xl border border-border bg-card px-4 py-3">
+              <div className="text-[10px] uppercase tracking-widest text-muted-foreground">{x.label}</div>
+              <div className="mt-1 text-lg font-black">{x.value}</div>
+            </div>
+          ))}
+        </div>
 
         <section className="mb-10">
           <h2 className="text-lg font-semibold mb-3">Career records ({player.records.length})</h2>

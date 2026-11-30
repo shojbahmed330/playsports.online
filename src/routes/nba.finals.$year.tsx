@@ -129,6 +129,7 @@ function FinalsPage() {
   const related = listNbaFinals()
     .filter((w) => w.champion === edition.champion && w.year !== year)
     .slice(0, 6);
+  const titles = listNbaFinals().filter((w) => w.champion === edition.champion).length;
 
   return (
     <div className="space-y-6 pb-16">
@@ -148,6 +149,14 @@ function FinalsPage() {
           </p>
         </div>
       </header>
+
+      <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
+        The {edition.year} NBA Finals ended with the {edition.champion} defeating the{" "}
+        {edition.runnerUp} {edition.result}. {edition.fmvp} was named Finals MVP. It is one of{" "}
+        {titles} {edition.champion} championship{titles === 1 ? "" : "s"} in the PlaySports
+        archive, alongside {related.length} other title{related.length === 1 ? "" : "s"} linked
+        below.
+      </p>
 
       <section className="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <Stat label="Champion" value={edition.champion} />

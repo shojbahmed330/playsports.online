@@ -101,6 +101,45 @@ function buildHeadline(p: NonNullable<ReturnType<typeof getMlbPlayerBySlug>>): s
   return bits.join(" · ") || "MLB career highlights";
 }
 
+function buildNarrative(p: NonNullable<ReturnType<typeof getMlbPlayerBySlug>>): string {
+  const mvps = p.honors.filter((h) => h.kind === "MVP");
+  const cy = p.honors.filter((h) => h.kind === "Cy Young");
+  const roy = p.honors.filter((h) => h.kind === "Rookie of the Year");
+  const ws = p.honors.filter((h) => h.kind === "World Series MVP");
+  const atl = p.honors.filter((h) => h.kind === "All-Time Leader");
+  const bits: string[] = [];
+  if (mvps.length) bits.push(`${mvps.length} MVP`);
+  if (cy.length) bits.push(`${cy.length} Cy Young`);
+  if (roy.length) bits.push(`${roy.length} Rookie of the Year`);
+  if (ws.length) bits.push(`${ws.length} World Series MVP`);
+  const years = p.honors
+    .map((h) => h.year)
+    .filter((y): y is number => typeof y === "number")
+    .sort((a, b) => a - b);
+  const parts = [
+    bits.length
+      ? `${p.name}'s MLB honors include ${bits.join(", ")}.`
+      : `${p.name} appears in the PlaySports MLB honors archive.`,
+  ];
+  if (years.length) {
+    parts.push(
+      `The awards span ${years[0]}${years[years.length - 1] !== years[0] ? `–${years[years.length - 1]}` : ""}.`,
+    );
+  }
+  if (ws.length) {
+    parts.push(
+      `They were named World Series MVP in ${ws.map((h) => `${h.year}${h.team ? ` with the ${h.team}` : ""}`).join(", ")}.`,
+    );
+  }
+  if (atl.length) {
+    const top = atl[0];
+    parts.push(
+      `They also rank #${top.rank} on the all-time ${top.category} list with ${top.value}, and appear on ${atl.length} all-time leaderboard${atl.length === 1 ? "" : "s"}.`,
+    );
+  }
+  return parts.join(" ");
+}
+
 function buildFaqs(p: NonNullable<ReturnType<typeof getMlbPlayerBySlug>>) {
   const faqs: Array<{ q: string; a: string }> = [];
   const mvps = p.honors.filter((h) => h.kind === "MVP");
@@ -138,6 +177,10 @@ function buildFaqs(p: NonNullable<ReturnType<typeof getMlbPlayerBySlug>>) {
 function PlayerSlugPage() {
   const { player } = Route.useLoaderData();
   const groups = groupHonors(player.honors);
+  const narrative = buildNarrative(player);
+  const years = player.honors.map((h) => h.year).filter((y): y is number => typeof y === "number");
+  const teams = new Set(player.honors.map((h) => h.team).filter(Boolean));
+  const allTime = player.honors.filter((h) => h.kind === "All-Time Leader");
   return (
     <div className="space-y-6 pb-16">
       <header className="rounded-2xl bg-mlb-hero ring-1 ring-[#f7e6c4]/15 p-6 relative overflow-hidden">
@@ -150,6 +193,21 @@ function PlayerSlugPage() {
           <p className="text-sm text-white/80 mt-1">{buildHeadline(player)}</p>
         </div>
       </header>
+
+      <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">{narrative}</p>
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {[
+          { label: "Honors", value: player.honors.length },
+          { label: "Award years", value: years.length },
+          { label: "Teams", value: teams.size },
+          { label: "All-time lists", value: allTime.length },
+        ].map((x) => (
+          <div key={x.label} className="rounded-xl border border-border bg-card px-4 py-3">
+            <div className="text-[10px] uppercase tracking-widest text-muted-foreground">{x.label}</div>
+            <div className="mt-1 text-2xl font-black tabular-nums">{x.value}</div>
+          </div>
+        ))}
+      </div>
 
       {groups.length === 0 ? (
         <EmptyState
